@@ -1,6 +1,22 @@
 {
  "news": [
   {
+   "title": "Q-Dir and DesktopOK Windows utilities compromised to push Python RAT",
+   "link": "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/",
+   "summary": "Official distribution channels for the Q-Dir and DesktopOK Windows utilities were compromised to deliver trojanized installers containing Python-based remote access malware. [...]",
+   "date": "2026-11-28T15:32:49+00:00",
+   "source": "BleepingComputer",
+   "lang": "en"
+  },
+  {
+   "title": "pCloud Password Manager Hit by Cyber Attack Involving Email Address Exposure and Login Attempts",
+   "link": "https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html",
+   "summary": "Cross-platform password manager pCloud Pass has confirmed it was targeted by a cyber attack after users reported seeing unknown devices being connected to their accounts. \"A cyber attack targeting pCloud Pass occurred, which was promptly contained by the pClo...",
+   "date": "2026-11-28T08:08:11+00:00",
+   "source": "The Hacker News",
+   "lang": "en"
+  },
+  {
    "title": "pCloud confirms password manager hack after suspicious login alerts",
    "link": "https://www.bleepingcomputer.com/news/security/pcloud-confirms-password-manager-hack-after-suspicious-login-alerts/",
    "summary": "The pCloud Pass password manager suffered a cyberattack, with users reporting that unknown devices had connected to their accounts even with two-factor authentication (2FA) enabled. [...]",
@@ -161,14 +177,6 @@
    "lang": "en"
   },
   {
-   "title": "OpenAI warns GPT-6.2 Astra will hit usage limits 40% faster because it fixed a bug",
-   "link": "https://www.bleepingcomputer.com/news/artificial-intelligence/openai-warns-gpt-62-astra-will-hit-usage-limits-40-percent-faster-because-it-fixed-a-bug/",
-   "summary": "OpenAI confirmed that it fixed a 'bug' that incorrectly discounted GPT-6.2 usage, which means you'll now hit GPT usage limits 40% faster than before. [...]",
-   "date": "2026-11-26T21:06:22+00:00",
-   "source": "BleepingComputer",
-   "lang": "en"
-  },
-  {
    "title": "ThreatsDay: 10M NGINX Services at Risk, 250+ Malicious Extensions, AI Server Hijacking + 17 More Stories",
    "link": "https://thehackernews.com/2026/11/threatsday-250-rogue-extensions-10m.html",
    "summary": "A website can look perfectly fine to the person running it. Log out, visit the same page, and things might look different. Something similar is happening with browser extensions, where even the way you find and install one can change what it does. Checking wh...",
@@ -269,14 +277,6 @@
    "link": "https://thehackernews.com/2026/11/drupal-warns-of-new-highly-critical.html",
    "summary": "Drupal has warned of a new \"highly critical\" security flaw impacting Drupal core that it said has been exploited in the wild. The vulnerability, tracked as CVE-2026-136716 (CVSS score: N/A), has been described as a case of improper checking for unusual or exc...",
    "date": "2026-11-26T07:02:34+00:00",
-   "source": "The Hacker News",
-   "lang": "en"
-  },
-  {
-   "title": "Hackers Exploit 10 Vulnerabilities Across Mitel, Juniper, Vates, and Danfoss Products",
-   "link": "https://thehackernews.com/2026/11/hackers-exploit-10-vulnerabilities.html",
-   "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added 10 security flaws to its Known Exploited Vulnerabilities (KEV) catalog, including five vulnerabilities impacting Mitel MiCollab that were disclosed last week. The Mitel MiColl...",
-   "date": "2026-11-26T06:44:46+00:00",
    "source": "The Hacker News",
    "lang": "en"
   },
@@ -546,6 +546,158 @@
   }
  ],
  "cves": [
+  {
+   "id": "CVE-2026-138261",
+   "published": "2026-11-28T16:16:48+00:00",
+   "score": 6.3,
+   "severity": "MEDIUM",
+   "summary": "Listmonk 2.3.0 through 7.0.0-beta.2 contains an information disclosure vulnerability that allows unauthenticated visitors to view draft, scheduled or cancelled campaigns marked for archiving via the public archive page. Attackers who know or guess the campaign UUID or predictable subject-derived ar...",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-138261"
+  },
+  {
+   "id": "CVE-2026-138262",
+   "published": "2026-11-28T16:16:48+00:00",
+   "score": 6.9,
+   "severity": "MEDIUM",
+   "summary": "WinFsp before 2.2.26323 contains a kernel pool out-of-bounds write vulnerability in FspEaBufferFromFileSystemValidate that allows unprivileged local users to corrupt kernel memory via crafted extended-attribute responses. Attackers can mount a WinFsp file system and answer QueryEa or SetEa requests...",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-138262"
+  },
+  {
+   "id": "CVE-2026-138054",
+   "published": "2026-11-28T16:16:47+00:00",
+   "score": 2.1,
+   "severity": "LOW",
+   "summary": "A vulnerability has been found in itsourcecode Insurance Management System 1.0. The impacted element is an unknown function of the file search.php. Such manipulation of the argument key leads to sql injection. The attack may be performed from remote. The exploit has been disclosed to the public and...",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-138054"
+  },
+  {
+   "id": "CVE-2026-138055",
+   "published": "2026-11-28T16:16:47+00:00",
+   "score": 5.5,
+   "severity": "MEDIUM",
+   "summary": "A vulnerability was found in Cloud-CV EvalAI up to 30128ca50ab24a0c65e556d78199309e8ecc3eae. This affects an unknown function of the file settings/common.py of the component JWT Authentication. Performing a manipulation of the argument SECRET_KEY results in use of hard-coded cryptographic key . It...",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-138055"
+  },
+  {
+   "id": "CVE-2026-138056",
+   "published": "2026-11-28T16:16:47+00:00",
+   "score": 5.5,
+   "severity": "MEDIUM",
+   "summary": "A vulnerability was determined in SonicJs-Org SonicJS up to 3.0.1. This impacts the function AuthManager.verifyToken of the file packages/core/src/middleware/auth.ts. Executing a manipulation can lead to use of hard-coded cryptographic key . It is possible to launch the attack remotely. The exploit...",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-138056"
+  },
+  {
+   "id": "CVE-2026-138053",
+   "published": "2026-11-28T15:16:32+00:00",
+   "score": 2.1,
+   "severity": "LOW",
+   "summary": "A flaw has been found in itsourcecode Event Management System 1.0. The affected element is an unknown function of the file /admin/manage_venue.php. This manipulation of the argument ID causes sql injection. The attack is possible to be carried out remotely. The exploit has been published and may be...",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-138053"
+  },
+  {
+   "id": "CVE-2026-138256",
+   "published": "2026-11-28T14:17:51+00:00",
+   "score": 8.3,
+   "severity": "HIGH",
+   "summary": "Apprise before 1.12.0 contains an improper certificate validation vulnerability in NotifyEmail.send that ignores verify_certificate for SMTPS and STARTTLS connections. Network-positioned attackers can present self-signed or mismatched certificates to intercept SMTP AUTH credentials and notification...",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-138256"
+  },
+  {
+   "id": "CVE-2026-138051",
+   "published": "2026-11-28T14:17:50+00:00",
+   "score": 5.5,
+   "severity": "MEDIUM",
+   "summary": "A security vulnerability has been detected in OpenAirInterface oai-cn5g-upf up to 2.2.2. This issue affects the function pfcp_user_id_ie::load_from of the file pfcp/3gpp_29.244.hpp of the component PFCP N4 User ID IE Type 141 Parser. The manipulation leads to heap-based buffer overflow. Remote expl...",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-138051"
+  },
+  {
+   "id": "CVE-2026-138052",
+   "published": "2026-11-28T14:17:50+00:00",
+   "score": 5.5,
+   "severity": "MEDIUM",
+   "summary": "A vulnerability was detected in OpenAirInterface oai-cn5g-amf up to 2.2.2. Impacted is the function amf_sbi::discover_smf of the file src/amf-app/amf_sbi.cpp of the component AMF. The manipulation results in denial of service. The attack can be executed remotely. The exploit is now public and may b...",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-138052"
+  },
+  {
+   "id": "CVE-2026-138255",
+   "published": "2026-11-28T14:17:50+00:00",
+   "score": 5.1,
+   "severity": "MEDIUM",
+   "summary": "ELADMIN through 2.7 contains an authorization bypass vulnerability in the user export endpoint that allows department-scoped users to export user records from other departments. Authenticated attackers holding user:list permission can request GET /api/users/download to obtain an XLSX containing use...",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-138255"
+  },
+  {
+   "id": "CVE-2026-138050",
+   "published": "2026-11-28T14:17:49+00:00",
+   "score": 5.5,
+   "severity": "MEDIUM",
+   "summary": "A weakness has been identified in OpenAirInterface oai-cn5g-udr up to 2.2.2. This vulnerability affects unknown code of the file src/udr_app/database/mysql_db.cpp of the component Nudr_DR. Executing a manipulation of the argument ueId can lead to sql injection. The attack may be launched remotely....",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-138050"
+  },
+  {
+   "id": "CVE-2026-138047",
+   "published": "2026-11-28T13:17:03+00:00",
+   "score": 2.0,
+   "severity": "LOW",
+   "summary": "A vulnerability was identified in dcatadmin Dcat-Admin 2.2.2-beta. Affected by this issue is the function getDatabaseColumns of the file src/Http/Controllers/ScaffoldController.php. Such manipulation of the argument tb leads to sql injection. The attack can be launched remotely. The exploit is publ...",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-138047"
+  },
+  {
+   "id": "CVE-2026-138049",
+   "published": "2026-11-28T13:17:03+00:00",
+   "score": 5.5,
+   "severity": "MEDIUM",
+   "summary": "A security flaw has been discovered in OpenAirInterface oai-cn5g-nrf up to 2.2.1. This affects the function notify_subscribed_event of the file src/nrf_app/nrf_client.cpp of the component NRF. Performing a manipulation results in null pointer dereference. The attack may be initiated remotely. The e...",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-138049"
+  },
+  {
+   "id": "CVE-2026-138039",
+   "published": "2026-11-28T13:17:02+00:00",
+   "score": 5.5,
+   "severity": "MEDIUM",
+   "summary": "A vulnerability was found in Open5GS up to 2.8.0. Affected is the function smf_ue_find_by_imsi of the file src/smf/context.c of the component SMF. The manipulation results in denial of service. It is possible to launch the attack remotely. The exploit has been made public and could be used. The pat...",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-138039"
+  },
+  {
+   "id": "CVE-2026-5771",
+   "published": "2026-11-28T12:17:42+00:00",
+   "score": 4.3,
+   "severity": "MEDIUM",
+   "summary": "The Loco Translate plugin for WordPress is vulnerable to Arbitrary File Write/Overwrite via Path Traversal in all versions up to, and including, 2.8.4. This is due to the normalize() function processing '..' segments in user-supplied paths without verifying that the resolved absolute path remains w...",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-5771"
+  },
+  {
+   "id": "CVE-2026-138037",
+   "published": "2026-11-28T12:17:41+00:00",
+   "score": 5.5,
+   "severity": "MEDIUM",
+   "summary": "A flaw has been found in Open5GS up to 2.8.0. This affects the function ogs_pfcp_handle_create_urr of the file lib/pfcp/handler.c of the component UPF PFCP N4. Executing a manipulation of the argument URR ID can lead to reachable assertion. The attack may be performed from remote. The exploit has b...",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-138037"
+  },
+  {
+   "id": "CVE-2026-138038",
+   "published": "2026-11-28T12:17:41+00:00",
+   "score": 5.5,
+   "severity": "MEDIUM",
+   "summary": "A vulnerability has been found in Open5GS 2.8.0. This impacts the function nrf_nnrf_handle_nf_discover of the file src/nrf/nnrf-handler.c of the component NRF. The manipulation leads to reachable assertion. It is possible to initiate the attack remotely. The exploit has been disclosed to the public...",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-138038"
+  },
+  {
+   "id": "CVE-2026-138005",
+   "published": "2026-11-28T10:17:00+00:00",
+   "score": 9.3,
+   "severity": "CRITICAL",
+   "summary": "A vulnerability was detected in TRENDnet TEW-751DR 1.03B01. Affected by this vulnerability is the function gena.php::GENA_notify_init of the file htdocs/upnpinc/gena.php of the component UPnP Event Handler. Performing a manipulation of the argument uri results in os command injection. It is possibl...",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-138005"
+  },
+  {
+   "id": "CVE-2026-138036",
+   "published": "2026-11-28T10:17:00+00:00",
+   "score": 5.5,
+   "severity": "MEDIUM",
+   "summary": "A vulnerability was detected in Free5GC up to 4.3.0. The impacted element is the function PostPoliciesProcedure of the file internal/sbi/processor/ampolicy.go of the component PCF. Performing a manipulation of the argument supi results in incomplete cleanup. The attack is possible to be carried out...",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-138036"
+  },
   {
    "id": "CVE-2026-112232",
    "published": "2026-11-28T06:16:42+00:00",
@@ -1993,158 +2145,6 @@
    "severity": "LOW",
    "summary": "An attacker can trigger a synchronization issue on outgoing TCP connections between DNSdist and its backend by sending oversized DNS over HTTPS queries. This could cause the backend to refuse queries, send a server failure, or just close the TCP connection.",
    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-85565"
-  },
-  {
-   "id": "CVE-2026-85566",
-   "published": "2026-11-27T13:17:27+00:00",
-   "score": 4.8,
-   "severity": "MEDIUM",
-   "summary": "An attacker might be able to forge its own source IP, smuggle DNS records or bypass EDNS options filtering via a specially crafted DNS query when EDNS Client Subnet is enabled between DNSdist and its backend.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-85566"
-  },
-  {
-   "id": "CVE-2026-85567",
-   "published": "2026-11-27T13:17:27+00:00",
-   "score": 3.1,
-   "severity": "LOW",
-   "summary": "Setting an empty API key was not properly disabling access to the internal HTTP API, despite being documented as such. This allowed an attacker whose IP address was allowed by the webserver ACL to bypass the authentication and get read-only access to the API.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-85567"
-  },
-  {
-   "id": "CVE-2026-137910",
-   "published": "2026-11-27T13:17:26+00:00",
-   "score": 5.8,
-   "severity": "MEDIUM",
-   "summary": "FFmpeg before 9.1 contains an out-of-bounds read vulnerability in pcx_encode_frame() in libavcodec/pcxenc.c that rounds each row up to an even number of bytes and run-length encodes that many bytes from the input frame. Attackers who control the width of images encoded to PCX by an application that...",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-137910"
-  },
-  {
-   "id": "CVE-2026-137911",
-   "published": "2026-11-27T13:17:26+00:00",
-   "score": 5.8,
-   "severity": "MEDIUM",
-   "summary": "FFmpeg before 9.1 contains an out-of-bounds read vulnerability in xwd_encode_frame() in libavcodec/xwdenc.c that copies each RGB24 or BGR24 row using the padded XWD scanline size instead of the pixel row size. Attackers who control the width of video encoded to XWD by an application that supplies t...",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-137911"
-  },
-  {
-   "id": "CVE-2026-85561",
-   "published": "2026-11-27T13:17:26+00:00",
-   "score": 5.4,
-   "severity": "MEDIUM",
-   "summary": "When DNS over HTTPS is enabled and configured to trust incoming X-Forwarded-For headers, in addition to the use of the proxy protocol being enabled between DNSdist and one of its backends, an outgoing TCP connection could be wrongly reused for a query received over the same incoming DNS over HTTPS...",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-85561"
-  },
-  {
-   "id": "CVE-2026-85562",
-   "published": "2026-11-27T13:17:26+00:00",
-   "score": 5.3,
-   "severity": "MEDIUM",
-   "summary": "When DNS over HTTPS is enabled and configured to trust incoming X-Forwarded-For headers, and the reverse proxy placed in front of DNSdist does not replace existing X-Forwarded-For headers but merely append a new header to the query, the first header was used by DNSdist instead of the last one, maki...",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-85562"
-  },
-  {
-   "id": "CVE-2026-85563",
-   "published": "2026-11-27T13:17:26+00:00",
-   "score": 4.2,
-   "severity": "MEDIUM",
-   "summary": "When DNS over HTTPS is enabled and a caching HTTP reverse proxy is used in front of DNSdist, it is possible to pollute the cache of the HTTP reverse proxy by sending DNS over HTTPS GET queries with a body. DNSdist should either refuse the query or ignore the HTTP body, but instead was processing th...",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-85563"
-  },
-  {
-   "id": "CVE-2026-137905",
-   "published": "2026-11-27T13:17:25+00:00",
-   "score": 6.8,
-   "severity": "MEDIUM",
-   "summary": "FFmpeg 5.0 before 8.1.3 contains a NULL pointer dereference vulnerability in parse_imf_asset_map_from_xml_dom() in libavformat/imfdec.c that does not check for a missing or empty Path element in an asset map Chunk. Attackers can supply a crafted IMF ASSETMAP.xml whose Chunk lacks a Path, passing a...",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-137905"
-  },
-  {
-   "id": "CVE-2026-137906",
-   "published": "2026-11-27T13:17:25+00:00",
-   "score": 6.8,
-   "severity": "MEDIUM",
-   "summary": "FFmpeg 5.0 before 8.1.3 contains a NULL pointer dereference vulnerability in the IMF demuxer in libavformat/imfdec.c because open_virtual_track() accepts a virtual track with no resources. Attackers can supply a crafted IMF Composition Playlist whose virtual track lists no resources, causing set_co...",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-137906"
-  },
-  {
-   "id": "CVE-2026-137907",
-   "published": "2026-11-27T13:17:25+00:00",
-   "score": 8.5,
-   "severity": "HIGH",
-   "summary": "FFmpeg 3.0 before 8.1.3 contains a heap buffer overflow vulnerability in libavfilter/vf_boxblur.c because query_formats() accepts pixel formats deeper than 16 bits while the blur temporary buffers hold only 2 bytes per pixel. Attackers can supply crafted 32-bit float media, such as PFM or OpenEXR i...",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-137907"
-  },
-  {
-   "id": "CVE-2026-137908",
-   "published": "2026-11-27T13:17:25+00:00",
-   "score": 5.7,
-   "severity": "MEDIUM",
-   "summary": "FFmpeg 7.1 before 9.1 contains a memory leak vulnerability in eb_receive_packet() in libavcodec/libsvtav1.c that returns without unreferencing the queued input frame when eb_send_frame() fails. Attackers can supply crafted video in which some frames lack Dolby Vision metadata to an SVT-AV1 encode w...",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-137908"
-  },
-  {
-   "id": "CVE-2026-137909",
-   "published": "2026-11-27T13:17:25+00:00",
-   "score": 5.7,
-   "severity": "MEDIUM",
-   "summary": "FFmpeg before 9.1 contains a NULL pointer dereference vulnerability in xsub_encode() in libavcodec/xsubenc.c that only warns when a subtitle has no rectangles and then dereferences rects[0]. Attackers can supply crafted PGS or DVB subtitles that decode to empty subtitle events, crashing application...",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-137909"
-  },
-  {
-   "id": "CVE-2026-135948",
-   "published": "2026-11-27T13:17:24+00:00",
-   "score": 7.1,
-   "severity": "HIGH",
-   "summary": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Themeisle MPG multiple-pages-generator-by-porthas allows Stored XSS.This issue affects MPG: from n/a through 4.2.6.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-135948"
-  },
-  {
-   "id": "CVE-2026-135950",
-   "published": "2026-11-27T13:17:24+00:00",
-   "score": 7.1,
-   "severity": "HIGH",
-   "summary": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in fifu.app Featured Image from URL featured-image-from-url allows Stored XSS.This issue affects Featured Image from URL: from n/a through 6.1.8.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-135950"
-  },
-  {
-   "id": "CVE-2026-137744",
-   "published": "2026-11-27T13:17:24+00:00",
-   "score": 5.5,
-   "severity": "MEDIUM",
-   "summary": "A security vulnerability has been detected in Free5GC up to 4.2.3. Affected by this issue is the function SecurityAssociation.Unmarshal of the file message/payload_securityassociation.go of the component N3IWF IKEv2 Parser. The manipulation leads to denial of service. The attack can be initiated re...",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-137744"
-  },
-  {
-   "id": "CVE-2026-137745",
-   "published": "2026-11-27T13:17:24+00:00",
-   "score": 5.5,
-   "severity": "MEDIUM",
-   "summary": "A vulnerability was detected in Free5GC 4.3.0. This affects the function handleAssociationSetupRequest of the file internal/pfcp/association.go of the component SMF. The manipulation results in authentication bypass by spoofing. The attack can be launched remotely. The exploit is now public and may...",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-137745"
-  },
-  {
-   "id": "CVE-2026-137746",
-   "published": "2026-11-27T13:17:24+00:00",
-   "score": 7.7,
-   "severity": "HIGH",
-   "summary": "A flaw has been found in Free5GC 4.3.0. This vulnerability affects unknown code of the component SMF. This manipulation causes resource consumption. The attack may be initiated remotely. The exploit has been published and may be used. The pull request to fix this issue awaits acceptance.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-137746"
-  },
-  {
-   "id": "CVE-2026-134957",
-   "published": "2026-11-27T13:17:23+00:00",
-   "score": 7.1,
-   "severity": "HIGH",
-   "summary": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in WP Chill Image Photo Gallery Final Tiles Grid final-tiles-grid-gallery-lite allows DOM-Based XSS.This issue affects Image Photo Gallery Final Tiles Grid: from n/a through 3.6.18.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-134957"
-  },
-  {
-   "id": "CVE-2026-134961",
-   "published": "2026-11-27T13:17:23+00:00",
-   "score": 6.5,
-   "severity": "MEDIUM",
-   "summary": "Missing Authorization vulnerability in Cozy Vision Technologies Pvt. Ltd. SMS Alert Order Notifications sms-alert allows Exploiting Incorrectly Configured Access Control Security Levels.This issue affects SMS Alert Order Notifications: from n/a through 4.0.3.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-134961"
   }
  ],
  "kev": [
@@ -2551,6 +2551,41 @@
  ],
  "ransomware": [
   {
+   "victim": "GAIA Group Srl",
+   "group": "payload",
+   "country": "IT",
+   "sector": "Other",
+   "date": "2026-11-28T12:27:40+00:00"
+  },
+  {
+   "victim": "Marietta Dermatology Associates, PA",
+   "group": "pear",
+   "country": "US",
+   "sector": "Healthcare",
+   "date": "2026-11-28T09:51:37+00:00"
+  },
+  {
+   "victim": "Konicom, Inc.",
+   "group": "pear",
+   "country": "US",
+   "sector": "Not Found",
+   "date": "2026-11-28T09:51:04+00:00"
+  },
+  {
+   "victim": "McGlynn & McGlynn",
+   "group": "pear",
+   "country": "US",
+   "sector": "Professional Services",
+   "date": "2026-11-28T09:50:31+00:00"
+  },
+  {
+   "victim": "Multotec",
+   "group": "rhysida",
+   "country": "ZA",
+   "sector": "Manufacturing",
+   "date": "2026-11-28T08:41:39+00:00"
+  },
+  {
    "victim": "Thomas More University of Applied Sciences",
    "group": "qilin",
    "country": "BE",
@@ -2934,44 +2969,9 @@
    "country": "CA",
    "sector": "Financial Services",
    "date": "2026-11-25T22:25:52+00:00"
-  },
-  {
-   "victim": "Atlantis Financial",
-   "group": "N0n",
-   "country": "CA",
-   "sector": "Financial Services",
-   "date": "2026-11-25T22:24:37+00:00"
-  },
-  {
-   "victim": "Pumptech",
-   "group": "Dark Project",
-   "country": "US",
-   "sector": "Manufacturing",
-   "date": "2026-11-25T22:21:54+00:00"
-  },
-  {
-   "victim": "pacific-orient.com",
-   "group": "BrainCipher",
-   "country": "MY",
-   "sector": "Other",
-   "date": "2026-11-25T22:21:01+00:00"
-  },
-  {
-   "victim": "New Plymouth School District",
-   "group": "interlock",
-   "country": "US",
-   "sector": "Education",
-   "date": "2026-11-25T20:45:02+00:00"
-  },
-  {
-   "victim": "Norris McLaughlin",
-   "group": "SilentRansomGroup",
-   "country": "US",
-   "sector": "Professional Services",
-   "date": "2026-11-25T20:33:22+00:00"
   }
  ],
- "cve_total_48h": 802,
+ "cve_total_48h": 456,
  "errors": {},
- "updated": "2026-11-28T07:56:11+00:00"
+ "updated": "2026-11-28T16:55:53+00:00"
 }
