@@ -1,6 +1,14 @@
 {
  "news": [
   {
+   "title": "College Board confirms data breach after unauthorized password changes",
+   "link": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
+   "summary": "College Board has confirmed it suffered a data breach after students reported unexpected password changes on Thanksgiving, and the organization said threat actors gained access to its account registration and financial aid application systems. [...]",
+   "date": "2026-11-28T17:45:59+00:00",
+   "source": "BleepingComputer",
+   "lang": "en"
+  },
+  {
    "title": "Q-Dir and DesktopOK Windows utilities compromised to push Python RAT",
    "link": "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/",
    "summary": "Official distribution channels for the Q-Dir and DesktopOK Windows utilities were compromised to deliver trojanized installers containing Python-based remote access malware. [...]",
@@ -149,14 +157,6 @@
    "link": "https://www.bleepingcomputer.com/news/microsoft/new-out-of-band-oob-emergency-hotpatch-fixes-windows-server-2025-crashes/",
    "summary": "Microsoft has released an emergency hotpatch update to address Windows Server 2025 crashes triggered after installing this month's security hotpatch update (KB5131077). [...]",
    "date": "2026-11-27T09:08:16+00:00",
-   "source": "BleepingComputer",
-   "lang": "en"
-  },
-  {
-   "title": "New NFS2ROOT Linux flaw can let attackers gain root privileges",
-   "link": "https://www.bleepingcomputer.com/news/security/new-nfs2root-linux-flaw-can-let-attackers-gain-root-privileges/",
-   "summary": "​A 12-year-old critical vulnerability in the Linux kernel's Network File System (NFS) server, tracked as CVE-2026-99362, allows remote attackers to gain root privileges. [...]",
-   "date": "2026-11-27T08:06:58+00:00",
    "source": "BleepingComputer",
    "lang": "en"
   },
@@ -546,6 +546,174 @@
   }
  ],
  "cves": [
+  {
+   "id": "CVE-2026-138087",
+   "published": "2026-11-28T22:16:52+00:00",
+   "score": 5.5,
+   "severity": "MEDIUM",
+   "summary": "A flaw has been found in linhaojun857 aurora up to 07e9524caacf6ceb021f3408e73f900f230d05f2. This impacts the function generalKey of the file aurora-springboot/src/main/resources/application-prod.yml of the component JWT Token Service. This manipulation of the argument secret causes use of hard-cod...",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-138087"
+  },
+  {
+   "id": "CVE-2026-138086",
+   "published": "2026-11-28T22:16:51+00:00",
+   "score": 5.5,
+   "severity": "MEDIUM",
+   "summary": "A security vulnerability has been detected in wonderunit storyboarder 3.0.0. The impacted element is the function MobileServer of the file src/js/express-app/app.js. The manipulation leads to missing authentication. The attack can be initiated remotely. The exploit has been disclosed publicly and m...",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-138086"
+  },
+  {
+   "id": "CVE-2026-138085",
+   "published": "2026-11-28T21:17:07+00:00",
+   "score": 2.1,
+   "severity": "LOW",
+   "summary": "A weakness has been identified in ThingsBoard up to 4.2.2.7/4.3.1.7/4.4.0. The affected element is the function downloadTestReport of the file application/src/main/java/org/thingsboard/server/controller/DashboardReportController.java of the component Report Service. Executing a manipulation of the...",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-138085"
+  },
+  {
+   "id": "CVE-2026-138082",
+   "published": "2026-11-28T21:17:06+00:00",
+   "score": 9.3,
+   "severity": "CRITICAL",
+   "summary": "A vulnerability has been found in Tenda AC10U 15.03.06.48_multi_TDE01. This vulnerability affects the function ate_ifconfig_set of the file /bin/httpd of the component ATE Service. Such manipulation leads to os command injection. The attack can be executed remotely. The exploit has been disclosed t...",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-138082"
+  },
+  {
+   "id": "CVE-2026-138083",
+   "published": "2026-11-28T21:17:06+00:00",
+   "score": 5.5,
+   "severity": "MEDIUM",
+   "summary": "A vulnerability was found in 2227324689 gpmall up to c5dd5bacb052e2d4afda5ed1f7f07c17428192d5. This issue affects the function creatJwtToken/freeJwt of the file user-service/user-provider/src/main/java/com/gpmall/user/utils/JwtTokenUtils.java. Performing a manipulation results in use of hard-coded...",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-138083"
+  },
+  {
+   "id": "CVE-2026-138084",
+   "published": "2026-11-28T21:17:06+00:00",
+   "score": 2.1,
+   "severity": "LOW",
+   "summary": "A security flaw has been discovered in DefaultFuction Sales and Inventory Management System Project In PHP 1.0. Impacted is an unknown function of the file /pages/emp_edit.php. Performing a manipulation of the argument ID results in sql injection. It is possible to initiate the attack remotely. The...",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-138084"
+  },
+  {
+   "id": "CVE-2026-138078",
+   "published": "2026-11-28T20:17:50+00:00",
+   "score": 6.9,
+   "severity": "MEDIUM",
+   "summary": "A weakness has been identified in 0x2E fusion up to 1.3.0. Affected is an unknown function of the file backend/internal/handler/fever.go of the component Fever API. Executing a manipulation can lead to hard-coded credentials. The attack can be launched remotely. Upgrading to version 1.3.1 is able t...",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-138078"
+  },
+  {
+   "id": "CVE-2026-138079",
+   "published": "2026-11-28T20:17:50+00:00",
+   "score": 5.3,
+   "severity": "MEDIUM",
+   "summary": "A security vulnerability has been detected in TencentCloud Octop up to 1.0.3b7. Affected by this vulnerability is the function _workspace_io_path of the file src/octop/api/routers/workspace.py of the component Workspace File API. The manipulation of the argument path leads to path traversal. The at...",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-138079"
+  },
+  {
+   "id": "CVE-2026-138080",
+   "published": "2026-11-28T20:17:50+00:00",
+   "score": 5.5,
+   "severity": "MEDIUM",
+   "summary": "A vulnerability was detected in TencentCloud Octop up to 1.0.3b7. Affected by this issue is the function _enforce_wizard_token_phase of the file src/octop/api/routers/setup.py of the component Setup Wizard. The manipulation results in missing authentication. The attack may be launched remotely. The...",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-138080"
+  },
+  {
+   "id": "CVE-2026-138081",
+   "published": "2026-11-28T20:17:50+00:00",
+   "score": 2.1,
+   "severity": "LOW",
+   "summary": "A flaw has been found in alexta69 MeTube up to 2026.09.23. This affects the function _read_json_request of the file /add of the component State-Changing HTTP Endpoint. This manipulation causes cross-site request forgery. Remote exploitation of the attack is possible. The exploit has been published...",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-138081"
+  },
+  {
+   "id": "CVE-2026-126988",
+   "published": "2026-11-28T20:17:49+00:00",
+   "score": 6.1,
+   "severity": "MEDIUM",
+   "summary": "The Database for Contact Form 7, WPforms, Elementor forms plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'post_id' parameter in all versions up to, and including, 1.5.6 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated...",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-126988"
+  },
+  {
+   "id": "CVE-2026-138077",
+   "published": "2026-11-28T18:17:27+00:00",
+   "score": 6.9,
+   "severity": "MEDIUM",
+   "summary": "A security flaw has been discovered in uvwt agentdock up to 1.1.1. This impacts the function runtimeAPIHandler of the file internal/httpx/runtime_api.go of the component Runtime Management API. Performing a manipulation results in missing authentication. The attack can be initiated remotely. The pa...",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-138077"
+  },
+  {
+   "id": "CVE-2026-138076",
+   "published": "2026-11-28T18:17:26+00:00",
+   "score": 6.3,
+   "severity": "MEDIUM",
+   "summary": "A vulnerability was identified in Gimanh taskview-community up to 1.56.0. This affects the function loginByCode of the file api/src/tv-modules/auth/AuthController.ts of the component Magic-link Login. Such manipulation leads to improper restriction of excessive authentication attempts. It is possib...",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-138076"
+  },
+  {
+   "id": "CVE-2026-138293",
+   "published": "2026-11-28T17:16:44+00:00",
+   "score": 8.3,
+   "severity": "HIGH",
+   "summary": "emailjs 3.2.0 before 5.0.4 contains an address parsing vulnerability in addressparser that allows attackers to inject hidden recipients by abusing nested comments, semicolons, or backslash escapes. Attackers can craft recipient strings that pass conformant-parser allow lists but make emailjs send R...",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-138293"
+  },
+  {
+   "id": "CVE-2026-138294",
+   "published": "2026-11-28T17:16:44+00:00",
+   "score": 8.7,
+   "severity": "HIGH",
+   "summary": "GPAC before 26.07.0 contains a path traversal vulnerability in the httpout filter that allows unauthenticated remote attackers to read files outside the rdirs root by sending unnormalized request paths. Attackers can send GET or HEAD requests containing ../ or %2e%2e%2f sequences to read configurat...",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-138294"
+  },
+  {
+   "id": "CVE-2026-138295",
+   "published": "2026-11-28T17:16:44+00:00",
+   "score": 6.9,
+   "severity": "MEDIUM",
+   "summary": "Net-SNMP snmpd through 5.9.5.2 and 5.10.pre1 before 5.10.pre3 contains a heap out-of-bounds write vulnerability in view_parse_oid() that allows authenticated attackers with SNMP write access to corrupt heap memory. Attackers can send a single SET to vacmViewTreeFamilyTable whose index begins with s...",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-138295"
+  },
+  {
+   "id": "CVE-2026-138299",
+   "published": "2026-11-28T17:16:44+00:00",
+   "score": 5.7,
+   "severity": "MEDIUM",
+   "summary": "CherryTree through 1.7.3 contains a LaTeX rendering filter bypass vulnerability in _is_latex_text_safe() that allows attackers to read local files by building blocked command names with TeX macro expansion. Attackers can craft a document with a LaTeX node using \\csname verbatiminput\\endcsname to re...",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-138299"
+  },
+  {
+   "id": "CVE-2026-138300",
+   "published": "2026-11-28T17:16:44+00:00",
+   "score": 4.8,
+   "severity": "MEDIUM",
+   "summary": "CherryTree through 1.7.3 contains a denial of service vulnerability that allows attackers to crash the application through uncaught std::stoi/std::stoll exceptions on malformed XML attributes. Attackers can craft a document with non-numeric or out-of-range char_offset, frame_width, frame_height, co...",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-138300"
+  },
+  {
+   "id": "CVE-2026-138301",
+   "published": "2026-11-28T17:16:44+00:00",
+   "score": 6.8,
+   "severity": "MEDIUM",
+   "summary": "Assimp through 6.0.6 contains an integer overflow vulnerability in OgreBinarySerializer::ReadGeometryVertexBuffer that allows attackers to crash applications via crafted Ogre binary .mesh files. Attackers can supply a large vertex count that wraps the 32-bit size calculation, desynchronising parsin...",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-138301"
+  },
+  {
+   "id": "CVE-2026-138074",
+   "published": "2026-11-28T17:16:43+00:00",
+   "score": 5.5,
+   "severity": "MEDIUM",
+   "summary": "A vulnerability was found in go-dev-frame sponge up to 1.16.1. The affected element is an unknown function of the file pkg/jwt/option.go of the component JWT. The manipulation results in use of hard-coded cryptographic key . The attack may be performed from remote. The exploit has been made public...",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-138074"
+  },
+  {
+   "id": "CVE-2026-138075",
+   "published": "2026-11-28T17:16:43+00:00",
+   "score": 5.5,
+   "severity": "MEDIUM",
+   "summary": "A vulnerability was determined in shopizer-ecommerce shopizer up to 3.2.5. The impacted element is an unknown function of the file sm-core/src/main/resources/authentication.properties. This manipulation causes use of hard-coded cryptographic key . It is possible to initiate the attack remotely. The...",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-138075"
+  },
   {
    "id": "CVE-2026-138261",
    "published": "2026-11-28T16:16:48+00:00",
@@ -1977,174 +2145,6 @@
    "severity": "CRITICAL",
    "summary": "Deserialization of Untrusted Data vulnerability in Nitramix Revertix – Backup, Migration, Staging & Clone revertix allows Object Injection.This issue affects Revertix – Backup, Migration, Staging & Clone: from n/a through 1.0.3.",
    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-134994"
-  },
-  {
-   "id": "CVE-2026-135009",
-   "published": "2026-11-27T14:17:03+00:00",
-   "score": 9.3,
-   "severity": "CRITICAL",
-   "summary": "Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') vulnerability in David Lingren Media LIbrary Assistant media-library-assistant allows Blind SQL Injection.This issue affects Media LIbrary Assistant: from n/a through 3.43.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-135009"
-  },
-  {
-   "id": "CVE-2026-135032",
-   "published": "2026-11-27T14:17:03+00:00",
-   "score": 7.5,
-   "severity": "HIGH",
-   "summary": "Missing Authorization vulnerability in Everest Forms Everest Forms everest-forms allows Exploiting Incorrectly Configured Access Control Security Levels.This issue affects Everest Forms: from n/a through 3.6.4.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-135032"
-  },
-  {
-   "id": "CVE-2026-135048",
-   "published": "2026-11-27T14:17:03+00:00",
-   "score": 8.8,
-   "severity": "HIGH",
-   "summary": "Incorrect Privilege Assignment vulnerability in weDevs WP ERP erp allows Privilege Escalation.This issue affects WP ERP: from n/a through 2.0.0.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-135048"
-  },
-  {
-   "id": "CVE-2026-135278",
-   "published": "2026-11-27T14:17:03+00:00",
-   "score": 5.3,
-   "severity": "MEDIUM",
-   "summary": "A vulnerability has been identified in Mendix Runtime V10 (All versions < V10.24.29), Mendix Runtime V11 (All versions < V11.17.0), Mendix Runtime V11.12 (All versions < V11.12.8), Mendix Runtime V11.6 (All versions < V11.6.13), Mendix Runtime V9 (All versions < V9.24.45). Affected versions of Mend...",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-135278"
-  },
-  {
-   "id": "CVE-2026-124727",
-   "published": "2026-11-27T14:17:02+00:00",
-   "score": 6.5,
-   "severity": "MEDIUM",
-   "summary": "Incorrect handling of obsolete record types during zone AXFR to Bind backend will cause the zone to fail to load afterwards, requiring manual intervention to edit the zone file.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-124727"
-  },
-  {
-   "id": "CVE-2026-124728",
-   "published": "2026-11-27T14:17:02+00:00",
-   "score": 7.5,
-   "severity": "HIGH",
-   "summary": "Incomplete GSS negotiation, as well as TKEY context deletion while a pending operation will need to be signed with that key, can lead to a crash.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-124728"
-  },
-  {
-   "id": "CVE-2026-124981",
-   "published": "2026-11-27T14:17:02+00:00",
-   "score": 9.4,
-   "severity": "CRITICAL",
-   "summary": "A vulnerability has been identified in Mendix OIDC Provider (Mendix 10 compatible) (All versions < V6.0.0), Mendix OIDC Provider (Mendix 11 compatible) (All versions < V6.0.0), Mendix OIDC Provider (Mendix 9 compatible) (All versions < V4.3.0). Affected versions of the module do not properly valida...",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-124981"
-  },
-  {
-   "id": "CVE-2026-134708",
-   "published": "2026-11-27T14:17:02+00:00",
-   "score": 8.6,
-   "severity": "HIGH",
-   "summary": "Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal') vulnerability in VideoWhisper.com Video Share VOD video-share-vod allows Path Traversal.This issue affects Video Share VOD: from n/a through 3.15.1.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-134708"
-  },
-  {
-   "id": "CVE-2026-134956",
-   "published": "2026-11-27T14:17:02+00:00",
-   "score": 6.5,
-   "severity": "MEDIUM",
-   "summary": "Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in Acato WP REST Cache wp-rest-cache allows Code Injection.This issue affects WP REST Cache: from n/a through 2026.4.2.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-134956"
-  },
-  {
-   "id": "CVE-2026-134982",
-   "published": "2026-11-27T14:17:02+00:00",
-   "score": 7.1,
-   "severity": "HIGH",
-   "summary": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Amauri.IO WPMobile.App wpappninja allows Stored XSS.This issue affects WPMobile.App: from n/a through 11.90.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-134982"
-  },
-  {
-   "id": "CVE-2026-134983",
-   "published": "2026-11-27T14:17:02+00:00",
-   "score": 7.1,
-   "severity": "HIGH",
-   "summary": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Muralidharan Ramasamy Push Notification for Post and BuddyPress push-notification-for-post-and-buddypress allows Stored XSS.This issue affects Push Notification for Post and BuddyPress: from n/a th...",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-134983"
-  },
-  {
-   "id": "CVE-2026-118968",
-   "published": "2026-11-27T14:17:01+00:00",
-   "score": 1.0,
-   "severity": "LOW",
-   "summary": "A denial-of-service vulnerability in the Qt WAV audio decoding of the Qt Multimedia module",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-118968"
-  },
-  {
-   "id": "CVE-2026-123757",
-   "published": "2026-11-27T14:17:01+00:00",
-   "score": 7.4,
-   "severity": "HIGH",
-   "summary": "An attacker can send a notify request that causes the root zone to be added as a secondary domain to be added to the bind backend, but causes said backend to update its configuration to an invalid one, leading to the backend no longer able to run on the next restart, requiring manual operation to f...",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-123757"
-  },
-  {
-   "id": "CVE-2026-123758",
-   "published": "2026-11-27T14:17:01+00:00",
-   "score": 4.4,
-   "severity": "MEDIUM",
-   "summary": "A race condition in the handling of the forward notification requests queue can lead to a crash if too many UDP notify packets for a given zone are received in a short time frame.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-123758"
-  },
-  {
-   "id": "CVE-2026-123759",
-   "published": "2026-11-27T14:17:01+00:00",
-   "score": 4.8,
-   "severity": "MEDIUM",
-   "summary": "A catalog zone provider can add a root zone as member and cause PowerDNS to provision it from the given source.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-123759"
-  },
-  {
-   "id": "CVE-2026-123760",
-   "published": "2026-11-27T14:17:01+00:00",
-   "score": 6.5,
-   "severity": "MEDIUM",
-   "summary": "When using the LMDB backend, performing zone rectification when the number of Empty Non-Terminal entries is larger than the max-ent-entries setting triggers a logic bug and causes the PowerDNS process to spin with the LMDB database locked.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-123760"
-  },
-  {
-   "id": "CVE-2026-123761",
-   "published": "2026-11-27T14:17:01+00:00",
-   "score": 8.2,
-   "severity": "HIGH",
-   "summary": "Various logic errors in view processing can cause incorrect cached results to be returned.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-123761"
-  },
-  {
-   "id": "CVE-2026-123762",
-   "published": "2026-11-27T14:17:01+00:00",
-   "score": 7.6,
-   "severity": "HIGH",
-   "summary": "A catalog zone update introducing a new zone which already exists, but in a different backend than the one storing the catalog zone, will cause a duplicate zone to be created in that backend, and (depending on the backend load order) may completely hide the existing zone.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-123762"
-  },
-  {
-   "id": "CVE-2026-123764",
-   "published": "2026-11-27T14:17:01+00:00",
-   "score": 7.5,
-   "severity": "HIGH",
-   "summary": "Incorrect sanitization of received data during zone AXFR to Bind backend can cause wrong or invalid data to be serialized.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-123764"
-  },
-  {
-   "id": "CVE-2026-85564",
-   "published": "2026-11-27T13:17:27+00:00",
-   "score": 4.3,
-   "severity": "MEDIUM",
-   "summary": "An attacker can trigger a large memory use by cancelling QUIC streams while DNSdist is retrieving the response from its backend. Instead of releasing the memory corresponding to the cancelled stream right away, DNSdist was mistakenly keeping it around until the end of the QUIC connection.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-85564"
-  },
-  {
-   "id": "CVE-2026-85565",
-   "published": "2026-11-27T13:17:27+00:00",
-   "score": 3.1,
-   "severity": "LOW",
-   "summary": "An attacker can trigger a synchronization issue on outgoing TCP connections between DNSdist and its backend by sending oversized DNS over HTTPS queries. This could cause the backend to refuse queries, send a server failure, or just close the TCP connection.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-85565"
   }
  ],
  "kev": [
@@ -2551,6 +2551,41 @@
  ],
  "ransomware": [
   {
+   "victim": "netprevencion.app",
+   "group": "Puppeteer",
+   "country": "AR",
+   "sector": "Technology",
+   "date": "2026-11-28T16:54:55+00:00"
+  },
+  {
+   "victim": "Chaparral Software",
+   "group": "rhysida",
+   "country": "",
+   "sector": "Technology",
+   "date": "2026-11-28T16:08:41+00:00"
+  },
+  {
+   "victim": "Decor-rest Furniture",
+   "group": "qilin",
+   "country": "CA",
+   "sector": "Retail & E-Commerce",
+   "date": "2026-11-28T16:07:37+00:00"
+  },
+  {
+   "victim": "Dirjen Imigrasi Hendarsam Marantoko membantah",
+   "group": "HYFLOCK",
+   "country": "ID",
+   "sector": "Government & Defense",
+   "date": "2026-11-28T14:52:10+00:00"
+  },
+  {
+   "victim": "Servicios Integrales de Salud SiSalud",
+   "group": "rhysida",
+   "country": "MX",
+   "sector": "Healthcare",
+   "date": "2026-11-28T13:44:57+00:00"
+  },
+  {
    "victim": "GAIA Group Srl",
    "group": "payload",
    "country": "IT",
@@ -2934,44 +2969,9 @@
    "country": "",
    "sector": "Technology",
    "date": "2026-11-26T02:05:56+00:00"
-  },
-  {
-   "victim": "Restaurant Brands International, Inc.",
-   "group": "Inception",
-   "country": "CA",
-   "sector": "Hospitality",
-   "date": "2026-11-26T01:52:28+00:00"
-  },
-  {
-   "victim": "Tessilopera",
-   "group": "medusalocker",
-   "country": "IT",
-   "sector": "Not Found",
-   "date": "2026-11-25T23:03:35+00:00"
-  },
-  {
-   "victim": "Reflex Electromechanical & Trade Co. Ltd. (Nablus pumps and elevators engineering house)",
-   "group": "PixelLeaks",
-   "country": "PS",
-   "sector": "Manufacturing",
-   "date": "2026-11-25T22:46:48+00:00"
-  },
-  {
-   "victim": "Signet Pacific Insurance Services",
-   "group": "N0n",
-   "country": "US",
-   "sector": "Financial Services",
-   "date": "2026-11-25T22:36:21+00:00"
-  },
-  {
-   "victim": "ClearPath Wealth Management",
-   "group": "N0n",
-   "country": "CA",
-   "sector": "Financial Services",
-   "date": "2026-11-25T22:25:52+00:00"
   }
  ],
- "cve_total_48h": 456,
+ "cve_total_48h": 426,
  "errors": {},
- "updated": "2026-11-28T16:55:53+00:00"
+ "updated": "2026-11-28T22:49:12+00:00"
 }
