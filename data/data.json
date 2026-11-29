@@ -547,6 +547,174 @@
  ],
  "cves": [
   {
+   "id": "CVE-2026-138108",
+   "published": "2026-11-29T03:17:10+00:00",
+   "score": 5.5,
+   "severity": "MEDIUM",
+   "summary": "A vulnerability was identified in plexand-ai plandex up to 2.2.1. This impacts the function GetPlanSettings of the file app/server/db/settings_helpers.go of the component Server. The manipulation leads to not failing securely. Remote exploitation of the attack is possible. The exploit is publicly a...",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-138108"
+  },
+  {
+   "id": "CVE-2026-138107",
+   "published": "2026-11-29T03:17:07+00:00",
+   "score": 2.1,
+   "severity": "LOW",
+   "summary": "A vulnerability was determined in nextlevelbuilder GoClaw up to 3.15.0-beta.233. This affects the function setupToolRegistry of the file cmd/gateway_setup.go of the component Gateway Sandbox. Executing a manipulation can lead to not failing securely. The attack may be launched remotely. The exploit...",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-138107"
+  },
+  {
+   "id": "CVE-2026-138106",
+   "published": "2026-11-29T03:17:06+00:00",
+   "score": 2.1,
+   "severity": "LOW",
+   "summary": "A vulnerability was found in Sipeed PicoClaw up to 0.5.3. The impacted element is the function ReloadProviderAndConfig of the file pkg/agent/agent.go of the component Process Approval Hook. Performing a manipulation results in improper authorization. The attack may be initiated remotely. The exploi...",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-138106"
+  },
+  {
+   "id": "CVE-2026-138105",
+   "published": "2026-11-29T03:17:05+00:00",
+   "score": 5.5,
+   "severity": "MEDIUM",
+   "summary": "A vulnerability has been found in ssssssss-team magic-api 2.2.2. The affected element is an unknown function of the file /magic/web/datasource/jdbc/test of the component Datasource JDBC Test Endpoint. Such manipulation of the argument driverClassName leads to code injection. The attack can be launc...",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-138105"
+  },
+  {
+   "id": "CVE-2026-138101",
+   "published": "2026-11-29T02:18:08+00:00",
+   "score": 2.1,
+   "severity": "LOW",
+   "summary": "A weakness has been identified in MassGen up to 0.1.97. This affects the function _generate_subagent_yaml_config of the file massgen/subagent/manager.py of the component Subagent Delegation System. Executing a manipulation can lead to improper authorization. The attack may be performed from remote....",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-138101"
+  },
+  {
+   "id": "CVE-2026-138102",
+   "published": "2026-11-29T02:18:08+00:00",
+   "score": 8.6,
+   "severity": "HIGH",
+   "summary": "A security vulnerability has been detected in D-Link DIR-620S 4.0.2. This vulnerability affects unknown code of the file /usr/sbin/anweb of the component Diagnostic Handler. The manipulation of the argument I leads to os command injection. It is possible to initiate the attack remotely. The exploit...",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-138102"
+  },
+  {
+   "id": "CVE-2026-138103",
+   "published": "2026-11-29T02:18:08+00:00",
+   "score": 5.5,
+   "severity": "MEDIUM",
+   "summary": "A vulnerability was detected in ssssssss-team magic-api up to 2.2.2. This issue affects the function saveFile of the file MagicResourceController.java of the component magic-api-core resource save API. The manipulation results in code injection. It is possible to launch the attack remotely. The exp...",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-138103"
+  },
+  {
+   "id": "CVE-2026-138104",
+   "published": "2026-11-29T02:18:08+00:00",
+   "score": 5.5,
+   "severity": "MEDIUM",
+   "summary": "A flaw has been found in ssssssss-team magic-api up to 2.2.2. Impacted is the function push of the file magic-api/src/main/java/org/ssssssss/magicapi/core/web/MagicWorkbenchController.java of the component Workbench Push Interface. This manipulation of the argument magic-push-target causes server-s...",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-138104"
+  },
+  {
+   "id": "CVE-2026-138099",
+   "published": "2026-11-29T01:16:58+00:00",
+   "score": 7.7,
+   "severity": "HIGH",
+   "summary": "A vulnerability was identified in Tenda AC10U 1.18.6. Affected by this vulnerability is the function readUsb of the component ATE Service. Such manipulation leads to out-of-bounds write. The attack can be executed remotely. The exploit is publicly available and might be used.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-138099"
+  },
+  {
+   "id": "CVE-2026-138100",
+   "published": "2026-11-29T01:16:58+00:00",
+   "score": 5.5,
+   "severity": "MEDIUM",
+   "summary": "A security flaw has been discovered in MassGen up to 0.1.97. Affected by this issue is the function __init__ of the file massgen/filesystem_manager/_filesystem_manager.py. Performing a manipulation results in protection mechanism failure. The attack is possible to be carried out remotely. The explo...",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-138100"
+  },
+  {
+   "id": "CVE-2026-138097",
+   "published": "2026-11-29T01:16:57+00:00",
+   "score": 6.9,
+   "severity": "MEDIUM",
+   "summary": "A vulnerability was found in weison-tech yii2-cms up to 1.0.2. This impacts the function isActive of the file AccessControl.php of the component RBAC Admin Module. The manipulation results in missing authorization. The attack may be launched remotely.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-138097"
+  },
+  {
+   "id": "CVE-2026-138098",
+   "published": "2026-11-29T01:16:57+00:00",
+   "score": 6.9,
+   "severity": "MEDIUM",
+   "summary": "A vulnerability was determined in weison-tech yii2-cms up to 1.0.2. Affected is an unknown function of the file protected/core/config/common.php of the component RBAC Authorization. This manipulation causes improper authorization. Remote exploitation of the attack is possible.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-138098"
+  },
+  {
+   "id": "CVE-2026-138093",
+   "published": "2026-11-29T00:16:58+00:00",
+   "score": 6.9,
+   "severity": "MEDIUM",
+   "summary": "A weakness has been identified in alexander-torosh yona-cms up to 0.5.0. This issue affects the function loginAction of the file app/modules/Admin/Controller/IndexController.php of the component Admin Login Endpoint. This manipulation causes sql injection. It is possible to initiate the attack remo...",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-138093"
+  },
+  {
+   "id": "CVE-2026-138094",
+   "published": "2026-11-29T00:16:58+00:00",
+   "score": 4.8,
+   "severity": "MEDIUM",
+   "summary": "A security vulnerability has been detected in ggml-org llama.cpp up to 0.6.0. Impacted is the function ggml_acc_impl of the file ggml/src/ggml.c of the component ggml Handler. Such manipulation leads to numeric truncation error. The attack can only be performed from a local environment. Upgrading t...",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-138094"
+  },
+  {
+   "id": "CVE-2026-138096",
+   "published": "2026-11-29T00:16:58+00:00",
+   "score": 6.9,
+   "severity": "MEDIUM",
+   "summary": "A vulnerability has been found in weison-tech yii2-cms up to 1.0.2. This affects an unknown function of the file protected/core/config/web.php of the component Admin Auto-Login Identity Cookie. The manipulation leads to improper authentication. The attack may be initiated remotely.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-138096"
+  },
+  {
+   "id": "CVE-2026-138092",
+   "published": "2026-11-29T00:16:57+00:00",
+   "score": 4.8,
+   "severity": "MEDIUM",
+   "summary": "A security flaw has been discovered in ggml-org llama.cpp up to 0.8.0. This vulnerability affects the function ggml_roll of the file ggml/src/ggml.c of the component Ggml Tensor Library Roll Operation. The manipulation results in integer overflow. The attack needs to be approached locally. Upgradin...",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-138092"
+  },
+  {
+   "id": "CVE-2026-84040",
+   "published": "2026-11-28T23:16:58+00:00",
+   "score": null,
+   "severity": null,
+   "summary": "Rejected reason: This CVE ID has been rejected or withdrawn by its CVE Numbering Authority.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-84040"
+  },
+  {
+   "id": "CVE-2026-138089",
+   "published": "2026-11-28T23:16:57+00:00",
+   "score": 5.5,
+   "severity": "MEDIUM",
+   "summary": "A vulnerability was found in Youzan ZanProxy up to 5.1.0. Affected by this vulnerability is the function processRedirect of the file src/core/proxy/middleware/rule.ts of the component Forwarding Rule Redirect. Performing a manipulation of the argument Target results in path traversal. Remote exploi...",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-138089"
+  },
+  {
+   "id": "CVE-2026-138090",
+   "published": "2026-11-28T23:16:57+00:00",
+   "score": 9.3,
+   "severity": "CRITICAL",
+   "summary": "A vulnerability was determined in Tenda AC10U 15.03.06.48. Affected by this issue is the function ate_ifconfig_set of the file /bin/httpd of the component ATE Service. Executing a manipulation can lead to os command injection. The attack can be executed remotely. The exploit has been publicly discl...",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-138090"
+  },
+  {
+   "id": "CVE-2026-138091",
+   "published": "2026-11-28T23:16:57+00:00",
+   "score": 9.3,
+   "severity": "CRITICAL",
+   "summary": "A vulnerability was identified in Tenda AC10U 15.03.06.48. This affects the function TendaTelnet of the file /goform/telnet of the component Web UI. The manipulation leads to missing authentication. The attack is possible to be carried out remotely. The exploit is publicly available and might be us...",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-138091"
+  },
+  {
+   "id": "CVE-2026-138088",
+   "published": "2026-11-28T23:16:56+00:00",
+   "score": 5.5,
+   "severity": "MEDIUM",
+   "summary": "A vulnerability has been found in SchneeHertz exhentai-manga-manager up to 1.6.16. Affected is the function mangaToLANraragiArchive of the file index.js of the component LAN Browsing Service. Such manipulation leads to missing authentication. The attack may be launched remotely. The exploit has bee...",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-138088"
+  },
+  {
    "id": "CVE-2026-138087",
    "published": "2026-11-28T22:16:52+00:00",
    "score": 5.5,
@@ -1977,174 +2145,6 @@
    "severity": "HIGH",
    "summary": "Dell Secure Connect Gateway - Virtual Edition, versions prior to 5.36.00.16, contains a Use of Hard-coded Cryptographic Key vulnerability. A low privileged local attacker could potentially exploit this vulnerability, leading to Information exposure.",
    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-80498"
-  },
-  {
-   "id": "CVE-2026-80499",
-   "published": "2026-11-27T14:17:06+00:00",
-   "score": 6.1,
-   "severity": "MEDIUM",
-   "summary": "Dell Secure Connect Gateway - Virtual Edition, versions prior to 5.36.00.16, contains an External Control of File Name or Path vulnerability. A low privileged local attacker could potentially exploit this vulnerability, leading to Unauthorized access.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-80499"
-  },
-  {
-   "id": "CVE-2026-80500",
-   "published": "2026-11-27T14:17:06+00:00",
-   "score": 7.7,
-   "severity": "HIGH",
-   "summary": "Dell Secure Connect Gateway - Virtual Edition, versions prior to 5.36.00.16, contains an Improper Authentication vulnerability. An unauthenticated local attacker could potentially exploit this vulnerability, leading to Unauthorized access.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-80500"
-  },
-  {
-   "id": "CVE-2026-80501",
-   "published": "2026-11-27T14:17:06+00:00",
-   "score": 7.8,
-   "severity": "HIGH",
-   "summary": "Dell Secure Connect Gateway - Virtual Edition, versions prior to 5.36.00.16, contains an Incorrect Permission Assignment for Critical Resource vulnerability. A low privileged local attacker could potentially exploit this vulnerability, leading to Denial of service.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-80501"
-  },
-  {
-   "id": "CVE-2026-80502",
-   "published": "2026-11-27T14:17:06+00:00",
-   "score": 6.8,
-   "severity": "MEDIUM",
-   "summary": "Dell Secure Connect Gateway - Virtual Edition, versions prior to 5.36.00.16, contains an Improper Certificate Validation vulnerability. An unauthenticated local attacker could potentially exploit this vulnerability, leading to Information exposure.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-80502"
-  },
-  {
-   "id": "CVE-2026-80503",
-   "published": "2026-11-27T14:17:06+00:00",
-   "score": 6.1,
-   "severity": "MEDIUM",
-   "summary": "Dell Secure Connect Gateway - Virtual Edition, versions prior to 5.36.00.16, contains an Insertion of Sensitive Information into Log File vulnerability. A low privileged local attacker could potentially exploit this vulnerability, leading to Information exposure.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-80503"
-  },
-  {
-   "id": "CVE-2026-137940",
-   "published": "2026-11-27T14:17:05+00:00",
-   "score": 5.7,
-   "severity": "MEDIUM",
-   "summary": "Pillow through 13.1.0 contains an integer overflow in the ImageMath integer divide and modulo operators (DIV_I and MOD_I in src/_imagingmath.c), which guard only against a zero divisor, so dividing INT32_MIN by -1 raises a hardware divide exception. Attackers can supply a crafted TIFF that decodes...",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-137940"
-  },
-  {
-   "id": "CVE-2026-137942",
-   "published": "2026-11-27T14:17:05+00:00",
-   "score": 5.3,
-   "severity": "MEDIUM",
-   "summary": "Roundcube Webmail before 1.6.19 and 1.7.x before 1.7.4 contains an authorization bypass in add_to_group() and remove_from_group() in program/lib/Roundcube/rcube_contacts.php, which did not verify that the contact group and the contacts belong to the current user. An authenticated user of the SQL ad...",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-137942"
-  },
-  {
-   "id": "CVE-2026-137943",
-   "published": "2026-11-27T14:17:05+00:00",
-   "score": 5.1,
-   "severity": "MEDIUM",
-   "summary": "Roundcube Webmail before 1.6.19 and 1.7.x before 1.7.4 contains a cross-site scripting vulnerability in compose_part_body() in program/actions/mail/compose.php, which converts a text/enriched message part to HTML for the HTML editor without sanitizing the result. Attackers can send a crafted email...",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-137943"
-  },
-  {
-   "id": "CVE-2026-80480",
-   "published": "2026-11-27T14:17:05+00:00",
-   "score": 6.8,
-   "severity": "MEDIUM",
-   "summary": "Dell Secure Connect Gateway - Virtual Edition, versions prior to 5.36.00.16, contains an Improper Certificate Validation vulnerability. An unauthenticated local attacker could potentially exploit this vulnerability, leading to Denial of service and Information exposure.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-80480"
-  },
-  {
-   "id": "CVE-2026-80481",
-   "published": "2026-11-27T14:17:05+00:00",
-   "score": 5.5,
-   "severity": "MEDIUM",
-   "summary": "Dell Secure Connect Gateway - Virtual Edition, versions prior to 5.36.00.16, contains an Insertion of Sensitive Information into Log File vulnerability. A low privileged local attacker could potentially exploit this vulnerability, leading to Information exposure.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-80481"
-  },
-  {
-   "id": "CVE-2026-80482",
-   "published": "2026-11-27T14:17:05+00:00",
-   "score": 3.3,
-   "severity": "LOW",
-   "summary": "Dell Secure Connect Gateway - Virtual Edition, versions prior to 5.36.00.16, contains a J2EE Bad Practices: Use of System.exit() vulnerability. A low privileged local attacker could potentially exploit this vulnerability, leading to Denial of service.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-80482"
-  },
-  {
-   "id": "CVE-2026-80483",
-   "published": "2026-11-27T14:17:05+00:00",
-   "score": 7.3,
-   "severity": "HIGH",
-   "summary": "Dell Secure Connect Gateway - Virtual Edition, versions prior to 5.36.00.16, contains an Off-by-one Error vulnerability. An unauthenticated local attacker could potentially exploit this vulnerability, leading to Session theft.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-80483"
-  },
-  {
-   "id": "CVE-2026-135923",
-   "published": "2026-11-27T14:17:04+00:00",
-   "score": 7.1,
-   "severity": "HIGH",
-   "summary": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in WPTasty AWP Classifieds another-wordpress-classifieds-plugin allows Stored XSS.This issue affects AWP Classifieds: from n/a through 4.4.10.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-135923"
-  },
-  {
-   "id": "CVE-2026-135953",
-   "published": "2026-11-27T14:17:04+00:00",
-   "score": 7.1,
-   "severity": "HIGH",
-   "summary": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in WS Form WS Form LITE ws-form allows Stored XSS.This issue affects WS Form LITE: from n/a through 1.12.19.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-135953"
-  },
-  {
-   "id": "CVE-2026-137936",
-   "published": "2026-11-27T14:17:04+00:00",
-   "score": 6.0,
-   "severity": "MEDIUM",
-   "summary": "Payload 3.25.0 before 3.90.0 and 4.0.0-canary.0 before 4.0.0-canary.34 contains an authorization bypass through a user-controlled key in its client upload handling, which used the upload collection supplied by the client instead of the one selected by the server. In deployments that use client uplo...",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-137936"
-  },
-  {
-   "id": "CVE-2026-137937",
-   "published": "2026-11-27T14:17:04+00:00",
-   "score": 6.9,
-   "severity": "MEDIUM",
-   "summary": "PDFio before 1.6.5 contains an integer underflow in _pdfioCryptoAESDecrypt() in pdfio-aes.c, which strips PKCS#7 padding before any AES block has been decrypted when an AES-encrypted string or binary value holds only its 16-byte IV. Attackers can supply a crafted AES-encrypted PDF that, when opened...",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-137937"
-  },
-  {
-   "id": "CVE-2026-137938",
-   "published": "2026-11-27T14:17:04+00:00",
-   "score": 7.3,
-   "severity": "HIGH",
-   "summary": "Sparkle before 2.9.6 contains a time-of-check time-of-use race condition in the installer's SPUInstallationData handling in AppInstaller.m, which validates the symlink-resolved download URL but performs the privileged move on the unresolved URL and checks the file type only afterwards. A local user...",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-137938"
-  },
-  {
-   "id": "CVE-2026-137939",
-   "published": "2026-11-27T14:17:04+00:00",
-   "score": 7.3,
-   "severity": "HIGH",
-   "summary": "Sparkle 2.2.0 before 2.9.6 contains a link following vulnerability in -submitInstallerAtPath: in SUInstallerLauncher.m that builds a root updater's launcher cache path inside the console user's home directory and then deletes and creates items there without rejecting symbolic links. A local console...",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-137939"
-  },
-  {
-   "id": "CVE-2026-134987",
-   "published": "2026-11-27T14:17:03+00:00",
-   "score": 8.6,
-   "severity": "HIGH",
-   "summary": "Improper Limitation of a Pathname to a Restricted Directory ('Path Traversal') vulnerability in Nickboss WordPress File Upload wp-file-upload allows Path Traversal.This issue affects WordPress File Upload: from n/a through 5.3.1.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-134987"
-  },
-  {
-   "id": "CVE-2026-134993",
-   "published": "2026-11-27T14:17:03+00:00",
-   "score": 7.5,
-   "severity": "HIGH",
-   "summary": "Path Traversal: '.../...//' vulnerability in Seraphinite Solutions Seraphinite Accelerator seraphinite-accelerator allows Path Traversal.This issue affects Seraphinite Accelerator: from n/a through 2.31.3.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-134993"
-  },
-  {
-   "id": "CVE-2026-134994",
-   "published": "2026-11-27T14:17:03+00:00",
-   "score": 9.8,
-   "severity": "CRITICAL",
-   "summary": "Deserialization of Untrusted Data vulnerability in Nitramix Revertix – Backup, Migration, Staging & Clone revertix allows Object Injection.This issue affects Revertix – Backup, Migration, Staging & Clone: from n/a through 1.0.3.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-134994"
   }
  ],
  "kev": [
@@ -2550,6 +2550,13 @@
   }
  ],
  "ransomware": [
+  {
+   "victim": "Gibson Hill, P.C. law firm (Houston, Texas)",
+   "group": "rhysida",
+   "country": "US",
+   "sector": "Professional Services",
+   "date": "2026-11-28T22:42:33+00:00"
+  },
   {
    "victim": "netprevencion.app",
    "group": "Puppeteer",
@@ -2962,16 +2969,9 @@
    "country": "KR",
    "sector": "Manufacturing",
    "date": "2026-11-26T02:06:32+00:00"
-  },
-  {
-   "victim": "Nucleon EDR",
-   "group": "everest",
-   "country": "",
-   "sector": "Technology",
-   "date": "2026-11-26T02:05:56+00:00"
   }
  ],
- "cve_total_48h": 426,
+ "cve_total_48h": 377,
  "errors": {},
- "updated": "2026-11-28T22:49:12+00:00"
+ "updated": "2026-11-29T03:46:41+00:00"
 }
