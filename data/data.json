@@ -1,6 +1,46 @@
 {
  "news": [
   {
+   "title": "Mixpanel discloses new security breach impacting customers",
+   "link": "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
+   "summary": "Analytics platform Mixpanel has disclosed a new security incident after threat actors exploited a vulnerability in third-party software to gain unauthorized access to its systems. [...]",
+   "date": "2026-12-05T20:33:30+00:00",
+   "source": "BleepingComputer",
+   "lang": "en"
+  },
+  {
+   "title": "Anthropic, OpenAI confirm flaws in cryptography securing the internet",
+   "link": "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/",
+   "summary": "Anthropic and OpenAI have disclosed that researchers at both companies independently discovered weaknesses in cryptography currently used to secure the internet. [...]",
+   "date": "2026-12-05T19:29:11+00:00",
+   "source": "BleepingComputer",
+   "lang": "en"
+  },
+  {
+   "title": "OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing",
+   "link": "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
+   "summary": "Researchers at OpenAI and Anthropic separately found the cryptography weaknesses behind this week's U.S. government warning, the two companies said today. The flaws, uncovered in recent months during tests of unreleased AI models, sit in some of the cryptogra...",
+   "date": "2026-12-05T18:12:30+00:00",
+   "source": "The Hacker News",
+   "lang": "en"
+  },
+  {
+   "title": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
+   "link": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
+   "summary": "Hackers are using autonomous artificial intelligence (AI) frameworks to attack government, law enforcement, and critical infrastructure organizations around the world, the U.S. Federal Bureau of Investigation (FBI) warned today. The campaigns have been runnin...",
+   "date": "2026-12-05T17:28:53+00:00",
+   "source": "The Hacker News",
+   "lang": "en"
+  },
+  {
+   "title": "GL.iNet admits using reverse shells on routers during breach response",
+   "link": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/",
+   "summary": "GL.iNet has confirmed it initiated reverse-shell connections to customer routers while responding to a November security breach, using an IP address security researchers had previously flagged as suspicious. [...]",
+   "date": "2026-12-05T15:05:15+00:00",
+   "source": "BleepingComputer",
+   "lang": "en"
+  },
+  {
    "title": "CTM360: Fake Google Play and App Store pages push casino scams",
    "link": "https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams/",
    "summary": "[...]",
@@ -161,51 +201,11 @@
    "lang": "pl"
   },
   {
-   "title": "Woolworths discloses data breach affecting up to 14 million Australians",
-   "link": "https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/",
-   "summary": "Woolworths Group, the largest supermarket chain in Australia and New Zealand, said today that attackers accessed a customer database containing the personal information of up to 14 million Australians. [...]",
-   "date": "2026-12-04T08:38:40+00:00",
-   "source": "BleepingComputer",
-   "lang": "en"
-  },
-  {
-   "title": "Hackers exploit new Acronis Backup vulnerability in the wild",
-   "link": "https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/",
-   "summary": "Acronis has released hotfixes for an actively exploited vulnerability in its cPanel, WebHost Manager (WHM), and Plesk backup extension. [...]",
-   "date": "2026-12-04T07:37:14+00:00",
-   "source": "BleepingComputer",
-   "lang": "en"
-  },
-  {
    "title": "New Unpatched Zimbra Flaw Lets Hackers Keep Mailbox Access Even After Password Resets",
    "link": "https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html",
    "summary": "An attacker who takes over a mailbox in Zimbra Collaboration Suite, a self-hosted email and calendar platform, can quietly retain access after the owner changes their password, cybersecurity company Rapid7 said on Wednesday. The technique is one of nine vulne...",
    "date": "2026-12-04T07:26:58+00:00",
    "source": "The Hacker News",
-   "lang": "en"
-  },
-  {
-   "title": "U.K. to Ban Hospitals, Schools, and Critical Infrastructure From Paying Ransomware Gangs",
-   "link": "https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html",
-   "summary": "The U.K. government has announced plans to bar public sector entities and critical national infrastructure (CNI) providers from paying ransomware gangs in an attempt to tackle cybercrime and cut the financial motive that underpins the scheme. As part of the N...",
-   "date": "2026-12-04T07:08:57+00:00",
-   "source": "The Hacker News",
-   "lang": "en"
-  },
-  {
-   "title": "Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign",
-   "link": "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html",
-   "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Thursday added a high-severity security flaw impacting the Acronis Backup plugin for cPanel and WebHost Manager (WHM) and the Acronis Backup extension for Plesk for Linux to its Known Exploit...",
-   "date": "2026-12-04T04:19:14+00:00",
-   "source": "The Hacker News",
-   "lang": "en"
-  },
-  {
-   "title": "DoorDash discloses data breach caused by AI-powered cyberattack",
-   "link": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/",
-   "summary": "DoorDash is notifying users of a data breach after threat actors used automated AI tools to breach the company's systems and steal customer information. [...]",
-   "date": "2026-12-04T01:08:48+00:00",
-   "source": "BleepingComputer",
    "lang": "en"
   },
   {
@@ -546,6 +546,262 @@
   }
  ],
  "cves": [
+  {
+   "id": "CVE-2026-145098",
+   "published": "2026-12-05T18:17:14+00:00",
+   "score": 2.1,
+   "severity": "LOW",
+   "summary": "A vulnerability was detected in itsourcecode Restaurant Management System 1.0. This issue affects some unknown processing of the file /admin/combo_save.php. The manipulation of the argument Name results in sql injection. The attack can be launched remotely. The exploit is now public and may be used.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-145098"
+  },
+  {
+   "id": "CVE-2026-144994",
+   "published": "2026-12-05T18:17:13+00:00",
+   "score": 9.3,
+   "severity": "CRITICAL",
+   "summary": "A security flaw has been discovered in TOTOLINK CA1200-PoE 5.9c.3994_B20190326. Affected by this issue is some unknown functionality of the file web_cste/cgi-bin/downloadFlile.cgi. Performing a manipulation of the argument QUERY_STRING results in os command injection. It is possible to initiate the...",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-144994"
+  },
+  {
+   "id": "CVE-2026-144991",
+   "published": "2026-12-05T17:17:25+00:00",
+   "score": 8.6,
+   "severity": "HIGH",
+   "summary": "A vulnerability was determined in TOTOLINK CA1200-PoE 5.9c.3994_B20190326. Affected is the function recvUpgradeNewFw in the library lib/cste_modules/ap.so. This manipulation of the argument fwUrl/magicid causes os command injection. The attack is possible to be carried out remotely. The exploit has...",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-144991"
+  },
+  {
+   "id": "CVE-2026-144993",
+   "published": "2026-12-05T17:17:25+00:00",
+   "score": 8.6,
+   "severity": "HIGH",
+   "summary": "A vulnerability was identified in TOTOLINK CA1200-PoE 5.9c.3994_B20190326. Affected by this vulnerability is the function setUpgradeFW in the library lib/cste_modules/upgrade.so of the component Web Management Interface. Such manipulation of the argument FileName leads to os command injection. The...",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-144993"
+  },
+  {
+   "id": "CVE-2026-144990",
+   "published": "2026-12-05T16:18:28+00:00",
+   "score": 9.3,
+   "severity": "CRITICAL",
+   "summary": "A vulnerability was found in TOTOLINK CA1200-PoE 5.9c.3994_B20190326. This impacts the function NTPSyncWithHost in the library lib/cste_modules/system.so. The manipulation of the argument hostTime results in os command injection. The attack can be executed remotely. The exploit has been made public...",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-144990"
+  },
+  {
+   "id": "CVE-2026-144941",
+   "published": "2026-12-05T16:18:27+00:00",
+   "score": 5.1,
+   "severity": "MEDIUM",
+   "summary": "A vulnerability was identified in Tenda AC5 03.03.14.11. This affects an unknown part of the component Web Management Interface. The manipulation of the argument http_passwd leads to cleartext storage of sensitive information. It is possible to initiate the attack remotely.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-144941"
+  },
+  {
+   "id": "CVE-2026-144988",
+   "published": "2026-12-05T16:18:27+00:00",
+   "score": 9.3,
+   "severity": "CRITICAL",
+   "summary": "A vulnerability has been found in TOTOLINK CA1200-PoE 5.9c.3994_B20190326. This affects the function Form_Login of the file /bin/lighttpd. The manipulation of the argument authCode leads to improper authentication. Remote exploitation of the attack is possible. The exploit has been disclosed to the...",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-144988"
+  },
+  {
+   "id": "CVE-2026-143982",
+   "published": "2026-12-05T16:18:26+00:00",
+   "score": 5.3,
+   "severity": "MEDIUM",
+   "summary": "Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in WP SYNTEX Polylang polylang allows Code Injection.This issue affects Polylang: from n/a before 3.9.2.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-143982"
+  },
+  {
+   "id": "CVE-2026-141061",
+   "published": "2026-12-05T16:18:25+00:00",
+   "score": 7.5,
+   "severity": "HIGH",
+   "summary": "Missing Authorization vulnerability in WPFunnels Team WPFunnels wpfunnels allows Exploiting Incorrectly Configured Access Control Security Levels.This issue affects WPFunnels: from n/a before 3.13.10.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-141061"
+  },
+  {
+   "id": "CVE-2026-141087",
+   "published": "2026-12-05T16:18:25+00:00",
+   "score": 8.8,
+   "severity": "HIGH",
+   "summary": "Cross-Site Request Forgery (CSRF) vulnerability in WPFunnels Team Mail Mint mail-mint allows Cross Site Request Forgery.This issue affects Mail Mint: from n/a before 1.32.2.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-141087"
+  },
+  {
+   "id": "CVE-2026-141056",
+   "published": "2026-12-05T16:18:24+00:00",
+   "score": 9.8,
+   "severity": "CRITICAL",
+   "summary": "Deserialization of Untrusted Data vulnerability in ExpressTech Quiz And Survey Master quiz-master-next allows Object Injection.This issue affects Quiz And Survey Master: from n/a before 11.3.3.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-141056"
+  },
+  {
+   "id": "CVE-2026-141014",
+   "published": "2026-12-05T16:18:22+00:00",
+   "score": 7.1,
+   "severity": "HIGH",
+   "summary": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Exactly WWW LLC EWWW Image Optimizer ewww-image-optimizer allows Stored XSS.This issue affects EWWW Image Optimizer: from n/a before 8.9.3.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-141014"
+  },
+  {
+   "id": "CVE-2026-137989",
+   "published": "2026-12-05T16:18:14+00:00",
+   "score": 6.5,
+   "severity": "MEDIUM",
+   "summary": "Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in SpeedyCache SpeedyCache speedycache allows Code Injection.This issue affects SpeedyCache: from n/a before 1.4.4.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-137989"
+  },
+  {
+   "id": "CVE-2026-136050",
+   "published": "2026-12-05T16:18:12+00:00",
+   "score": 7.1,
+   "severity": "HIGH",
+   "summary": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Bold Grid W3 Total Cache w3-total-cache allows Stored XSS.This issue affects W3 Total Cache: from n/a before 2.11.1.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-136050"
+  },
+  {
+   "id": "CVE-2026-145575",
+   "published": "2026-12-05T15:17:36+00:00",
+   "score": 5.1,
+   "severity": "MEDIUM",
+   "summary": "HAXcms Node.js 25.0.0 before 26.11.0 contains a stored cross-site scripting vulnerability that allows authenticated users with media upload permission to bypass the files/ HTML download guard using percent-encoded paths. Attackers can upload an HTML file containing script and send victims links lik...",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-145575"
+  },
+  {
+   "id": "CVE-2026-145576",
+   "published": "2026-12-05T15:17:36+00:00",
+   "score": 4.8,
+   "severity": "MEDIUM",
+   "summary": "SQLite 3.23.0 before 3.53.2 contains a heap buffer over-read vulnerability in the zipfile extension that allows attackers to leak heap memory via embedded NUL bytes in ZIP entry filenames. Attackers can supply a crafted ZIP archive that, when modified and committed through the zipfile virtual table...",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-145576"
+  },
+  {
+   "id": "CVE-2026-145577",
+   "published": "2026-12-05T15:17:36+00:00",
+   "score": 2.0,
+   "severity": "LOW",
+   "summary": "SQLite before 3.54.0 contains an authorizer bypass vulnerability in xferOptimization() that allows attackers to read protected tables by skipping SQLITE_SELECT and SQLITE_READ authorizer checks. Attackers submitting untrusted SQL can run INSERT INTO dst SELECT * FROM src into a schema-compatible ta...",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-145577"
+  },
+  {
+   "id": "CVE-2026-145570",
+   "published": "2026-12-05T15:17:35+00:00",
+   "score": 6.8,
+   "severity": "MEDIUM",
+   "summary": "Copier 8.0.0 before 9.17.2 contains an arbitrary file read vulnerability that allows malicious templates to read files outside the template root via symlinks followed by the Jinja FileSystemLoader. Attackers can ship a symlink, enable _preserve_symlinks, and reference it with an include tag to rend...",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-145570"
+  },
+  {
+   "id": "CVE-2026-145571",
+   "published": "2026-12-05T15:17:35+00:00",
+   "score": 8.3,
+   "severity": "HIGH",
+   "summary": "Mesop before 1.3.5 contains a class-level attribute pollution vulnerability in _recursive_update_dataclass_from_json_obj() that allows unauthenticated attackers to modify shared class attributes via crafted state JSON. Attackers can send /__ui__ UserEvent state walking non-dunder keys into class-le...",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-145571"
+  },
+  {
+   "id": "CVE-2026-145572",
+   "published": "2026-12-05T15:17:35+00:00",
+   "score": 8.8,
+   "severity": "HIGH",
+   "summary": "Verbb Formie for Craft CMS 1.4.22 before 1.7.0, 2.x before 2.2.34, and 3.x before 3.1.37 contains a server-side template injection vulnerability that allows unauthenticated attackers to evaluate Twig expressions via query parameters merged into form redirect URLs. Attackers can submit a public form...",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-145572"
+  },
+  {
+   "id": "CVE-2026-145573",
+   "published": "2026-12-05T15:17:35+00:00",
+   "score": 6.3,
+   "severity": "MEDIUM",
+   "summary": "UltraJSON 4.2.0 before 6.0.0 contains a memory leak in Object_beginTypeContext() that fails to release objects returned by a caller-supplied default handler. Attackers who can repeatedly trigger encoding of values whose default handler returns non-serializable objects leak one object per failed cal...",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-145573"
+  },
+  {
+   "id": "CVE-2026-145574",
+   "published": "2026-12-05T15:17:35+00:00",
+   "score": 6.9,
+   "severity": "MEDIUM",
+   "summary": "Maddy 0.5.0 before 0.9.7 contains a timing discrepancy in the auth.ldap AuthPlain search mode that allows unauthenticated attackers to enumerate LDAP usernames. Attackers can send SMTP or IMAP AUTH PLAIN attempts and measure the extra LDAP bind latency to identify valid usernames for targeted passw...",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-145574"
+  },
+  {
+   "id": "CVE-2026-145565",
+   "published": "2026-12-05T15:17:34+00:00",
+   "score": 7.1,
+   "severity": "HIGH",
+   "summary": "SiYuan before 3.9.0-alpha.14 contains a denial of service vulnerability in processBase64Img() that decodes base64 images without enforcing pixel limits. Attackers can supply small PNGs declaring huge dimensions via clipped, pasted, or imported HTML to exhaust kernel memory and crash the SiYuan kern...",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-145565"
+  },
+  {
+   "id": "CVE-2026-145566",
+   "published": "2026-12-05T15:17:34+00:00",
+   "score": 6.8,
+   "severity": "MEDIUM",
+   "summary": "SiYuan before 3.9.0-alpha.14 contains a denial of service vulnerability that allows attackers to exhaust disk space by supplying a zip bomb extracted through /api/archive/unzip or the MCP unzip tool. Attackers can place a small, highly compressed ZIP in the victim's workspace that, when extracted b...",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-145566"
+  },
+  {
+   "id": "CVE-2026-145567",
+   "published": "2026-12-05T15:17:34+00:00",
+   "score": 6.8,
+   "severity": "MEDIUM",
+   "summary": "SiYuan before 3.9.0-alpha.14 contains a denial of service vulnerability that allows attackers to exhaust disk and memory by supplying oversized or highly compressed import packages. Attackers can trick an administrator into importing a crafted zip through importConf or sync-provider import handlers...",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-145567"
+  },
+  {
+   "id": "CVE-2026-145568",
+   "published": "2026-12-05T15:17:34+00:00",
+   "score": 5.3,
+   "severity": "MEDIUM",
+   "summary": "rhukster dom-sanitizer 1.0.10 before 1.0.13 contains a CSS filter bypass vulnerability in hasDangerousStyleContent() that allows attackers to retain external resource references by using image-set() or -webkit-image-set(). Attackers can submit HTML or SVG markup, such as SVG uploads, whose sanitize...",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-145568"
+  },
+  {
+   "id": "CVE-2026-145569",
+   "published": "2026-12-05T15:17:34+00:00",
+   "score": 6.0,
+   "severity": "MEDIUM",
+   "summary": "lockfile-lint-api 5.2.1 before 5.10.0 contains a validation bypass vulnerability in ValidatePackageNames.validate() that allows attackers to evade package name checks by using dot segments in resolved URLs. Attackers can submit a crafted lockfile declaring a trusted package name with a resolved pat...",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-145569"
+  },
+  {
+   "id": "CVE-2026-144937",
+   "published": "2026-12-05T15:17:33+00:00",
+   "score": 9.4,
+   "severity": "CRITICAL",
+   "summary": "A vulnerability has been found in Tenda AC5 03.03.14.11. Affected is the function app_set_ucloud_info_manage_en of the component ucloud. Such manipulation leads to stack-based buffer overflow. The attack can be executed remotely.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-144937"
+  },
+  {
+   "id": "CVE-2026-144939",
+   "published": "2026-12-05T15:17:33+00:00",
+   "score": 8.5,
+   "severity": "HIGH",
+   "summary": "A vulnerability was found in Tenda AC5 03.03.14.11. Affected by this vulnerability is the function app_set_ucloud_info_clear_account of the component ucloud. Performing a manipulation of the argument ucloud_need_clear_acc results in stack-based buffer overflow. The attack requires a local approach....",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-144939"
+  },
+  {
+   "id": "CVE-2026-145563",
+   "published": "2026-12-05T15:17:33+00:00",
+   "score": 8.2,
+   "severity": "HIGH",
+   "summary": "JaVers javers-persistence-sql 5.13.0 before 7.13.1 contains an sql injection vulnerability that allows attackers to inject SQL by supplying property names to withChangedProperty() or withChangedPropertyIn(). Attackers can break out of the unescaped changed_properties LIKE literal in SnapshotQuery.a...",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-145563"
+  },
+  {
+   "id": "CVE-2026-145564",
+   "published": "2026-12-05T15:17:33+00:00",
+   "score": 8.2,
+   "severity": "HIGH",
+   "summary": "ClassGraph before 4.8.201, 5.x before 5.0.3, and 6.x before 6.0.3 contains a denial of service vulnerability that allows attackers to exhaust memory by supplying archives with unbounded deflated entries. Attackers can provide a crafted jar or zip whose small entry inflates to hundreds of megabytes...",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-145564"
+  },
+  {
+   "id": "CVE-2026-137991",
+   "published": "2026-12-05T15:17:17+00:00",
+   "score": 6.5,
+   "severity": "MEDIUM",
+   "summary": "Improper Neutralization of Script-Related HTML Tags in a Web Page (Basic XSS) vulnerability in SpeedyCache SpeedyCache speedycache allows Code Injection.This issue affects SpeedyCache: from n/a before 1.4.4.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-137991"
+  },
   {
    "id": "CVE-2026-81232",
    "published": "2026-12-05T14:17:20+00:00",
@@ -1889,262 +2145,6 @@
    "severity": "HIGH",
    "summary": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Datasolution AcyMailing SMTP Newsletter acymailing allows Stored XSS.This issue affects AcyMailing SMTP Newsletter: from n/a before 11.2.0.",
    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-135925"
-  },
-  {
-   "id": "CVE-2026-135934",
-   "published": "2026-12-05T13:18:05+00:00",
-   "score": 7.1,
-   "severity": "HIGH",
-   "summary": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Stéphane Bouey Falang multilanguage falang allows Reflected XSS.This issue affects Falang multilanguage: from n/a through 1.4.7.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-135934"
-  },
-  {
-   "id": "CVE-2026-131736",
-   "published": "2026-12-05T13:18:04+00:00",
-   "score": 7.1,
-   "severity": "HIGH",
-   "summary": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in HTMega HT Mega ht-mega-for-elementor allows Stored XSS.This issue affects HT Mega: from n/a before 3.2.10.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-131736"
-  },
-  {
-   "id": "CVE-2026-130620",
-   "published": "2026-12-05T13:18:03+00:00",
-   "score": 8.8,
-   "severity": "HIGH",
-   "summary": "Deserialization of Untrusted Data vulnerability in Zephyr Project Manager Zephyr Project Manager zephyr-project-manager allows Object Injection.This issue affects Zephyr Project Manager: from n/a before 3.3.300.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-130620"
-  },
-  {
-   "id": "CVE-2026-144919",
-   "published": "2026-12-05T11:17:43+00:00",
-   "score": 2.1,
-   "severity": "LOW",
-   "summary": "A weakness has been identified in eosphoros-ai DB-GPT up to 0.8.3. Affected is the function get_db_config of the file packages/dbgpt-serve/src/dbgpt_serve/datasource/manages/connect_config_db.py of the component Datasource Management. Executing a manipulation of the argument db_name can lead to inc...",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-144919"
-  },
-  {
-   "id": "CVE-2026-133890",
-   "published": "2026-12-05T11:17:42+00:00",
-   "score": 7.4,
-   "severity": "HIGH",
-   "summary": "undici is an HTTP client for Node.js. In versions 7.30.1 through 7.30.3 and 8.12.2 through 8.14.0, the fix for the cross-origin redirect cache poisoning issues CVE-2026-109829 and CVE-2026-116592 stores a response only when every hop in the redirect history is on the cache key's origin, but each ho...",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-133890"
-  },
-  {
-   "id": "CVE-2026-135194",
-   "published": "2026-12-05T11:17:42+00:00",
-   "score": 5.9,
-   "severity": "MEDIUM",
-   "summary": "undici is an HTTP client for Node.js. In versions 7.29.1 through 7.30.3 and 8.10.2 through 8.14.0, when a dispatcher is composed with the dump and retry interceptors and the application discards a response body with the documented dump method, a malicious or faulty server that announces a larger co...",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-135194"
-  },
-  {
-   "id": "CVE-2026-141076",
-   "published": "2026-12-05T11:17:42+00:00",
-   "score": 6.5,
-   "severity": "MEDIUM",
-   "summary": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Datasolution AcyMailing SMTP Newsletter acymailing allows Stored XSS.This issue affects AcyMailing SMTP Newsletter: from n/a before 11.2.0.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-141076"
-  },
-  {
-   "id": "CVE-2026-144918",
-   "published": "2026-12-05T11:17:42+00:00",
-   "score": 2.1,
-   "severity": "LOW",
-   "summary": "A security flaw has been discovered in eosphoros-ai DB-GPT up to 0.8.3. This impacts the function get_connector of the file packages/dbgpt-serve/src/dbgpt_serve/datasource/manages/connector_manager.py of the component Datasource Connector Manager. Performing a manipulation of the argument db_name r...",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-144918"
-  },
-  {
-   "id": "CVE-2026-132045",
-   "published": "2026-12-05T11:17:41+00:00",
-   "score": 3.7,
-   "severity": "LOW",
-   "summary": "undici is an HTTP client for Node.js. In versions 7.29.0 through 7.30.3 and 8.9.0 through 8.14.0, when the RFC 9111 cache interceptor is in use, undici parses the server's Cache-Control and Vary response headers with an optional-whitespace trimming helper whose regular expression backtracks quadrat...",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-132045"
-  },
-  {
-   "id": "CVE-2026-129981",
-   "published": "2026-12-05T11:17:40+00:00",
-   "score": 6.5,
-   "severity": "MEDIUM",
-   "summary": "undici is an HTTP client for Node.js. In versions 7.17.0 through 7.30.3 and 8.0.0 through 8.14.0, when the cache interceptor is used with a shared cache and serves a response inside its stale-while-revalidate window, it revalidates the stored response in the background, and if that background 304 N...",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-129981"
-  },
-  {
-   "id": "CVE-2026-145539",
-   "published": "2026-12-05T10:17:36+00:00",
-   "score": 4.4,
-   "severity": "MEDIUM",
-   "summary": "A vulnerability was found in rpm-ostree where the component checks an incorrect internal name when determining which authorization is required to install locally supplied packages in file-override mode. As a result, the dedicated authorization for installing locally supplied packages is never reque...",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-145539"
-  },
-  {
-   "id": "CVE-2026-48963",
-   "published": "2026-12-05T10:17:36+00:00",
-   "score": null,
-   "severity": null,
-   "summary": "Solr's RuleBasedAuthorizationPlugin associates the wrong permission with several endpoints in versions 6.0.0 through 9.10.1 (as well as 10.0.0). Because of this mis-association, in two specific cases \"read\"-permissioned users were able to access endpoints that performed write operations and should'...",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-48963"
-  },
-  {
-   "id": "CVE-2026-92711",
-   "published": "2026-12-05T10:17:36+00:00",
-   "score": 4.3,
-   "severity": "MEDIUM",
-   "summary": "The Events Manager – Calendar, Bookings, Tickets, and more! plugin for WordPress is vulnerable to Insecure Direct Object Reference in versions up to, and including, 7.4.3 via the POST /wp-json/events-manager/v1/media REST endpoint. This is due to the endpoint's permission callback only verifying th...",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-92711"
-  },
-  {
-   "id": "CVE-2026-96610",
-   "published": "2026-12-05T10:17:36+00:00",
-   "score": 6.5,
-   "severity": "MEDIUM",
-   "summary": "The Events Manager – Calendar, Bookings, Tickets, Appointments and more! plugin for WordPress is vulnerable to generic SQL Injection via 'scope[name]' Parameter in all versions up to, and including, 7.4.6 due to insufficient escaping on the user supplied parameter and lack of sufficient preparation...",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-96610"
-  },
-  {
-   "id": "CVE-2026-97018",
-   "published": "2026-12-05T10:17:36+00:00",
-   "score": 7.2,
-   "severity": "HIGH",
-   "summary": "The Events Manager – Calendar, Bookings, Tickets, Appointments and more! plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'booking_id' parameter in all versions up to, and including, 7.4.8 due to insufficient input sanitization and output escaping. This makes it possible fo...",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-97018"
-  },
-  {
-   "id": "CVE-2026-144301",
-   "published": "2026-12-05T10:17:35+00:00",
-   "score": 6.9,
-   "severity": "MEDIUM",
-   "summary": "Joomla Extension - joomshopping.com - Predictable download token for paid files in JoomShopping < 5.11.1 - The download hash for purchased files was derived from predictable values (order time, order total and user id) without a secret, allowing unauthenticated attackers to guess valid hashes and d...",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-144301"
-  },
-  {
-   "id": "CVE-2026-144348",
-   "published": "2026-12-05T10:17:35+00:00",
-   "score": 3.7,
-   "severity": "LOW",
-   "summary": "undici is an HTTP client for Node.js. In versions 5.16.0 through 6.29.1, 7.0.0 through 7.30.3, and 8.0.0 through 8.14.0, ProxyAgent adds the proxy credentials (from the auth or token options, or the username and password in the proxy URL) as a proxy-authorization entry directly on the headers objec...",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-144348"
-  },
-  {
-   "id": "CVE-2026-144916",
-   "published": "2026-12-05T10:17:35+00:00",
-   "score": 5.5,
-   "severity": "MEDIUM",
-   "summary": "A vulnerability was determined in eosphoros-ai DB-GPT up to 0.8.3. The impacted element is an unknown function of the file packages/dbgpt-serve/src/dbgpt_serve/connector/api/endpoints.py of the component Connector Serve API. This manipulation causes missing authentication. The attack can be initiat...",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-144916"
-  },
-  {
-   "id": "CVE-2026-144917",
-   "published": "2026-12-05T10:17:35+00:00",
-   "score": 6.9,
-   "severity": "MEDIUM",
-   "summary": "A vulnerability was identified in eosphoros-ai DB-GPT up to 0.8.2. This affects the function download_agent_file of the file packages/dbgpt-app/src/dbgpt_app/openapi/api_v1/agentic_data_api.py of the component Agentic Data API. Such manipulation of the argument file_path leads to files or directori...",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-144917"
-  },
-  {
-   "id": "CVE-2026-141996",
-   "published": "2026-12-05T10:17:34+00:00",
-   "score": 7.4,
-   "severity": "HIGH",
-   "summary": "undici is an HTTP client for Node.js. In versions 6.8.0 through 6.29.1, 7.0.0 through 7.30.3, and 8.0.0 through 8.14.0, the redirect interceptor builds each follow-up request from the options of the previous one and, on a cross-origin redirect, kept the TLS servername of the first request, so the r...",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-141996"
-  },
-  {
-   "id": "CVE-2026-141997",
-   "published": "2026-12-05T10:17:34+00:00",
-   "score": 7.5,
-   "severity": "HIGH",
-   "summary": "undici is an HTTP client for Node.js. In versions 6.26.0 through 6.29.1, 7.26.0 through 7.30.3, and 8.3.0 through 8.4.0, the HTTP/1.1 client asserts that the response parser is not paused when the connection ends, but the parser is paused whenever the application applies backpressure to a response...",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-141997"
-  },
-  {
-   "id": "CVE-2026-142132",
-   "published": "2026-12-05T10:17:34+00:00",
-   "score": 6.4,
-   "severity": "MEDIUM",
-   "summary": "The BuddyX theme for WordPress is vulnerable to Stored Cross-Site Scripting via the 'comment' parameter in all versions up to, and including, 5.3.0 due to insufficient input sanitization and output escaping. This makes it possible for authenticated attackers, with subscriber-level access and above,...",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-142132"
-  },
-  {
-   "id": "CVE-2026-142509",
-   "published": "2026-12-05T10:17:34+00:00",
-   "score": 7.2,
-   "severity": "HIGH",
-   "summary": "The InPost PL plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'extensions.inpost.inpost-parcel-locker-id (Store API) / parcel_machine_id (classic)' parameter in all versions up to, and including, 2.0.1 due to insufficient input sanitization and output escaping. This makes...",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-142509"
-  },
-  {
-   "id": "CVE-2026-142640",
-   "published": "2026-12-05T10:17:34+00:00",
-   "score": 9.8,
-   "severity": "CRITICAL",
-   "summary": "The FireBox – WooCommerce Popup Builder, Exit Intent Popup, Email Optin & Cart Abandonment plugin for WordPress is vulnerable to Privilege Escalation via Administrator Account Takeover in all versions up to, and including, 3.1.17 This is due to the `[fboxNavigationMenu]` and `[firebox.navigationMen...",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-142640"
-  },
-  {
-   "id": "CVE-2026-142685",
-   "published": "2026-12-05T10:17:34+00:00",
-   "score": 9.8,
-   "severity": "CRITICAL",
-   "summary": "The Essential Widgets plugin for WordPress is vulnerable to Privilege Escalation via Administrator Account Takeover in all versions up to, and including, 3.2.1 This is due to the `ew_tags_render_shortcode()` function in `includes/ew-block/blocks/ew-tags/index.php` copying the attacker-supplied `top...",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-142685"
-  },
-  {
-   "id": "CVE-2026-139839",
-   "published": "2026-12-05T10:17:33+00:00",
-   "score": 5.9,
-   "severity": "MEDIUM",
-   "summary": "undici is an HTTP client for Node.js. In versions 7.17.0 through 7.30.3 and 8.0.0 through 8.14.0, when a shared cache interceptor serves a stale entry inside its stale-while-revalidate window and revalidates it in the background, a 304 Not Modified response that adds a Vary field the stored respons...",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-139839"
-  },
-  {
-   "id": "CVE-2026-139849",
-   "published": "2026-12-05T10:17:33+00:00",
-   "score": 7.4,
-   "severity": "HIGH",
-   "summary": "undici is an HTTP client for Node.js. In versions 6.14.0 through 6.29.1, 7.0.0 through 7.30.3, and 8.0.0 through 8.14.0, EnvHttpProxyAgent picks a direct or proxied route for each request from the HTTP_PROXY, HTTPS_PROXY, and NO_PROXY environment variables but applies the application's target TLS o...",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-139849"
-  },
-  {
-   "id": "CVE-2026-140273",
-   "published": "2026-12-05T10:17:33+00:00",
-   "score": 4.3,
-   "severity": "MEDIUM",
-   "summary": "The Booking for Appointments and Events Calendar – Amelia plugin for WordPress is vulnerable to Sensitive Information Exposure in all versions up to, and including, 2.4.15 via the 'id' parameter. This makes it possible for authenticated attackers, with subscriber-level access and above, to extract...",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-140273"
-  },
-  {
-   "id": "CVE-2026-141423",
-   "published": "2026-12-05T10:17:33+00:00",
-   "score": 6.1,
-   "severity": "MEDIUM",
-   "summary": "The Like Button Rating ♥ LikeBtn plugin for WordPress is vulnerable to Stored Cross-Site Scripting via the 'item[]' parameter in all versions up to, and including, 2.6.66 due to insufficient input sanitization and output escaping. This makes it possible for unauthenticated attackers to inject arbit...",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-141423"
-  },
-  {
-   "id": "CVE-2026-137980",
-   "published": "2026-12-05T10:17:32+00:00",
-   "score": 7.5,
-   "severity": "HIGH",
-   "summary": "undici is an HTTP client for Node.js. In versions 7.0.0 through 7.30.3 and 8.0.0 through 8.14.0, the built-in cache stores, MemoryCacheStore and SqliteCacheStore, count response body bytes against their byte limits but hold each delivered body chunk as a separate Buffer, so a malicious or compromis...",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-137980"
-  },
-  {
-   "id": "CVE-2026-137987",
-   "published": "2026-12-05T10:17:32+00:00",
-   "score": 7.5,
-   "severity": "HIGH",
-   "summary": "undici is an HTTP client for Node.js. In versions 7.17.0 through 7.30.3 and 8.0.0 through 8.14.0, a malicious or compromised HTTP/2 origin can hold a request open without ever opening a stream, either by advertising a maximum of zero concurrent streams or while an extended CONNECT request such as a...",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-137987"
-  },
-  {
-   "id": "CVE-2026-138000",
-   "published": "2026-12-05T10:17:32+00:00",
-   "score": 7.5,
-   "severity": "HIGH",
-   "summary": "undici is an HTTP client for Node.js. In versions 8.12.0 through 8.14.0, when an application composes the retry interceptor outside an interceptor that normalizes request headers, such as dns, cache, or deduplicate, and passes request headers as an array of name and value pairs, an origin that send...",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-138000"
   }
  ],
  "kev": [
@@ -2551,6 +2551,62 @@
  ],
  "ransomware": [
   {
+   "victim": "UNKNOWN - United States",
+   "group": "Vexy Ransomware",
+   "country": "US",
+   "sector": "Not Found",
+   "date": "2026-12-05T16:56:20+00:00"
+  },
+  {
+   "victim": "Hunza Group",
+   "group": "lamashtu",
+   "country": "PK",
+   "sector": "Other",
+   "date": "2026-12-05T16:36:21+00:00"
+  },
+  {
+   "victim": "iDocket",
+   "group": "Wallstreet",
+   "country": "US",
+   "sector": "Professional Services",
+   "date": "2026-12-05T15:29:09+00:00"
+  },
+  {
+   "victim": "Enteracloud",
+   "group": "qilin",
+   "country": "US",
+   "sector": "Technology",
+   "date": "2026-12-05T14:17:56+00:00"
+  },
+  {
+   "victim": "Leware Construction Company of Florida",
+   "group": "akira",
+   "country": "US",
+   "sector": "Manufacturing",
+   "date": "2026-12-05T12:27:13+00:00"
+  },
+  {
+   "victim": "bloomapp.com",
+   "group": "Kotik",
+   "country": "US",
+   "sector": "Technology",
+   "date": "2026-12-05T12:22:04+00:00"
+  },
+  {
+   "victim": "ZYCA (Zamsky Yao Chartered Accountants)",
+   "group": "qilin",
+   "country": "AU",
+   "sector": "Professional Services",
+   "date": "2026-12-05T12:14:15+00:00"
+  },
+  {
+   "victim": "NCM Engineering",
+   "group": "qilin",
+   "country": "GB",
+   "sector": "Manufacturing",
+   "date": "2026-12-05T12:13:38+00:00"
+  },
+  {
    "victim": "SUPERYACHTSCREW",
    "group": "h4x0r LAaB",
    "country": "IO",
@@ -2913,65 +2969,9 @@
    "country": "GB",
    "sector": "Not Found",
    "date": "2026-12-04T18:46:33+00:00"
-  },
-  {
-   "victim": "Company #319",
-   "group": "N0n",
-   "country": "GB",
-   "sector": "Not Found",
-   "date": "2026-12-04T18:45:56+00:00"
-  },
-  {
-   "victim": "Company #318",
-   "group": "N0n",
-   "country": "GB",
-   "sector": "Not Found",
-   "date": "2026-12-04T18:45:19+00:00"
-  },
-  {
-   "victim": "Company #316",
-   "group": "N0n",
-   "country": "GB",
-   "sector": "Not Found",
-   "date": "2026-12-04T18:44:04+00:00"
-  },
-  {
-   "victim": "Company #315",
-   "group": "N0n",
-   "country": "GB",
-   "sector": "Not Found",
-   "date": "2026-12-04T18:43:22+00:00"
-  },
-  {
-   "victim": "Company #314",
-   "group": "N0n",
-   "country": "GB",
-   "sector": "Not Found",
-   "date": "2026-12-04T18:42:46+00:00"
-  },
-  {
-   "victim": "Mooney S.P.A. - MyMooney",
-   "group": "h4x0r LAaB",
-   "country": "IT",
-   "sector": "Other",
-   "date": "2026-12-04T18:34:43+00:00"
-  },
-  {
-   "victim": "MUFON",
-   "group": "h4x0r LAaB",
-   "country": "US",
-   "sector": "Other",
-   "date": "2026-12-04T18:34:22+00:00"
-  },
-  {
-   "victim": "Burgess Yachts",
-   "group": "h4x0r LAaB",
-   "country": "GB",
-   "sector": "Retail & E-Commerce",
-   "date": "2026-12-04T18:34:01+00:00"
   }
  ],
- "cve_total_48h": 1445,
+ "cve_total_48h": 1241,
  "errors": {},
- "updated": "2026-12-05T14:26:19+00:00"
+ "updated": "2026-12-05T22:20:37+00:00"
 }
