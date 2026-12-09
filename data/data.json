@@ -1,6 +1,158 @@
 {
  "news": [
   {
+   "title": "Windows IIS2Bleed flaw lets hackers steal ASP.NET keys, gain RCE",
+   "link": "https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce/",
+   "summary": "A new vulnerability dubbed IIS2Bleed (CVE-2026-145705) in Microsoft Windows allows unauthenticated remote attackers to read server memory and steal sensitive data, potentially leading to remote code execution (RCE) under certain IIS/ASP.NET configurations. [....",
+   "date": "2026-12-09T15:52:58+00:00",
+   "source": "BleepingComputer",
+   "lang": "en"
+  },
+  {
+   "title": "What Social Engineering Attacks in 2026 Taught Us About Identity Security",
+   "link": "https://www.bleepingcomputer.com/news/security/what-social-engineering-attacks-in-2026-taught-us-about-identity-security/",
+   "summary": "Social engineering attacks in 2026 exposed weaknesses in employee identity verification, from IT support impersonation to fraudulent recruitment. Specops Software examines lessons from these attacks and how organizations can strengthen identity security acros...",
+   "date": "2026-12-09T15:01:11+00:00",
+   "source": "BleepingComputer",
+   "lang": "en"
+  },
+  {
+   "title": "26-Year-Old glibc Flaw Could Let Local Attackers Escalate Privileges on Ubuntu and Debian",
+   "link": "https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html",
+   "summary": "A flaw in the GNU C Library (glibc) that has existed since November 2000 could allow a local attacker to gain elevated privileges through setuid programs, the library's maintainers disclosed yesterday. glibc ships with major Linux distributions, and fixed pac...",
+   "date": "2026-12-09T14:54:01+00:00",
+   "source": "The Hacker News",
+   "lang": "en"
+  },
+  {
+   "title": "New TURNTAG Malware Alters Alarm and Safety Settings on Internet-Exposed Rockwell PLCs",
+   "link": "https://thehackernews.com/2026/12/new-turntag-malware-alters-alarm-and.html",
+   "summary": "Cybersecurity researchers have disclosed details of the tenth Industrial Control Systems (ICS)-focused malware that has been used to target internet-exposed Rockwell Automation programmable logic controllers (PLCs) at water, wastewater, oil and gas, and manuf...",
+   "date": "2026-12-09T14:27:04+00:00",
+   "source": "The Hacker News",
+   "lang": "en"
+  },
+  {
+   "title": "Researchers Chain Four gVisor Flaws to Escape Container Sandbox and Gain Host Root",
+   "link": "https://thehackernews.com/2026/12/researchers-chain-four-gvisor-flaws-to.html",
+   "summary": "Four vulnerabilities in gVisor, the open-source sandbox created by Google to run untrusted code, let a malicious container image break out and run code as root on the host machine, researchers at the vulnerability discovery platform Xint said yesterday. The e...",
+   "date": "2026-12-09T12:40:00+00:00",
+   "source": "The Hacker News",
+   "lang": "en"
+  },
+  {
+   "title": "Microsoft resolves SQL Server issues caused by Windows updates",
+   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-resolves-sql-server-issues-caused-by-windows-updates/",
+   "summary": "Microsoft has fixed a known issue that triggers SQL Server performance and stability problems after installing Windows updates released since the October 2026 Patch Tuesday. [...]",
+   "date": "2026-12-09T11:56:28+00:00",
+   "source": "BleepingComputer",
+   "lang": "en"
+  },
+  {
+   "title": "The Top 5 Predictions for AI Penetration Testing in 2027",
+   "link": "https://thehackernews.com/2026/12/the-top-5-predictions-for-ai.html",
+   "summary": "For most of the past decade, enterprises could treat penetration testing as an annual checkpoint because their infrastructure changed slowly enough for a once-a-year snapshot to stay roughly accurate. That is no longer true. As the gap between discovery and e...",
+   "date": "2026-12-09T11:30:00+00:00",
+   "source": "The Hacker News",
+   "lang": "en"
+  },
+  {
+   "title": "Critical ASP.NET NemesIIS Flaw Draws Exploitation Attempts Just Hours After Disclosure",
+   "link": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html",
+   "summary": "A newly patched critical security flaw impacting classic ASP.NET is already witnessing active exploitation efforts in the wild, less than 24 hours of public disclosure. The vulnerability in question is CVE-2026-142748 (CVSS score: 9.8), a case of unauthentica...",
+   "date": "2026-12-09T11:26:24+00:00",
+   "source": "The Hacker News",
+   "lang": "en"
+  },
+  {
+   "title": "Hackers Poison WordPress Plugin Notification Feeds to Plant Hidden Admin Accounts",
+   "link": "https://thehackernews.com/2026/12/hackers-poison-wordpress-plugin.html",
+   "summary": "Cybersecurity researchers have disclosed details of a software supply chain attack targeting the ExtendThemes ecosystem by poisoning the notification feeds associated with eight WordPress plugins to run malicious JavaScript and create rogue administrator acco...",
+   "date": "2026-12-09T11:07:42+00:00",
+   "source": "The Hacker News",
+   "lang": "en"
+  },
+  {
+   "title": "Emperador ransomware uses new SystemKiller tool to disable security",
+   "link": "https://www.bleepingcomputer.com/news/security/emperador-ransomware-uses-new-systemkiller-tool-to-disable-security/",
+   "summary": "A relatively new ransomware group called Emperador is using a Microsoft-signed, custom tool called SystemKiller that can disable security products from 30 vendors before encrypting files. [...]",
+   "date": "2026-12-09T11:00:00+00:00",
+   "source": "BleepingComputer",
+   "lang": "en"
+  },
+  {
+   "title": "Ivanti warns of max-severity ITSM remote code execution flaw",
+   "link": "https://www.bleepingcomputer.com/news/security/ivanti-warns-of-max-severity-itsm-remote-code-execution-flaw/",
+   "summary": "​Ivanti has patched a maximum-severity flaw in its IT Service Management (ITSM) platforms that can be exploited to gain remote code execution on unpatched systems. [...]",
+   "date": "2026-12-09T10:50:25+00:00",
+   "source": "BleepingComputer",
+   "lang": "en"
+  },
+  {
+   "title": "Microsoft fixes boot issues caused by recent Windows updates",
+   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-boot-issues-caused-by-recent-windows-updates/",
+   "summary": "Microsoft has resolved a known issue that caused boot problems on systems with outdated PxHlpa64.sys drivers after installing Windows 11 updates released since October 2026. [...]",
+   "date": "2026-12-09T09:44:22+00:00",
+   "source": "BleepingComputer",
+   "lang": "en"
+  },
+  {
+   "title": "NemesIIS flaw exposes Microsoft IIS servers to zero-click attacks",
+   "link": "https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/",
+   "summary": "A critical vulnerability dubbed NemesIIS (CVE-2026-142748) in Microsoft's Internet Information Services (IIS) web server and ASP.NET can be exploited with a single unauthenticated HTTP request to breach corporate applications built on them, from Exchange emai...",
+   "date": "2026-12-09T09:00:37+00:00",
+   "source": "BleepingComputer",
+   "lang": "en"
+  },
+  {
+   "title": "SAP patches max severity flaws in Commerce Cloud, API Gateway",
+   "link": "https://www.bleepingcomputer.com/news/security/sap-patches-max-severity-flaws-in-commerce-cloud-api-gateway/",
+   "summary": "SAP released its December security updates with patches for 24 vulnerabilities, including two maximum-severity issues affecting its Commerce Cloud software and Kyma API Gateway. [...]",
+   "date": "2026-12-09T08:25:38+00:00",
+   "source": "BleepingComputer",
+   "lang": "en"
+  },
+  {
+   "title": "IIS2Bleed: Researchers Turn 7.5-Rated Windows Flaw Into Unauthenticated RCE on IIS Servers",
+   "link": "https://thehackernews.com/2026/12/iis2bleed-researchers-turn-75-rated.html",
+   "summary": "A flaw in HTTP.sys, the Windows driver that answers web requests for IIS, can leak a server's memory to anyone who can reach it over the network. Researchers at the security companies HWG Sababa and Equixly demonstrated in a lab that the leak can expose an AS...",
+   "date": "2026-12-09T07:04:21+00:00",
+   "source": "The Hacker News",
+   "lang": "en"
+  },
+  {
+   "title": "Microsoft Patches Critical ASP.NET Flaw (9.8) Enabling Unauthenticated RCE via One HTTP Request",
+   "link": "https://thehackernews.com/2026/12/critical-microsoft-aspnet-flaw-enables.html",
+   "summary": "A critical vulnerability in classic ASP.NET, the web framework that runs on the .NET Framework, allows attackers to run code without logging in on unpatched Internet Information Services (IIS) servers that have ASP.NET enabled. Microsoft fixed the flaw, track...",
+   "date": "2026-12-09T06:42:54+00:00",
+   "source": "The Hacker News",
+   "lang": "en"
+  },
+  {
+   "title": "Microsoft Patches Record 1,329 Security Flaws as Hackers Actively Exploit Two of Them",
+   "link": "https://thehackernews.com/2026/12/microsoft-patches-record-1329-security.html",
+   "summary": "Microsoft closed out 2026 with fixes for a record 1,329 security flaws in its products, including two vulnerabilities that have been flagged as publicly known at the time of the release. Of these vulnerabilities, 811 security flaws have been addressed in Wind...",
+   "date": "2026-12-09T06:22:36+00:00",
+   "source": "The Hacker News",
+   "lang": "en"
+  },
+  {
+   "title": "Ivanti, SAP, and WatchGuard Patch Critical Flaws, Including Three CVSS 10.0 Bugs Requiring No Login",
+   "link": "https://thehackernews.com/2026/12/ivanti-sap-and-watchguard-patch.html",
+   "summary": "Ivanti, SAP, and WatchGuard released patches yesterday for critical flaws in their enterprise software and firewalls, including three rated a maximum 10.0 on the CVSS scale that need no login to exploit. The most severe allows a remote attacker to run code on...",
+   "date": "2026-12-09T06:22:09+00:00",
+   "source": "The Hacker News",
+   "lang": "en"
+  },
+  {
+   "title": "Anthropic Bans Use of Claude AI to Develop New Attacks on Widely Used Cryptography",
+   "link": "https://thehackernews.com/2026/12/anthropic-bans-use-of-claude-ai-to.html",
+   "summary": "Anthropic on Tuesday announced new safeguards and updated its usage policy to bar its Claude artificial intelligence (AI) models from being used to develop new methods that could be used to break cryptography. \"Starting today, our Usage Policy will prohibit u...",
+   "date": "2026-12-09T04:52:38+00:00",
+   "source": "The Hacker News",
+   "lang": "en"
+  },
+  {
    "title": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
    "link": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
    "summary": "Microsoft today released updates to plug more than 1,300 security holes in Windows and related software, the second-largest Patch Tuesday ever for Redmond. The software giant also warned that attackers are exploiting a critical, as-yet unpatched bug in Outloo...",
@@ -49,22 +201,6 @@
    "lang": "en"
   },
   {
-   "title": "Microsoft releases Windows 10 KB5134642 extended security update",
-   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-windows-10-kb5134642-extended-security-update/",
-   "summary": "Microsoft released the Windows 10 KB5134642 extended security update, which includes this month's December 2026 Patch Tuesday fixes and a few bug fixes and security changes. [...]",
-   "date": "2026-12-08T19:55:16+00:00",
-   "source": "BleepingComputer",
-   "lang": "en"
-  },
-  {
-   "title": "Texas Workforce Commission down for days amid account hijack reports",
-   "link": "https://www.bleepingcomputer.com/news/security/texas-workforce-commission-down-for-days-amid-account-hijack-reports/",
-   "summary": "The Texas Workforce Commission (TWC) has kept its unemployment benefits portal and other online systems offline for days, citing \"emergency maintenance.\" The outage followed reports from Texas residents that attackers hijacked their accounts overnight, changi...",
-   "date": "2026-12-08T19:34:56+00:00",
-   "source": "BleepingComputer",
-   "lang": "en"
-  },
-  {
    "title": "Krytyczna podatność w IIS / ASP.NET. Można przejmować serwery bez uwierzytelnienia. W domyślnej konfiguracji.",
    "link": "https://sekurak.pl/krytyczna-podatnosc-w-iis-asp-net-mozna-przejmowac-serwery-bez-uwierzytelnienia-w-domyslnej-konfiguracji/",
    "summary": "Jak piszą badacze z Slcyber: Można jednym żądaniem HTTP (!), bez uwierzytelnienia (!) wykonać kod w OS (uprawnienia usera na którym działa appka). W dowolnej appce uruchomionej na IIS / ASP.NET Badacze wskazują, że exploit działa nawet na domyślnej stronie (a...",
@@ -73,51 +209,11 @@
    "lang": "pl"
   },
   {
-   "title": "Microsoft December 2026 Patch Tuesday fixes 1,541 flaws, four zero days",
-   "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-december-2026-patch-tuesday-fixes-1-541-flaws-four-zero-days/",
-   "summary": "Today is Microsoft's December 2026 Patch Tuesday, with security updates addressing a record-breaking 1,541 vulnerabilities, including two publicly disclosed flaws and two zero-days exploited in attacks. [...]",
-   "date": "2026-12-08T19:03:53+00:00",
-   "source": "BleepingComputer",
-   "lang": "en"
-  },
-  {
-   "title": "New macOS malware hides remote access behind virtual display",
-   "link": "https://www.bleepingcomputer.com/news/security/new-macos-malware-hides-remote-access-behind-virtual-display/",
-   "summary": "A new Rust-based macOS info-stealing malware called LawfulRAT mimics system components to let its operators control infected computers and remotely manipulate installed browsers. [...]",
-   "date": "2026-12-08T18:55:03+00:00",
-   "source": "BleepingComputer",
-   "lang": "en"
-  },
-  {
-   "title": "Windows 11 KB5135566 & KB5131087 cumulative updates released",
-   "link": "https://www.bleepingcomputer.com/news/microsoft/windows-11-kb5135566-and-kb5131087-cumulative-updates-released/",
-   "summary": "Microsoft has released the Patch Tuesday Windows 11 KB5135566 and KB5135564 cumulative updates for versions 26H2/25H2/24H2 and 26H1 to fix security vulnerabilities and bugs and add new features. [...]",
-   "date": "2026-12-08T18:41:02+00:00",
-   "source": "BleepingComputer",
-   "lang": "en"
-  },
-  {
-   "title": "Nestlé investigates cyberattack claimed by two hacking groups",
-   "link": "https://www.bleepingcomputer.com/news/security/nestl-investigates-cyberattack-claimed-by-two-hacking-groups/",
-   "summary": "Swiss food and beverage giant Nestlé is investigating a cybersecurity incident after two hacking groups claimed they breached the company's systems and stole corporate data. [...]",
-   "date": "2026-12-08T16:41:24+00:00",
-   "source": "BleepingComputer",
-   "lang": "en"
-  },
-  {
    "title": "531 Websites Try to Trick AI Coding Agents Into Handing Over Entire Git Repositories",
    "link": "https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html",
    "summary": "Cybersecurity researchers have disclosed details of an indirect prompt injection (IDPI) campaign spanning 531 domains that transmits Git repository data from a developer machine to a third-party domain. The campaign \"tries to trick AI coding agents into pushi...",
    "date": "2026-12-08T16:41:03+00:00",
    "source": "The Hacker News",
-   "lang": "en"
-  },
-  {
-   "title": "When There Is No Patch: Five Layers an MSP Needs Against Zero-Day Attacks",
-   "link": "https://www.bleepingcomputer.com/news/security/when-there-is-no-patch-five-layers-an-msp-needs-against-zero-day-attacks/",
-   "summary": "Zero-day attacks leave managed service providers scrambling to protect client environments when no vendor patch is available. Acronis examines five layers of defense MSPs can implement to detect exploitation, contain attacks, limit their impact, and safely re...",
-   "date": "2026-12-08T15:01:11+00:00",
-   "source": "BleepingComputer",
    "lang": "en"
   },
   {
@@ -129,52 +225,12 @@
    "lang": "pl"
   },
   {
-   "title": "Fortra Revokes All Current Cobalt Strike License Keys After Reported AI-Driven Cyberattack",
-   "link": "https://thehackernews.com/2026/12/fortra-revokes-all-current-cobalt.html",
-   "summary": "Fortra has taken the step of revoking all current Cobalt Strike license keys following what it described as an artificial intelligence (AI)-driven \"cybersecurity event.\" Although an investigation into the incident is ongoing, the company said it believes cust...",
-   "date": "2026-12-08T13:31:48+00:00",
-   "source": "The Hacker News",
-   "lang": "en"
-  },
-  {
    "title": "Podatności w oprogramowaniu routera SDMC NME5410_MESH",
    "link": "https://cert.pl/posts/2026/12/CVE-2026-141248/",
    "summary": "W oprogramowaniu routera SDMC NME5410_MESH wykryto 4 podatności różnego typu (od CVE-2026-141248 do CVE-2026-141251)",
    "date": "2026-12-08T12:55:00+00:00",
    "source": "CERT Polska",
    "lang": "pl"
-  },
-  {
-   "title": "Cloud Infra Provider Latitude Shuts Down VMs, Urges Credential Rotation After Security Incident",
-   "link": "https://thehackernews.com/2026/12/cloud-infra-provider-latitude-shuts.html",
-   "summary": "Cloud infrastructure provider Latitude.sh has suspended customer access to its virtual machines and taken its management services offline while it investigates a security incident. The company has told every customer to change root passwords, check SSH keys,...",
-   "date": "2026-12-08T12:50:20+00:00",
-   "source": "The Hacker News",
-   "lang": "en"
-  },
-  {
-   "title": "5 AI Attacks of 2026: What to Test on Your Website Now",
-   "link": "https://thehackernews.com/2026/12/5-ai-attacks-of-2026-what-to-test-on.html",
-   "summary": "TL;DR AI agents did real operational work in 2026. They scanned applications, exploited weaknesses, and helped steal data. Human involvement varied across campaigns. Several campaigns repurposed open-source pentesting tools built for defenders and pointed the...",
-   "date": "2026-12-08T11:39:46+00:00",
-   "source": "The Hacker News",
-   "lang": "en"
-  },
-  {
-   "title": "CISA orders feds to mitigate exploited Exchange flaw by Thursday",
-   "link": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-mitigate-exploited-exchange-flaw-by-thursday/",
-   "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies on Monday to mitigate an actively exploited Exchange Server flaw. [...]",
-   "date": "2026-12-08T11:35:20+00:00",
-   "source": "BleepingComputer",
-   "lang": "en"
-  },
-  {
-   "title": "Linux Issues 2,300+ CVE Notices in 2 Weeks, Including 9-Year-Old TCP Port Hijacking Flaw",
-   "link": "https://thehackernews.com/2026/12/linux-issues-2300-cve-notices-in-2.html",
-   "summary": "A nine-year-old flaw in the Linux kernel allows an unprivileged local user to take over a TCP port that another user's service is listening on, so new connections intended for that service reach the attacker instead. The bug, tracked as CVE-2026-143532, was a...",
-   "date": "2026-12-08T11:20:18+00:00",
-   "source": "The Hacker News",
-   "lang": "en"
   },
   {
    "title": "Podatności w oprogramowaniu Quick.CMS",
@@ -185,14 +241,6 @@
    "lang": "pl"
   },
   {
-   "title": "Google Releases Android 18 Beta 1 With NFC Relay Attack Protections and Rust PNG Codec",
-   "link": "https://thehackernews.com/2026/12/google-releases-android-18-beta-1-with.html",
-   "summary": "Google has previewed the next major iteration of Android, outlining changes for contactless payments and a Rust-based PNG codec in its Skia 2D graphics library. One of the most significant upgrades coming to Android 18 is the introduction of protections again...",
-   "date": "2026-12-08T10:49:13+00:00",
-   "source": "The Hacker News",
-   "lang": "en"
-  },
-  {
    "title": "Szukamy kolejnego admina do sekuraka. Stanowisko: Administrator IT (Linux / Infrastructure / Security)",
    "link": "https://sekurak.pl/szukamy-kolejnego-admina-do-sekuraka-stanowisko-administrator-it-linux-infrastructure-security/",
    "summary": "Praca hybrydowa, głównie remote. Na początek ~1-2 dni w tygodniu w biurze w Krakowie. Kogo szukamy? Osoby która: ➡️ bardzo dobrze zna Linuksa, w szczególności Debiana, w tym systemd, zarządzanie usługami systemowymi oraz diagnostykę problemów,➡️ myśli w model...",
@@ -201,17 +249,9 @@
    "lang": "pl"
   },
   {
-   "title": "HashiCorp Urges Users to Pause Automated Terraform and Vault Upgrades After CI Attack",
-   "link": "https://thehackernews.com/2026/12/hashicorp-urges-users-to-pause.html",
-   "summary": "HashiCorp has restricted new software releases and advised users to temporarily avoid automated upgrades of Terraform, Vault, and its other products. The move follows an attack late last week in which the infrastructure software maker's own automation account...",
-   "date": "2026-12-08T08:48:17+00:00",
-   "source": "The Hacker News",
-   "lang": "en"
-  },
-  {
    "title": "Absolutnie krytyczna podatność w TeamViewer (10/10 w skali krytyczności CVSS). Łatajcie się!",
    "link": "https://sekurak.pl/absolutnie-krytyczna-podatnosc-w-teamviewer-10-10-w-skali-krytycznosci-cvss-latajcie-sie/",
-   "summary": "Jak informuje sam producent: Podatność CVE-2026-125690 została zgłoszona w ramach programu bug bounty i załatana (fix w wersjach: 15.84.7, 15.64.12, …) TeamViewer wprowadził też ciekawe rozwiązanie tymczasowo łatające problem – połączenia od nowych urządzeń (...",
+   "summary": "Jak informuje sam producent: Można wykonać kod na komputerze, który ma zainstalowanego TeamViewera Nie wymagane są żadne dane logowania / dane dostępowe Całość można przeprowadzić za pomocą wysłania odpowiednio złośliwej komunikacji sieciowej Podatność CVE-20...",
    "date": "2026-12-08T08:29:15+00:00",
    "source": "Sekurak",
    "lang": "pl"
@@ -223,22 +263,6 @@
    "date": "2026-12-08T07:54:21+00:00",
    "source": "Sekurak",
    "lang": "pl"
-  },
-  {
-   "title": "WhatsApp Rolls Out On-Device Scam Detection With End-to-End Encryption Preserved",
-   "link": "https://thehackernews.com/2026/12/whatsapp-rolls-out-on-device-scam.html",
-   "summary": "Meta-owned WhatsApp has begun to roll out Scam Alert, an optional feature that warns users when they receive a message from someone that's likely a scam. Scam Alert \"warns you when a message from someone you don't know might be a scam,\" WhatsApp said in a blo...",
-   "date": "2026-12-08T07:44:42+00:00",
-   "source": "The Hacker News",
-   "lang": "en"
-  },
-  {
-   "title": "CISA Warns of Critical Microsoft Exchange Flaw Hackers Are Exploiting to Target Email Accounts",
-   "link": "https://thehackernews.com/2026/12/cisa-warns-of-critical-microsoft.html",
-   "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added a critical security flaw impacting Microsoft Exchange to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The vulnerability, tracked as...",
-   "date": "2026-12-08T06:10:57+00:00",
-   "source": "The Hacker News",
-   "lang": "en"
   },
   {
    "title": "Operacja Endgame uderzyła w dystrybucję trzech rodzajów Malware-as-a-Service",
@@ -255,30 +279,6 @@
    "date": "2026-12-08T03:04:02+00:00",
    "source": "Sekurak",
    "lang": "pl"
-  },
-  {
-   "title": "AI-Assisted Hacker Breaches Apereo CAS Servers, Steals About 9,000 MFA Secrets",
-   "link": "https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html",
-   "summary": "An unknown threat actor has been observed leveraging a large language model (LLM)-assisted workflow to target three different entities, with each attack \"faster and more technically complex than the last.\" According to CrowdStrike Counter Adversary Operations...",
-   "date": "2026-12-07T17:50:04+00:00",
-   "source": "The Hacker News",
-   "lang": "en"
-  },
-  {
-   "title": "⚡ Recap: Exchange 0-Day, iPhone Exploit Kits, AI-Powered Attacks, Fake MCP Servers and More",
-   "link": "https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html",
-   "summary": "How much can go wrong while you're doing everything you're supposed to? Reading your work email, installing a tool with good reviews, visiting a familiar website, or paying for a newspaper subscription. All fairly boring activities. All feature in this week's...",
-   "date": "2026-12-07T16:12:42+00:00",
-   "source": "The Hacker News",
-   "lang": "en"
-  },
-  {
-   "title": "The Detection Gap AI-driven Attackers Are Exploiting—And How to Close It",
-   "link": "https://thehackernews.com/2026/12/the-detection-gap-ai-driven-attackers.html",
-   "summary": "Attackers using AI only have to change one thing to beat a single-stage detection. An AI SOC is only as effective as the detections that feed it. When those detections focus on isolated indicators, attackers can change tactics mid-intrusion, move low and slow...",
-   "date": "2026-12-07T13:44:30+00:00",
-   "source": "The Hacker News",
-   "lang": "en"
   },
   {
    "title": "Krytyczna luka w kliencie TLS 1.2 w Erlang/OTP. Klient akceptuje połączenia bez weryfikacji tożsamości serwera",
@@ -547,1604 +547,1604 @@
  ],
  "cves": [
   {
-   "id": "CVE-2026-132576",
-   "published": "2026-12-08T18:22:05+00:00",
-   "score": 6.5,
-   "severity": "MEDIUM",
-   "summary": "Incorrect authorization in Microsoft Exchange Server allows an authorized attacker to elevate privileges over a network.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-132576"
-  },
-  {
-   "id": "CVE-2026-132577",
-   "published": "2026-12-08T18:22:05+00:00",
-   "score": 7.5,
-   "severity": "HIGH",
-   "summary": "Allocation of resources without limits or throttling in Microsoft Exchange Server allows an unauthorized attacker to deny service over a network.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-132577"
-  },
-  {
-   "id": "CVE-2026-132578",
-   "published": "2026-12-08T18:22:05+00:00",
-   "score": 7.4,
-   "severity": "HIGH",
-   "summary": "Improper certificate validation in Microsoft Exchange Server allows an unauthorized attacker to perform spoofing over a network.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-132578"
-  },
-  {
-   "id": "CVE-2026-132583",
-   "published": "2026-12-08T18:22:05+00:00",
-   "score": 6.5,
-   "severity": "MEDIUM",
-   "summary": "Missing authentication for critical function in Skype for Business allows an authorized attacker to disclose information over a network.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-132583"
-  },
-  {
-   "id": "CVE-2026-132584",
-   "published": "2026-12-08T18:22:05+00:00",
-   "score": 8.1,
-   "severity": "HIGH",
-   "summary": "Unprotected alternate channel in Skype for Business allows an authorized attacker to perform spoofing over a network.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-132584"
-  },
-  {
-   "id": "CVE-2026-132585",
-   "published": "2026-12-08T18:22:05+00:00",
-   "score": 7.1,
-   "severity": "HIGH",
-   "summary": "Authentication bypass by spoofing in Skype for Business allows an authorized attacker to perform spoofing over a network.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-132585"
-  },
-  {
-   "id": "CVE-2026-132570",
-   "published": "2026-12-08T18:22:04+00:00",
-   "score": 6.5,
-   "severity": "MEDIUM",
-   "summary": "Incorrect authorization in Microsoft Exchange Server allows an authorized attacker to elevate privileges over a network.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-132570"
-  },
-  {
-   "id": "CVE-2026-132571",
-   "published": "2026-12-08T18:22:04+00:00",
-   "score": 5.9,
-   "severity": "MEDIUM",
-   "summary": "Improper verification of cryptographic signature in Microsoft Exchange Server allows an unauthorized attacker to disclose information over a network.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-132571"
-  },
-  {
-   "id": "CVE-2026-132572",
-   "published": "2026-12-08T18:22:04+00:00",
-   "score": 8.1,
-   "severity": "HIGH",
-   "summary": "Use after free in Microsoft Exchange Server allows an unauthorized attacker to execute code over a network.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-132572"
-  },
-  {
-   "id": "CVE-2026-132573",
-   "published": "2026-12-08T18:22:04+00:00",
-   "score": 9.3,
-   "severity": "CRITICAL",
-   "summary": "Improper neutralization of input during web page generation ('cross-site scripting') in Microsoft Exchange Server allows an unauthorized attacker to perform spoofing over a network.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-132573"
-  },
-  {
-   "id": "CVE-2026-132575",
-   "published": "2026-12-08T18:22:04+00:00",
-   "score": 9.8,
-   "severity": "CRITICAL",
-   "summary": "Use after free in Microsoft Exchange Server allows an unauthorized attacker to execute code over a network.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-132575"
-  },
-  {
-   "id": "CVE-2026-132566",
-   "published": "2026-12-08T18:22:03+00:00",
-   "score": 9.8,
-   "severity": "CRITICAL",
-   "summary": "Out-of-bounds write in Windows Kerberos allows an unauthorized attacker to execute code over a network.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-132566"
-  },
-  {
-   "id": "CVE-2026-132567",
-   "published": "2026-12-08T18:22:03+00:00",
-   "score": 7.8,
-   "severity": "HIGH",
-   "summary": "Uncontrolled search path element in Github Copilot allows an unauthorized attacker to execute code locally.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-132567"
-  },
-  {
-   "id": "CVE-2026-132569",
-   "published": "2026-12-08T18:22:03+00:00",
-   "score": 8.1,
-   "severity": "HIGH",
-   "summary": "Heap-based buffer overflow in Microsoft Exchange Server allows an unauthorized attacker to execute code over a network.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-132569"
-  },
-  {
-   "id": "CVE-2026-131683",
-   "published": "2026-12-08T18:22:02+00:00",
-   "score": 7.8,
-   "severity": "HIGH",
-   "summary": "Use after free in Windows Print Spooler Components allows an authorized attacker to elevate privileges locally.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-131683"
-  },
-  {
-   "id": "CVE-2026-132563",
-   "published": "2026-12-08T18:22:02+00:00",
-   "score": 7.0,
-   "severity": "HIGH",
-   "summary": "Use after free in Windows Quality of Service (QoS) Packet Scheduler allows an authorized attacker to elevate privileges locally.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-132563"
-  },
-  {
-   "id": "CVE-2026-132564",
-   "published": "2026-12-08T18:22:02+00:00",
-   "score": 7.1,
-   "severity": "HIGH",
-   "summary": "Out-of-bounds write in Windows EAP-TTLS allows an unauthorized attacker to execute code over an adjacent network.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-132564"
-  },
-  {
-   "id": "CVE-2026-132565",
-   "published": "2026-12-08T18:22:02+00:00",
-   "score": 7.0,
-   "severity": "HIGH",
-   "summary": "Concurrent execution using shared resource with improper synchronization ('race condition') in Windows Wi-Fi Direct Services Connection Manager allows an authorized attacker to elevate privileges locally.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-132565"
-  },
-  {
-   "id": "CVE-2026-131676",
-   "published": "2026-12-08T18:22:01+00:00",
-   "score": 8.8,
-   "severity": "HIGH",
-   "summary": "Heap-based buffer overflow in Windows Remote Desktop Services allows an authorized attacker to elevate privileges locally.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-131676"
-  },
-  {
-   "id": "CVE-2026-131677",
-   "published": "2026-12-08T18:22:01+00:00",
-   "score": 5.5,
-   "severity": "MEDIUM",
-   "summary": "Buffer over-read in Windows WLAN Auto Config Service allows an authorized attacker to disclose information locally.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-131677"
-  },
-  {
-   "id": "CVE-2026-131679",
-   "published": "2026-12-08T18:22:01+00:00",
-   "score": 7.8,
-   "severity": "HIGH",
-   "summary": "Improper access control in Windows Print Spooler Components allows an authorized attacker to elevate privileges locally.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-131679"
-  },
-  {
-   "id": "CVE-2026-131681",
-   "published": "2026-12-08T18:22:01+00:00",
-   "score": 7.0,
-   "severity": "HIGH",
-   "summary": "Use after free in Quality Windows Audio/Video Experience (QWAVE) service allows an authorized attacker to elevate privileges locally.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-131681"
-  },
-  {
-   "id": "CVE-2026-131682",
-   "published": "2026-12-08T18:22:01+00:00",
+   "id": "CVE-2026-139918",
+   "published": "2026-12-08T18:23:09+00:00",
    "score": 4.7,
    "severity": "MEDIUM",
-   "summary": "Improper input validation in Windows PowerShell allows an authorized attacker to bypass a security feature locally.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-131682"
+   "summary": "Heap-based buffer overflow in Windows USB Audio Class driver (usbaudio.sys) allows an authorized attacker to disclose information locally.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-139918"
   },
   {
-   "id": "CVE-2026-131670",
-   "published": "2026-12-08T18:22:00+00:00",
+   "id": "CVE-2026-139920",
+   "published": "2026-12-08T18:23:09+00:00",
+   "score": 8.5,
+   "severity": "HIGH",
+   "summary": "Server-side request forgery (ssrf) in Microsoft Teams SDK allows an authorized attacker to disclose information over a network.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-139920"
+  },
+  {
+   "id": "CVE-2026-139921",
+   "published": "2026-12-08T18:23:09+00:00",
+   "score": 5.4,
+   "severity": "MEDIUM",
+   "summary": "Incorrect authorization in Microsoft Exchange Server allows an authorized attacker to elevate privileges over a network.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-139921"
+  },
+  {
+   "id": "CVE-2026-139922",
+   "published": "2026-12-08T18:23:09+00:00",
+   "score": 8.1,
+   "severity": "HIGH",
+   "summary": "Use after free in Microsoft QUIC allows an unauthorized attacker to execute code over a network.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-139922"
+  },
+  {
+   "id": "CVE-2026-139923",
+   "published": "2026-12-08T18:23:09+00:00",
+   "score": 6.8,
+   "severity": "MEDIUM",
+   "summary": "Heap-based buffer overflow in Windows Kernel allows an unauthorized attacker to execute code with a physical attack.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-139923"
+  },
+  {
+   "id": "CVE-2026-139913",
+   "published": "2026-12-08T18:23:08+00:00",
+   "score": 5.5,
+   "severity": "MEDIUM",
+   "summary": "Buffer over-read in Windows Workstation Service allows an authorized attacker to disclose information locally.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-139913"
+  },
+  {
+   "id": "CVE-2026-139914",
+   "published": "2026-12-08T18:23:08+00:00",
+   "score": 4.6,
+   "severity": "MEDIUM",
+   "summary": "Use of uninitialized resource in Windows NTFS allows an unauthorized attacker to disclose information with a physical attack.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-139914"
+  },
+  {
+   "id": "CVE-2026-139915",
+   "published": "2026-12-08T18:23:08+00:00",
+   "score": 8.8,
+   "severity": "HIGH",
+   "summary": "Integer overflow or wraparound in Microsoft Management Infrastructure allows an unauthorized attacker to execute code over a network.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-139915"
+  },
+  {
+   "id": "CVE-2026-139916",
+   "published": "2026-12-08T18:23:08+00:00",
+   "score": 6.8,
+   "severity": "MEDIUM",
+   "summary": "Heap-based buffer overflow in Windows Storage Port Driver allows an unauthorized attacker to elevate privileges with a physical attack.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-139916"
+  },
+  {
+   "id": "CVE-2026-139917",
+   "published": "2026-12-08T18:23:08+00:00",
+   "score": 7.4,
+   "severity": "HIGH",
+   "summary": "Improper certificate validation in Microsoft Exchange Server allows an unauthorized attacker to elevate privileges over a network.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-139917"
+  },
+  {
+   "id": "CVE-2026-137227",
+   "published": "2026-12-08T18:23:07+00:00",
    "score": 7.5,
    "severity": "HIGH",
-   "summary": "Heap-based buffer overflow in Windows Graphics Kernel allows an authorized attacker to elevate privileges locally.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-131670"
+   "summary": "Use after free in Windows NVMe over Fabrics allows an unauthorized attacker to execute code over a network.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-137227"
   },
   {
-   "id": "CVE-2026-131672",
-   "published": "2026-12-08T18:22:00+00:00",
+   "id": "CVE-2026-137228",
+   "published": "2026-12-08T18:23:07+00:00",
+   "score": 5.5,
+   "severity": "MEDIUM",
+   "summary": "Missing authorization in Windows Remote Access Connection Manager allows an authorized attacker to perform tampering locally.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-137228"
+  },
+  {
+   "id": "CVE-2026-137229",
+   "published": "2026-12-08T18:23:07+00:00",
+   "score": 6.6,
+   "severity": "MEDIUM",
+   "summary": "Heap-based buffer overflow in Windows Enhanced Storage allows an authorized attacker to elevate privileges with a physical attack.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-137229"
+  },
+  {
+   "id": "CVE-2026-137220",
+   "published": "2026-12-08T18:23:06+00:00",
+   "score": 5.9,
+   "severity": "MEDIUM",
+   "summary": "Use after free in Windows Routing and Remote Access Service (RRAS) allows an unauthorized attacker to deny service over a network.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-137220"
+  },
+  {
+   "id": "CVE-2026-137222",
+   "published": "2026-12-08T18:23:06+00:00",
    "score": 7.0,
    "severity": "HIGH",
-   "summary": "Use after free in Windows Resilient File System (ReFS) Deduplication Service allows an authorized attacker to elevate privileges locally.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-131672"
+   "summary": "Use after free in Windows Network Diagnostics allows an authorized attacker to elevate privileges locally.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-137222"
   },
   {
-   "id": "CVE-2026-131673",
-   "published": "2026-12-08T18:22:00+00:00",
+   "id": "CVE-2026-137223",
+   "published": "2026-12-08T18:23:06+00:00",
+   "score": 7.0,
+   "severity": "HIGH",
+   "summary": "Concurrent execution using shared resource with improper synchronization ('race condition') in Windows Remote Access Connection Manager allows an authorized attacker to elevate privileges locally.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-137223"
+  },
+  {
+   "id": "CVE-2026-137225",
+   "published": "2026-12-08T18:23:06+00:00",
+   "score": 7.0,
+   "severity": "HIGH",
+   "summary": "Use after free in Windows Background Intelligent Transfer Service (BITS) allows an authorized attacker to elevate privileges locally.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-137225"
+  },
+  {
+   "id": "CVE-2026-137226",
+   "published": "2026-12-08T18:23:06+00:00",
+   "score": 7.8,
+   "severity": "HIGH",
+   "summary": "Incorrect check of function return value in Windows Storage allows an authorized attacker to elevate privileges locally.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-137226"
+  },
+  {
+   "id": "CVE-2026-137215",
+   "published": "2026-12-08T18:23:05+00:00",
+   "score": 6.8,
+   "severity": "MEDIUM",
+   "summary": "Out-of-bounds read in Windows RNDIS allows an unauthorized attacker to elevate privileges with a physical attack.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-137215"
+  },
+  {
+   "id": "CVE-2026-137216",
+   "published": "2026-12-08T18:23:05+00:00",
+   "score": 6.8,
+   "severity": "MEDIUM",
+   "summary": "Heap-based buffer overflow in Windows NFC Class Extension allows an unauthorized attacker to elevate privileges with a physical attack.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-137216"
+  },
+  {
+   "id": "CVE-2026-137217",
+   "published": "2026-12-08T18:23:05+00:00",
+   "score": 7.8,
+   "severity": "HIGH",
+   "summary": "Improper link resolution before file access ('link following') in Servicing Stack Updates allows an authorized attacker to elevate privileges locally.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-137217"
+  },
+  {
+   "id": "CVE-2026-137219",
+   "published": "2026-12-08T18:23:05+00:00",
+   "score": 5.9,
+   "severity": "MEDIUM",
+   "summary": "Origin validation error in Microsoft Authentication Library (MSAL) for Node.js allows an unauthorized attacker to disclose information over a network.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-137219"
+  },
+  {
+   "id": "CVE-2026-137214",
+   "published": "2026-12-08T18:23:03+00:00",
+   "score": 5.9,
+   "severity": "MEDIUM",
+   "summary": "Url redirection to untrusted site ('open redirect') in Windows Work Folder Service allows an unauthorized attacker to disclose information over a network.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-137214"
+  },
+  {
+   "id": "CVE-2026-137211",
+   "published": "2026-12-08T18:22:43+00:00",
+   "score": 7.8,
+   "severity": "HIGH",
+   "summary": "Stack-based buffer overflow in Windows Work Folder Service allows an authorized attacker to elevate privileges locally.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-137211"
+  },
+  {
+   "id": "CVE-2026-137212",
+   "published": "2026-12-08T18:22:43+00:00",
+   "score": 4.4,
+   "severity": "MEDIUM",
+   "summary": "Exposure of sensitive system information to an unauthorized control sphere in Windows Storage Spaces Controller allows an authorized attacker to disclose information locally.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-137212"
+  },
+  {
+   "id": "CVE-2026-137213",
+   "published": "2026-12-08T18:22:43+00:00",
+   "score": 7.8,
+   "severity": "HIGH",
+   "summary": "Double free in Windows Kernel allows an authorized attacker to elevate privileges locally.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-137213"
+  },
+  {
+   "id": "CVE-2026-137207",
+   "published": "2026-12-08T18:22:42+00:00",
+   "score": 8.1,
+   "severity": "HIGH",
+   "summary": "Use after free in Windows Distributed Transaction Coordinator allows an unauthorized attacker to execute code over a network.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-137207"
+  },
+  {
+   "id": "CVE-2026-137208",
+   "published": "2026-12-08T18:22:42+00:00",
+   "score": 5.5,
+   "severity": "MEDIUM",
+   "summary": "Out-of-bounds read in Windows Telephony Service allows an authorized attacker to disclose information locally.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-137208"
+  },
+  {
+   "id": "CVE-2026-137209",
+   "published": "2026-12-08T18:22:42+00:00",
+   "score": 5.9,
+   "severity": "MEDIUM",
+   "summary": "Buffer over-read in Windows Server for NFS allows an unauthorized attacker to deny service over a network.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-137209"
+  },
+  {
+   "id": "CVE-2026-137210",
+   "published": "2026-12-08T18:22:42+00:00",
    "score": 7.0,
    "severity": "HIGH",
    "summary": "Use after free in Quality Windows Audio/Video Experience (QWAVE) service allows an authorized attacker to elevate privileges locally.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-131673"
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-137210"
   },
   {
-   "id": "CVE-2026-131674",
-   "published": "2026-12-08T18:22:00+00:00",
-   "score": 5.5,
-   "severity": "MEDIUM",
-   "summary": "Access of resource using incompatible type ('type confusion') in Windows Credential Manager allows an authorized attacker to disclose information locally.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-131674"
-  },
-  {
-   "id": "CVE-2026-131675",
-   "published": "2026-12-08T18:22:00+00:00",
-   "score": 6.6,
-   "severity": "MEDIUM",
-   "summary": "Heap-based buffer overflow in Windows USB Driver allows an authorized attacker to elevate privileges with a physical attack.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-131675"
-  },
-  {
-   "id": "CVE-2026-131660",
-   "published": "2026-12-08T18:21:59+00:00",
-   "score": 7.8,
-   "severity": "HIGH",
-   "summary": "Heap-based buffer overflow in Microsoft Office Publisher allows an unauthorized attacker to execute code locally.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-131660"
-  },
-  {
-   "id": "CVE-2026-131661",
-   "published": "2026-12-08T18:21:59+00:00",
-   "score": 8.8,
-   "severity": "HIGH",
-   "summary": "Integer underflow (wrap or wraparound) in Microsoft Office Excel allows an unauthorized attacker to execute code over a network.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-131661"
-  },
-  {
-   "id": "CVE-2026-131662",
-   "published": "2026-12-08T18:21:59+00:00",
-   "score": 8.8,
-   "severity": "HIGH",
-   "summary": "Out-of-bounds read in Microsoft Office Excel allows an unauthorized attacker to execute code over a network.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-131662"
-  },
-  {
-   "id": "CVE-2026-131664",
-   "published": "2026-12-08T18:21:59+00:00",
-   "score": 9.8,
-   "severity": "CRITICAL",
-   "summary": "Heap-based buffer overflow in Microsoft Exchange Online allows an unauthorized attacker to execute code over a network.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-131664"
-  },
-  {
-   "id": "CVE-2026-131669",
-   "published": "2026-12-08T18:21:59+00:00",
-   "score": 7.8,
-   "severity": "HIGH",
-   "summary": "Improper authorization in M365 Copilot allows an authorized attacker to elevate privileges locally.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-131669"
-  },
-  {
-   "id": "CVE-2026-130314",
-   "published": "2026-12-08T18:21:58+00:00",
-   "score": 8.8,
-   "severity": "HIGH",
-   "summary": "Use of uninitialized resource in Microsoft Office Excel allows an unauthorized attacker to execute code over a network.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-130314"
-  },
-  {
-   "id": "CVE-2026-130316",
-   "published": "2026-12-08T18:21:58+00:00",
-   "score": 7.8,
-   "severity": "HIGH",
-   "summary": "Out-of-bounds read in Microsoft Office Word allows an unauthorized attacker to execute code locally.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-130316"
-  },
-  {
-   "id": "CVE-2026-130530",
-   "published": "2026-12-08T18:21:58+00:00",
-   "score": 5.5,
-   "severity": "MEDIUM",
-   "summary": "InCopy is affected by a NULL Pointer Dereference vulnerability that could result in an application denial-of-service. An attacker could exploit this vulnerability to crash the application, leading to a denial-of-service condition. Exploitation of this issue requires user interaction in that a victi...",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-130530"
-  },
-  {
-   "id": "CVE-2026-130532",
-   "published": "2026-12-08T18:21:58+00:00",
-   "score": 7.8,
-   "severity": "HIGH",
-   "summary": "InCopy is affected by an out-of-bounds write vulnerability that could result in arbitrary code execution in the context of the current user. Exploitation of this issue requires user interaction in that a victim must open a malicious file.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-130532"
-  },
-  {
-   "id": "CVE-2026-130533",
-   "published": "2026-12-08T18:21:58+00:00",
-   "score": 7.8,
-   "severity": "HIGH",
-   "summary": "InCopy is affected by an out-of-bounds write vulnerability that could result in arbitrary code execution in the context of the current user. Exploitation of this issue requires user interaction in that a victim must open a malicious file.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-130533"
-  },
-  {
-   "id": "CVE-2026-131659",
-   "published": "2026-12-08T18:21:58+00:00",
-   "score": 7.8,
-   "severity": "HIGH",
-   "summary": "Use after free in Microsoft Office Word allows an unauthorized attacker to execute code locally.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-131659"
-  },
-  {
-   "id": "CVE-2026-130294",
-   "published": "2026-12-08T18:21:57+00:00",
-   "score": 4.3,
-   "severity": "MEDIUM",
-   "summary": "Missing authorization in Microsoft Office SharePoint allows an authorized attacker to elevate privileges over a network.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-130294"
-  },
-  {
-   "id": "CVE-2026-130295",
-   "published": "2026-12-08T18:21:57+00:00",
-   "score": 4.6,
-   "severity": "MEDIUM",
-   "summary": "Improper neutralization of input during web page generation ('cross-site scripting') in Microsoft Office SharePoint allows an authorized attacker to perform spoofing over a network.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-130295"
-  },
-  {
-   "id": "CVE-2026-130296",
-   "published": "2026-12-08T18:21:57+00:00",
-   "score": 5.5,
-   "severity": "MEDIUM",
-   "summary": "Out-of-bounds read in Microsoft Office Excel allows an unauthorized attacker to disclose information locally.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-130296"
-  },
-  {
-   "id": "CVE-2026-130297",
-   "published": "2026-12-08T18:21:57+00:00",
-   "score": 7.5,
-   "severity": "HIGH",
-   "summary": "Heap-based buffer overflow in Windows TCP/IP allows an authorized attacker to execute code locally.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-130297"
-  },
-  {
-   "id": "CVE-2026-130298",
-   "published": "2026-12-08T18:21:57+00:00",
-   "score": 7.6,
-   "severity": "HIGH",
-   "summary": "Use after free in Windows Network Address Translation (NAT) allows an authorized attacker to elevate privileges over an adjacent network.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-130298"
-  },
-  {
-   "id": "CVE-2026-130289",
-   "published": "2026-12-08T18:21:56+00:00",
-   "score": 8.8,
-   "severity": "HIGH",
-   "summary": "Heap-based buffer overflow in Microsoft Office Excel allows an unauthorized attacker to execute code over a network.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-130289"
-  },
-  {
-   "id": "CVE-2026-130291",
-   "published": "2026-12-08T18:21:56+00:00",
-   "score": 7.5,
-   "severity": "HIGH",
-   "summary": "Heap-based buffer overflow in Microsoft Office Excel allows an unauthorized attacker to execute code over a network.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-130291"
-  },
-  {
-   "id": "CVE-2026-130292",
-   "published": "2026-12-08T18:21:56+00:00",
-   "score": 6.5,
-   "severity": "MEDIUM",
-   "summary": "Out-of-bounds read in Microsoft Office Excel allows an unauthorized attacker to disclose information over a network.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-130292"
-  },
-  {
-   "id": "CVE-2026-130293",
-   "published": "2026-12-08T18:21:56+00:00",
-   "score": 8.8,
-   "severity": "HIGH",
-   "summary": "Heap-based buffer overflow in Microsoft Office allows an unauthorized attacker to execute code over a network.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-130293"
-  },
-  {
-   "id": "CVE-2026-130286",
-   "published": "2026-12-08T18:21:55+00:00",
-   "score": 8.8,
-   "severity": "HIGH",
-   "summary": "Heap-based buffer overflow in Microsoft Office Word allows an unauthorized attacker to execute code over a network.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-130286"
-  },
-  {
-   "id": "CVE-2026-130287",
-   "published": "2026-12-08T18:21:55+00:00",
-   "score": 8.8,
-   "severity": "HIGH",
-   "summary": "Heap-based buffer overflow in Microsoft Office Excel allows an unauthorized attacker to execute code over a network.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-130287"
-  },
-  {
-   "id": "CVE-2026-130288",
-   "published": "2026-12-08T18:21:55+00:00",
-   "score": 8.8,
-   "severity": "HIGH",
-   "summary": "Heap-based buffer overflow in Microsoft Office allows an unauthorized attacker to execute code over a network.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-130288"
-  },
-  {
-   "id": "CVE-2026-130283",
-   "published": "2026-12-08T18:21:54+00:00",
-   "score": 6.5,
-   "severity": "MEDIUM",
-   "summary": "Use of uninitialized resource in Microsoft Office Excel allows an unauthorized attacker to disclose information over a network.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-130283"
-  },
-  {
-   "id": "CVE-2026-130284",
-   "published": "2026-12-08T18:21:54+00:00",
-   "score": 8.8,
-   "severity": "HIGH",
-   "summary": "Heap-based buffer overflow in Microsoft Office Excel allows an unauthorized attacker to execute code over a network.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-130284"
-  },
-  {
-   "id": "CVE-2026-130285",
-   "published": "2026-12-08T18:21:54+00:00",
-   "score": 8.8,
-   "severity": "HIGH",
-   "summary": "Heap-based buffer overflow in Microsoft Office Excel allows an unauthorized attacker to execute code over a network.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-130285"
-  },
-  {
-   "id": "CVE-2026-130277",
-   "published": "2026-12-08T18:21:53+00:00",
-   "score": 8.8,
-   "severity": "HIGH",
-   "summary": "Heap-based buffer overflow in Microsoft Office Excel allows an unauthorized attacker to execute code over a network.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-130277"
-  },
-  {
-   "id": "CVE-2026-130278",
-   "published": "2026-12-08T18:21:53+00:00",
-   "score": 8.8,
-   "severity": "HIGH",
-   "summary": "Heap-based buffer overflow in Microsoft Office Excel allows an unauthorized attacker to execute code over a network.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-130278"
-  },
-  {
-   "id": "CVE-2026-130279",
-   "published": "2026-12-08T18:21:53+00:00",
-   "score": 8.8,
-   "severity": "HIGH",
-   "summary": "Use after free in Microsoft Office Word allows an unauthorized attacker to execute code over a network.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-130279"
-  },
-  {
-   "id": "CVE-2026-130280",
-   "published": "2026-12-08T18:21:53+00:00",
-   "score": 7.5,
-   "severity": "HIGH",
-   "summary": "Integer overflow or wraparound in Microsoft Office Excel allows an unauthorized attacker to execute code over a network.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-130280"
-  },
-  {
-   "id": "CVE-2026-130281",
-   "published": "2026-12-08T18:21:53+00:00",
-   "score": 8.8,
-   "severity": "HIGH",
-   "summary": "Heap-based buffer overflow in Microsoft Office Excel allows an unauthorized attacker to execute code over a network.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-130281"
-  },
-  {
-   "id": "CVE-2026-130282",
-   "published": "2026-12-08T18:21:53+00:00",
-   "score": 6.5,
-   "severity": "MEDIUM",
-   "summary": "Use of uninitialized resource in Microsoft Office Word allows an unauthorized attacker to disclose information over a network.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-130282"
-  },
-  {
-   "id": "CVE-2026-130271",
-   "published": "2026-12-08T18:21:52+00:00",
-   "score": 8.8,
-   "severity": "HIGH",
-   "summary": "Heap-based buffer overflow in Microsoft Office Word allows an unauthorized attacker to execute code over a network.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-130271"
-  },
-  {
-   "id": "CVE-2026-130272",
-   "published": "2026-12-08T18:21:52+00:00",
-   "score": 8.8,
-   "severity": "HIGH",
-   "summary": "Heap-based buffer overflow in Microsoft Office Excel allows an unauthorized attacker to execute code over a network.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-130272"
-  },
-  {
-   "id": "CVE-2026-130273",
-   "published": "2026-12-08T18:21:52+00:00",
-   "score": 8.1,
-   "severity": "HIGH",
-   "summary": "Heap-based buffer overflow in Microsoft Office Outlook allows an unauthorized attacker to execute code over a network.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-130273"
-  },
-  {
-   "id": "CVE-2026-130274",
-   "published": "2026-12-08T18:21:52+00:00",
-   "score": 7.5,
-   "severity": "HIGH",
-   "summary": "Heap-based buffer overflow in Microsoft Office Word allows an unauthorized attacker to execute code over a network.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-130274"
-  },
-  {
-   "id": "CVE-2026-130275",
-   "published": "2026-12-08T18:21:52+00:00",
-   "score": 8.8,
-   "severity": "HIGH",
-   "summary": "Stack-based buffer overflow in Microsoft Office Excel allows an unauthorized attacker to execute code over a network.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-130275"
-  },
-  {
-   "id": "CVE-2026-130276",
-   "published": "2026-12-08T18:21:52+00:00",
-   "score": 6.5,
-   "severity": "MEDIUM",
-   "summary": "Use of uninitialized resource in Microsoft Office Excel allows an unauthorized attacker to disclose information over a network.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-130276"
-  },
-  {
-   "id": "CVE-2026-130266",
-   "published": "2026-12-08T18:21:51+00:00",
-   "score": 8.8,
-   "severity": "HIGH",
-   "summary": "Heap-based buffer overflow in Microsoft Office Excel allows an unauthorized attacker to execute code over a network.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-130266"
-  },
-  {
-   "id": "CVE-2026-130267",
-   "published": "2026-12-08T18:21:51+00:00",
-   "score": 8.8,
-   "severity": "HIGH",
-   "summary": "Heap-based buffer overflow in Microsoft Office Excel allows an unauthorized attacker to execute code over a network.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-130267"
-  },
-  {
-   "id": "CVE-2026-130268",
-   "published": "2026-12-08T18:21:51+00:00",
-   "score": 8.8,
-   "severity": "HIGH",
-   "summary": "Access of resource using incompatible type ('type confusion') in Microsoft Office Excel allows an unauthorized attacker to execute code over a network.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-130268"
-  },
-  {
-   "id": "CVE-2026-130269",
-   "published": "2026-12-08T18:21:51+00:00",
-   "score": 8.8,
-   "severity": "HIGH",
-   "summary": "Heap-based buffer overflow in Microsoft Office Excel allows an unauthorized attacker to execute code over a network.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-130269"
-  },
-  {
-   "id": "CVE-2026-130270",
-   "published": "2026-12-08T18:21:51+00:00",
-   "score": 8.8,
-   "severity": "HIGH",
-   "summary": "Heap-based buffer overflow in Microsoft Office Excel allows an unauthorized attacker to execute code over a network.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-130270"
-  },
-  {
-   "id": "CVE-2026-130260",
-   "published": "2026-12-08T18:21:50+00:00",
-   "score": 8.8,
-   "severity": "HIGH",
-   "summary": "Heap-based buffer overflow in Microsoft Office Excel allows an unauthorized attacker to execute code over a network.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-130260"
-  },
-  {
-   "id": "CVE-2026-130261",
-   "published": "2026-12-08T18:21:50+00:00",
-   "score": 8.8,
-   "severity": "HIGH",
-   "summary": "Heap-based buffer overflow in Microsoft Office Excel allows an unauthorized attacker to execute code over a network.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-130261"
-  },
-  {
-   "id": "CVE-2026-130262",
-   "published": "2026-12-08T18:21:50+00:00",
-   "score": 7.5,
-   "severity": "HIGH",
-   "summary": "Heap-based buffer overflow in Microsoft Office Excel allows an unauthorized attacker to execute code over a network.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-130262"
-  },
-  {
-   "id": "CVE-2026-130264",
-   "published": "2026-12-08T18:21:50+00:00",
+   "id": "CVE-2026-137204",
+   "published": "2026-12-08T18:22:41+00:00",
    "score": 5.3,
    "severity": "MEDIUM",
-   "summary": "Out-of-bounds read in Microsoft Office Excel allows an unauthorized attacker to disclose information over a network.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-130264"
+   "summary": "Use of uninitialized resource in Windows Message Queuing allows an unauthorized attacker to disclose information over a network.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-137204"
   },
   {
-   "id": "CVE-2026-130265",
-   "published": "2026-12-08T18:21:50+00:00",
-   "score": 8.8,
-   "severity": "HIGH",
-   "summary": "Stack-based buffer overflow in Microsoft Office Excel allows an unauthorized attacker to execute code over a network.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-130265"
-  },
-  {
-   "id": "CVE-2026-130254",
-   "published": "2026-12-08T18:21:49+00:00",
-   "score": 7.5,
-   "severity": "HIGH",
-   "summary": "Heap-based buffer overflow in Microsoft Office Excel allows an unauthorized attacker to execute code over a network.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-130254"
-  },
-  {
-   "id": "CVE-2026-130255",
-   "published": "2026-12-08T18:21:49+00:00",
-   "score": 8.8,
-   "severity": "HIGH",
-   "summary": "Heap-based buffer overflow in Microsoft Office Excel allows an unauthorized attacker to execute code over a network.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-130255"
-  },
-  {
-   "id": "CVE-2026-130256",
-   "published": "2026-12-08T18:21:49+00:00",
-   "score": 8.8,
-   "severity": "HIGH",
-   "summary": "Heap-based buffer overflow in Microsoft Office Excel allows an unauthorized attacker to execute code over a network.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-130256"
-  },
-  {
-   "id": "CVE-2026-130257",
-   "published": "2026-12-08T18:21:49+00:00",
-   "score": 8.8,
-   "severity": "HIGH",
-   "summary": "Heap-based buffer overflow in Microsoft Office Word allows an unauthorized attacker to execute code over a network.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-130257"
-  },
-  {
-   "id": "CVE-2026-130258",
-   "published": "2026-12-08T18:21:49+00:00",
-   "score": 7.5,
-   "severity": "HIGH",
-   "summary": "Numeric truncation error in Microsoft Office Excel allows an unauthorized attacker to execute code over a network.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-130258"
-  },
-  {
-   "id": "CVE-2026-130259",
-   "published": "2026-12-08T18:21:49+00:00",
-   "score": 7.5,
-   "severity": "HIGH",
-   "summary": "Heap-based buffer overflow in Microsoft Office Excel allows an unauthorized attacker to execute code over a network.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-130259"
-  },
-  {
-   "id": "CVE-2026-130248",
-   "published": "2026-12-08T18:21:48+00:00",
-   "score": 8.8,
-   "severity": "HIGH",
-   "summary": "Double free in Microsoft Office Excel allows an unauthorized attacker to execute code over a network.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-130248"
-  },
-  {
-   "id": "CVE-2026-130249",
-   "published": "2026-12-08T18:21:48+00:00",
-   "score": 8.8,
-   "severity": "HIGH",
-   "summary": "Use after free in Microsoft Office Excel allows an unauthorized attacker to execute code over a network.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-130249"
-  },
-  {
-   "id": "CVE-2026-130250",
-   "published": "2026-12-08T18:21:48+00:00",
-   "score": 7.5,
-   "severity": "HIGH",
-   "summary": "Heap-based buffer overflow in Microsoft Office allows an unauthorized attacker to execute code over a network.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-130250"
-  },
-  {
-   "id": "CVE-2026-130251",
-   "published": "2026-12-08T18:21:48+00:00",
-   "score": 8.8,
-   "severity": "HIGH",
-   "summary": "Double free in Microsoft Office Excel allows an unauthorized attacker to execute code over a network.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-130251"
-  },
-  {
-   "id": "CVE-2026-130252",
-   "published": "2026-12-08T18:21:48+00:00",
-   "score": 8.8,
-   "severity": "HIGH",
-   "summary": "Out-of-bounds read in Microsoft Office Word allows an unauthorized attacker to execute code over a network.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-130252"
-  },
-  {
-   "id": "CVE-2026-130253",
-   "published": "2026-12-08T18:21:48+00:00",
-   "score": 7.5,
-   "severity": "HIGH",
-   "summary": "Integer overflow or wraparound in Microsoft Office Word allows an unauthorized attacker to execute code over a network.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-130253"
-  },
-  {
-   "id": "CVE-2026-130242",
-   "published": "2026-12-08T18:21:47+00:00",
+   "id": "CVE-2026-137205",
+   "published": "2026-12-08T18:22:41+00:00",
    "score": 6.5,
    "severity": "MEDIUM",
-   "summary": "Out-of-bounds read in Microsoft Office allows an unauthorized attacker to disclose information over a network.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-130242"
+   "summary": "Heap-based buffer overflow in Windows Client for NFS allows an unauthorized attacker to disclose information over a network.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-137205"
   },
   {
-   "id": "CVE-2026-130243",
-   "published": "2026-12-08T18:21:47+00:00",
-   "score": 6.3,
+   "id": "CVE-2026-137206",
+   "published": "2026-12-08T18:22:41+00:00",
+   "score": 6.8,
    "severity": "MEDIUM",
-   "summary": "Authentication bypass by spoofing in Microsoft Authenticator allows an unauthorized attacker to elevate privileges locally.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-130243"
+   "summary": "Out-of-bounds read in Windows RNDIS allows an unauthorized attacker to elevate privileges with a physical attack.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-137206"
   },
   {
-   "id": "CVE-2026-130244",
-   "published": "2026-12-08T18:21:47+00:00",
-   "score": 8.8,
-   "severity": "HIGH",
-   "summary": "Heap-based buffer overflow in Microsoft Office Word allows an unauthorized attacker to execute code over a network.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-130244"
-  },
-  {
-   "id": "CVE-2026-130245",
-   "published": "2026-12-08T18:21:47+00:00",
-   "score": 8.8,
-   "severity": "HIGH",
-   "summary": "Heap-based buffer overflow in Microsoft Office Word allows an unauthorized attacker to execute code over a network.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-130245"
-  },
-  {
-   "id": "CVE-2026-130246",
-   "published": "2026-12-08T18:21:47+00:00",
-   "score": 8.8,
-   "severity": "HIGH",
-   "summary": "Out-of-bounds read in Microsoft Office Word allows an unauthorized attacker to execute code over a network.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-130246"
-  },
-  {
-   "id": "CVE-2026-130247",
-   "published": "2026-12-08T18:21:47+00:00",
-   "score": 6.5,
-   "severity": "MEDIUM",
-   "summary": "Out-of-bounds read in Microsoft Office Excel allows an unauthorized attacker to disclose information over a network.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-130247"
-  },
-  {
-   "id": "CVE-2026-130237",
-   "published": "2026-12-08T18:21:46+00:00",
-   "score": 8.8,
-   "severity": "HIGH",
-   "summary": "Heap-based buffer overflow in Microsoft Office PowerPoint allows an unauthorized attacker to execute code over a network.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-130237"
-  },
-  {
-   "id": "CVE-2026-130238",
-   "published": "2026-12-08T18:21:46+00:00",
-   "score": 8.8,
-   "severity": "HIGH",
-   "summary": "Heap-based buffer overflow in Microsoft Office Word allows an unauthorized attacker to execute code over a network.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-130238"
-  },
-  {
-   "id": "CVE-2026-130239",
-   "published": "2026-12-08T18:21:46+00:00",
-   "score": 8.8,
-   "severity": "HIGH",
-   "summary": "Use after free in Microsoft Office Excel allows an unauthorized attacker to execute code over a network.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-130239"
-  },
-  {
-   "id": "CVE-2026-130240",
-   "published": "2026-12-08T18:21:46+00:00",
-   "score": 8.8,
-   "severity": "HIGH",
-   "summary": "Heap-based buffer overflow in Microsoft Office Word allows an unauthorized attacker to execute code over a network.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-130240"
-  },
-  {
-   "id": "CVE-2026-130241",
-   "published": "2026-12-08T18:21:46+00:00",
+   "id": "CVE-2026-136578",
+   "published": "2026-12-08T18:22:40+00:00",
    "score": 7.0,
    "severity": "HIGH",
-   "summary": "Use after free in Microsoft Office Excel allows an unauthorized attacker to execute code locally.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-130241"
+   "summary": "Use after free in Visual Studio allows an authorized attacker to elevate privileges locally.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-136578"
   },
   {
-   "id": "CVE-2026-130227",
-   "published": "2026-12-08T18:21:45+00:00",
-   "score": 8.8,
+   "id": "CVE-2026-136579",
+   "published": "2026-12-08T18:22:40+00:00",
+   "score": 7.0,
    "severity": "HIGH",
-   "summary": "Heap-based buffer overflow in Microsoft Office Word allows an unauthorized attacker to execute code over a network.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-130227"
+   "summary": "Use after free in Visual Studio allows an authorized attacker to elevate privileges locally.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-136579"
   },
   {
-   "id": "CVE-2026-130228",
-   "published": "2026-12-08T18:21:45+00:00",
-   "score": 8.8,
-   "severity": "HIGH",
-   "summary": "Heap-based buffer overflow in Microsoft Office PowerPoint allows an unauthorized attacker to execute code over a network.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-130228"
-  },
-  {
-   "id": "CVE-2026-130229",
-   "published": "2026-12-08T18:21:45+00:00",
-   "score": 8.8,
-   "severity": "HIGH",
-   "summary": "Use after free in Microsoft Office Excel allows an unauthorized attacker to execute code over a network.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-130229"
-  },
-  {
-   "id": "CVE-2026-130230",
-   "published": "2026-12-08T18:21:45+00:00",
+   "id": "CVE-2026-136580",
+   "published": "2026-12-08T18:22:40+00:00",
    "score": 7.5,
    "severity": "HIGH",
-   "summary": "Use after free in Microsoft Office Excel allows an unauthorized attacker to execute code over a network.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-130230"
+   "summary": "Use after free in ASP.NET Core allows an unauthorized attacker to deny service over a network.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-136580"
   },
   {
-   "id": "CVE-2026-130231",
-   "published": "2026-12-08T18:21:45+00:00",
-   "score": 7.8,
-   "severity": "HIGH",
-   "summary": "Use after free in Microsoft Office Excel allows an unauthorized attacker to execute code locally.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-130231"
-  },
-  {
-   "id": "CVE-2026-130232",
-   "published": "2026-12-08T18:21:45+00:00",
-   "score": 8.8,
-   "severity": "HIGH",
-   "summary": "Heap-based buffer overflow in Microsoft Office Word allows an unauthorized attacker to execute code over a network.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-130232"
-  },
-  {
-   "id": "CVE-2026-130221",
-   "published": "2026-12-08T18:21:44+00:00",
-   "score": 4.3,
-   "severity": "MEDIUM",
-   "summary": "Exposure of sensitive information through metadata in Microsoft Office SharePoint allows an authorized attacker to disclose information over a network.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-130221"
-  },
-  {
-   "id": "CVE-2026-130222",
-   "published": "2026-12-08T18:21:44+00:00",
-   "score": 8.8,
-   "severity": "HIGH",
-   "summary": "Use after free in Microsoft Office Word allows an unauthorized attacker to execute code over a network.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-130222"
-  },
-  {
-   "id": "CVE-2026-130223",
-   "published": "2026-12-08T18:21:44+00:00",
-   "score": 8.8,
-   "severity": "HIGH",
-   "summary": "Incorrect privilege assignment in Azure DevOps Server allows an authorized attacker to elevate privileges over a network.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-130223"
-  },
-  {
-   "id": "CVE-2026-130224",
-   "published": "2026-12-08T18:21:44+00:00",
-   "score": 7.8,
-   "severity": "HIGH",
-   "summary": "Heap-based buffer overflow in Microsoft Office Excel allows an unauthorized attacker to execute code locally.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-130224"
-  },
-  {
-   "id": "CVE-2026-130225",
-   "published": "2026-12-08T18:21:44+00:00",
-   "score": 8.8,
-   "severity": "HIGH",
-   "summary": "Heap-based buffer overflow in Microsoft Office Word allows an unauthorized attacker to execute code over a network.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-130225"
-  },
-  {
-   "id": "CVE-2026-130226",
-   "published": "2026-12-08T18:21:44+00:00",
+   "id": "CVE-2026-136581",
+   "published": "2026-12-08T18:22:40+00:00",
    "score": 6.5,
    "severity": "MEDIUM",
-   "summary": "Out-of-bounds read in Microsoft Office Excel allows an unauthorized attacker to disclose information over a network.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-130226"
+   "summary": "Allocation of resources without limits or throttling in ASP.NET Core allows an authorized attacker to deny service over a network.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-136581"
   },
   {
-   "id": "CVE-2026-130215",
-   "published": "2026-12-08T18:21:43+00:00",
-   "score": 8.8,
+   "id": "CVE-2026-136582",
+   "published": "2026-12-08T18:22:40+00:00",
+   "score": 7.0,
    "severity": "HIGH",
-   "summary": "Use of uninitialized resource in Microsoft Office Excel allows an unauthorized attacker to execute code over a network.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-130215"
+   "summary": "Improper access control in Windows Installer allows an authorized attacker to elevate privileges locally.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-136582"
   },
   {
-   "id": "CVE-2026-130216",
-   "published": "2026-12-08T18:21:43+00:00",
-   "score": 8.8,
-   "severity": "HIGH",
-   "summary": "Heap-based buffer overflow in Microsoft Office Excel allows an unauthorized attacker to execute code over a network.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-130216"
-  },
-  {
-   "id": "CVE-2026-130217",
-   "published": "2026-12-08T18:21:43+00:00",
-   "score": 7.8,
-   "severity": "HIGH",
-   "summary": "Use after free in Microsoft Office Excel allows an unauthorized attacker to execute code locally.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-130217"
-  },
-  {
-   "id": "CVE-2026-130218",
-   "published": "2026-12-08T18:21:43+00:00",
+   "id": "CVE-2026-136572",
+   "published": "2026-12-08T18:22:39+00:00",
    "score": 7.5,
    "severity": "HIGH",
-   "summary": "Out-of-bounds read in Microsoft Office Visio allows an unauthorized attacker to disclose information over a network.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-130218"
+   "summary": "Allocation of resources without limits or throttling in ASP.NET Core allows an unauthorized attacker to deny service over a network.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-136572"
   },
   {
-   "id": "CVE-2026-130219",
-   "published": "2026-12-08T18:21:43+00:00",
+   "id": "CVE-2026-136573",
+   "published": "2026-12-08T18:22:39+00:00",
+   "score": 7.0,
+   "severity": "HIGH",
+   "summary": "Use after free in Visual Studio allows an authorized attacker to elevate privileges locally.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-136573"
+  },
+  {
+   "id": "CVE-2026-136574",
+   "published": "2026-12-08T18:22:39+00:00",
+   "score": 7.0,
+   "severity": "HIGH",
+   "summary": "Double free in Visual Studio allows an authorized attacker to elevate privileges locally.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-136574"
+  },
+  {
+   "id": "CVE-2026-136575",
+   "published": "2026-12-08T18:22:39+00:00",
+   "score": 7.0,
+   "severity": "HIGH",
+   "summary": "Time-of-check time-of-use (toctou) race condition in Visual Studio allows an authorized attacker to elevate privileges locally.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-136575"
+  },
+  {
+   "id": "CVE-2026-136576",
+   "published": "2026-12-08T18:22:39+00:00",
    "score": 8.8,
    "severity": "HIGH",
-   "summary": "Use after free in Microsoft Office Excel allows an unauthorized attacker to execute code over a network.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-130219"
+   "summary": "Absolute path traversal in Visual Studio allows an unauthorized attacker to execute code over a network.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-136576"
   },
   {
-   "id": "CVE-2026-130220",
-   "published": "2026-12-08T18:21:43+00:00",
-   "score": 8.8,
+   "id": "CVE-2026-136577",
+   "published": "2026-12-08T18:22:39+00:00",
+   "score": 7.0,
    "severity": "HIGH",
-   "summary": "Heap-based buffer overflow in Microsoft Office Excel allows an unauthorized attacker to execute code over a network.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-130220"
+   "summary": "Concurrent execution using shared resource with improper synchronization ('race condition') in Visual Studio allows an authorized attacker to elevate privileges locally.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-136577"
   },
   {
-   "id": "CVE-2026-130209",
-   "published": "2026-12-08T18:21:42+00:00",
+   "id": "CVE-2026-136566",
+   "published": "2026-12-08T18:22:38+00:00",
+   "score": 5.5,
+   "severity": "MEDIUM",
+   "summary": "Improper access control in Visual Studio allows an authorized attacker to disclose information locally.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-136566"
+  },
+  {
+   "id": "CVE-2026-136567",
+   "published": "2026-12-08T18:22:38+00:00",
    "score": 7.5,
    "severity": "HIGH",
-   "summary": "Heap-based buffer overflow in Microsoft Office Excel allows an unauthorized attacker to execute code over a network.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-130209"
+   "summary": "External control of file name or path in NuGet Client allows an unauthorized attacker to execute code over a network.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-136567"
   },
   {
-   "id": "CVE-2026-130210",
-   "published": "2026-12-08T18:21:42+00:00",
+   "id": "CVE-2026-136568",
+   "published": "2026-12-08T18:22:38+00:00",
    "score": 7.5,
    "severity": "HIGH",
-   "summary": "Heap-based buffer overflow in Microsoft Office Excel allows an unauthorized attacker to execute code over a network.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-130210"
+   "summary": "Inefficient algorithmic complexity in ASP.NET Core allows an unauthorized attacker to deny service over a network.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-136568"
   },
   {
-   "id": "CVE-2026-130211",
-   "published": "2026-12-08T18:21:42+00:00",
-   "score": 6.5,
-   "severity": "MEDIUM",
-   "summary": "Out-of-bounds read in Microsoft Office Excel allows an unauthorized attacker to disclose information over a network.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-130211"
-  },
-  {
-   "id": "CVE-2026-130212",
-   "published": "2026-12-08T18:21:42+00:00",
-   "score": 6.5,
-   "severity": "MEDIUM",
-   "summary": "Out-of-bounds read in Microsoft Office Access allows an unauthorized attacker to disclose information over a network.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-130212"
-  },
-  {
-   "id": "CVE-2026-130213",
-   "published": "2026-12-08T18:21:42+00:00",
-   "score": 8.8,
+   "id": "CVE-2026-136569",
+   "published": "2026-12-08T18:22:38+00:00",
+   "score": 7.0,
    "severity": "HIGH",
-   "summary": "Heap-based buffer overflow in Microsoft Office Excel allows an unauthorized attacker to execute code over a network.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-130213"
+   "summary": "Use after free in Visual Studio allows an authorized attacker to elevate privileges locally.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-136569"
   },
   {
-   "id": "CVE-2026-130214",
-   "published": "2026-12-08T18:21:42+00:00",
+   "id": "CVE-2026-136570",
+   "published": "2026-12-08T18:22:38+00:00",
    "score": 7.5,
    "severity": "HIGH",
-   "summary": "Double free in Microsoft Office Excel allows an unauthorized attacker to execute code over a network.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-130214"
+   "summary": "Allocation of resources without limits or throttling in .NET allows an unauthorized attacker to deny service over a network.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-136570"
   },
   {
-   "id": "CVE-2026-130202",
-   "published": "2026-12-08T18:21:41+00:00",
-   "score": 8.8,
+   "id": "CVE-2026-136571",
+   "published": "2026-12-08T18:22:38+00:00",
+   "score": 7.0,
    "severity": "HIGH",
-   "summary": "Heap-based buffer overflow in Microsoft Office Word allows an unauthorized attacker to execute code over a network.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-130202"
+   "summary": "Use after free in Visual Studio allows an authorized attacker to elevate privileges locally.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-136571"
   },
   {
-   "id": "CVE-2026-130203",
-   "published": "2026-12-08T18:21:41+00:00",
-   "score": 6.6,
-   "severity": "MEDIUM",
-   "summary": "Deserialization of untrusted data in Microsoft Office SharePoint allows an authorized attacker to execute code over a network.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-130203"
+   "id": "CVE-2026-136558",
+   "published": "2026-12-08T18:22:37+00:00",
+   "score": 9.9,
+   "severity": "CRITICAL",
+   "summary": "Incorrect authorization in Microsoft Azure Kubernetes Service allows an authorized attacker to elevate privileges over a network.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-136558"
   },
   {
-   "id": "CVE-2026-130204",
-   "published": "2026-12-08T18:21:41+00:00",
-   "score": 8.8,
-   "severity": "HIGH",
-   "summary": "Null pointer dereference in Microsoft Office Excel allows an unauthorized attacker to execute code over a network.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-130204"
-  },
-  {
-   "id": "CVE-2026-130205",
-   "published": "2026-12-08T18:21:41+00:00",
-   "score": 8.8,
-   "severity": "HIGH",
-   "summary": "Heap-based buffer overflow in Microsoft Office Excel allows an unauthorized attacker to execute code over a network.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-130205"
-  },
-  {
-   "id": "CVE-2026-130207",
-   "published": "2026-12-08T18:21:41+00:00",
-   "score": 8.8,
-   "severity": "HIGH",
-   "summary": "Heap-based buffer overflow in Microsoft Office Word allows an unauthorized attacker to execute code over a network.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-130207"
-  },
-  {
-   "id": "CVE-2026-130208",
-   "published": "2026-12-08T18:21:41+00:00",
-   "score": 6.5,
-   "severity": "MEDIUM",
-   "summary": "Out-of-bounds read in Microsoft Office Word allows an unauthorized attacker to disclose information over a network.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-130208"
-  },
-  {
-   "id": "CVE-2026-130196",
-   "published": "2026-12-08T18:21:40+00:00",
+   "id": "CVE-2026-136561",
+   "published": "2026-12-08T18:22:37+00:00",
    "score": 9.8,
    "severity": "CRITICAL",
-   "summary": "Deserialization of untrusted data in Microsoft Office SharePoint allows an unauthorized attacker to execute code over a network.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-130196"
+   "summary": "Heap-based buffer overflow in Microsoft Office SharePoint allows an unauthorized attacker to execute code over a network.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-136561"
   },
   {
-   "id": "CVE-2026-130197",
-   "published": "2026-12-08T18:21:40+00:00",
-   "score": 8.8,
+   "id": "CVE-2026-136562",
+   "published": "2026-12-08T18:22:37+00:00",
+   "score": 9.8,
+   "severity": "CRITICAL",
+   "summary": "Heap-based buffer overflow in Microsoft Office SharePoint allows an unauthorized attacker to execute code over a network.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-136562"
+  },
+  {
+   "id": "CVE-2026-136563",
+   "published": "2026-12-08T18:22:37+00:00",
+   "score": 7.0,
    "severity": "HIGH",
-   "summary": "Missing authorization in Microsoft Office SharePoint allows an authorized attacker to elevate privileges over a network.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-130197"
+   "summary": "Use after free in Visual Studio allows an authorized attacker to elevate privileges locally.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-136563"
   },
   {
-   "id": "CVE-2026-130198",
-   "published": "2026-12-08T18:21:40+00:00",
-   "score": 8.8,
+   "id": "CVE-2026-136564",
+   "published": "2026-12-08T18:22:37+00:00",
+   "score": 7.0,
    "severity": "HIGH",
-   "summary": "Untrusted pointer dereference in Microsoft Office Excel allows an unauthorized attacker to execute code over a network.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-130198"
+   "summary": "Use after free in Visual Studio allows an authorized attacker to elevate privileges locally.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-136564"
   },
   {
-   "id": "CVE-2026-130199",
-   "published": "2026-12-08T18:21:40+00:00",
-   "score": 7.5,
+   "id": "CVE-2026-136565",
+   "published": "2026-12-08T18:22:37+00:00",
+   "score": 7.0,
    "severity": "HIGH",
-   "summary": "Improper access control in Microsoft Office SharePoint allows an authorized attacker to elevate privileges over a network.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-130199"
+   "summary": "Use after free in Visual Studio allows an authorized attacker to elevate privileges locally.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-136565"
   },
   {
-   "id": "CVE-2026-130200",
-   "published": "2026-12-08T18:21:40+00:00",
-   "score": 6.6,
+   "id": "CVE-2026-136270",
+   "published": "2026-12-08T18:22:36+00:00",
+   "score": 7.8,
+   "severity": "HIGH",
+   "summary": "The OUTPUT_CHARSET environment variable is not sanitized and is passed to AT_SECURE programs in the GNU C Library versions from 2.2 to 2.44, which may allow an attacker to pass a crafted value for the environment variable, resulting in a privilege escalation. The attacker must have access to influe...",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-136270"
+  },
+  {
+   "id": "CVE-2026-136557",
+   "published": "2026-12-08T18:22:36+00:00",
+   "score": 7.0,
+   "severity": "HIGH",
+   "summary": "Heap-based buffer overflow in Windows EAPHost Service allows an authorized attacker to elevate privileges locally.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-136557"
+  },
+  {
+   "id": "CVE-2026-135350",
+   "published": "2026-12-08T18:22:35+00:00",
+   "score": 5.5,
    "severity": "MEDIUM",
-   "summary": "Incorrect privilege assignment in Microsoft Office SharePoint allows an authorized attacker to elevate privileges over a network.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-130200"
+   "summary": "Buffer over-read in Windows Remote Access Connection Manager allows an authorized attacker to disclose information locally.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-135350"
   },
   {
-   "id": "CVE-2026-130201",
-   "published": "2026-12-08T18:21:40+00:00",
-   "score": 7.3,
+   "id": "CVE-2026-135351",
+   "published": "2026-12-08T18:22:35+00:00",
+   "score": 7.5,
    "severity": "HIGH",
-   "summary": "Improper neutralization of input during web page generation ('cross-site scripting') in Microsoft Office SharePoint allows an authorized attacker to perform spoofing over a network.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-130201"
+   "summary": "Use after free in Universal Plug and Play (upnp.dll) allows an unauthorized attacker to execute code over an adjacent network.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-135351"
   },
   {
-   "id": "CVE-2026-130192",
-   "published": "2026-12-08T18:21:39+00:00",
-   "score": 6.5,
-   "severity": "MEDIUM",
-   "summary": "Improper access control in Microsoft Office SharePoint allows an authorized attacker to disclose information over a network.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-130192"
+   "id": "CVE-2026-135352",
+   "published": "2026-12-08T18:22:35+00:00",
+   "score": 9.8,
+   "severity": "CRITICAL",
+   "summary": "Use after free in Microsoft QUIC allows an unauthorized attacker to execute code over a network.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-135352"
   },
   {
-   "id": "CVE-2026-130193",
-   "published": "2026-12-08T18:21:39+00:00",
+   "id": "CVE-2026-135353",
+   "published": "2026-12-08T18:22:35+00:00",
+   "score": 9.8,
+   "severity": "CRITICAL",
+   "summary": "Out-of-bounds write in Windows OLE allows an unauthorized attacker to execute code over a network.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-135353"
+  },
+  {
+   "id": "CVE-2026-135354",
+   "published": "2026-12-08T18:22:35+00:00",
    "score": 8.8,
    "severity": "HIGH",
-   "summary": "Heap-based buffer overflow in Microsoft Office Excel allows an unauthorized attacker to execute code over a network.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-130193"
+   "summary": "Use after free in Windows Storage Spaces Controller allows an unauthorized attacker to elevate privileges over a network.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-135354"
   },
   {
-   "id": "CVE-2026-130194",
-   "published": "2026-12-08T18:21:39+00:00",
+   "id": "CVE-2026-135342",
+   "published": "2026-12-08T18:22:34+00:00",
    "score": 7.5,
    "severity": "HIGH",
-   "summary": "Use after free in Microsoft Office Excel allows an unauthorized attacker to execute code over a network.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-130194"
+   "summary": "Heap-based buffer overflow in Microsoft Office Outlook allows an unauthorized attacker to execute code over a network.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-135342"
   },
   {
-   "id": "CVE-2026-130195",
-   "published": "2026-12-08T18:21:39+00:00",
-   "score": 8.8,
-   "severity": "HIGH",
-   "summary": "Incorrect authorization in Microsoft Office SharePoint allows an authorized attacker to elevate privileges over a network.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-130195"
-  },
-  {
-   "id": "CVE-2026-130191",
-   "published": "2026-12-08T18:21:37+00:00",
-   "score": 7.3,
-   "severity": "HIGH",
-   "summary": "Improper neutralization of input during web page generation ('cross-site scripting') in Microsoft Office SharePoint allows an authorized attacker to perform spoofing over a network.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-130191"
-  },
-  {
-   "id": "CVE-2026-130189",
-   "published": "2026-12-08T18:21:27+00:00",
-   "score": 8.8,
-   "severity": "HIGH",
-   "summary": "Use after free in Microsoft Office Word allows an unauthorized attacker to execute code over a network.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-130189"
-  },
-  {
-   "id": "CVE-2026-130190",
-   "published": "2026-12-08T18:21:27+00:00",
-   "score": 6.5,
-   "severity": "MEDIUM",
-   "summary": "Out-of-bounds read in Microsoft Office Excel allows an unauthorized attacker to disclose information over a network.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-130190"
-  },
-  {
-   "id": "CVE-2026-130184",
-   "published": "2026-12-08T18:21:26+00:00",
-   "score": 6.5,
-   "severity": "MEDIUM",
-   "summary": "Server-side request forgery (ssrf) in Microsoft Office SharePoint allows an authorized attacker to perform spoofing over a network.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-130184"
-  },
-  {
-   "id": "CVE-2026-130185",
-   "published": "2026-12-08T18:21:26+00:00",
-   "score": 7.5,
-   "severity": "HIGH",
-   "summary": "Release of invalid pointer or reference in Microsoft Office Excel allows an unauthorized attacker to execute code over a network.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-130185"
-  },
-  {
-   "id": "CVE-2026-130186",
-   "published": "2026-12-08T18:21:26+00:00",
-   "score": 7.5,
-   "severity": "HIGH",
-   "summary": "Use after free in Microsoft Office Excel allows an unauthorized attacker to execute code over a network.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-130186"
-  },
-  {
-   "id": "CVE-2026-130187",
-   "published": "2026-12-08T18:21:26+00:00",
-   "score": 7.5,
-   "severity": "HIGH",
-   "summary": "Double free in Microsoft Office Excel allows an unauthorized attacker to execute code over a network.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-130187"
-  },
-  {
-   "id": "CVE-2026-130188",
-   "published": "2026-12-08T18:21:26+00:00",
-   "score": 7.5,
-   "severity": "HIGH",
-   "summary": "Use after free in Microsoft Office Excel allows an unauthorized attacker to execute code over a network.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-130188"
-  },
-  {
-   "id": "CVE-2026-130146",
-   "published": "2026-12-08T18:21:25+00:00",
-   "score": 7.5,
-   "severity": "HIGH",
-   "summary": "Heap-based buffer overflow in Microsoft Office Excel allows an unauthorized attacker to execute code over a network.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-130146"
-  },
-  {
-   "id": "CVE-2026-130147",
-   "published": "2026-12-08T18:21:25+00:00",
-   "score": 7.5,
-   "severity": "HIGH",
-   "summary": "Deserialization of untrusted data in Microsoft Office SharePoint allows an authorized attacker to execute code over a network.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-130147"
-  },
-  {
-   "id": "CVE-2026-130180",
-   "published": "2026-12-08T18:21:25+00:00",
-   "score": 6.5,
-   "severity": "MEDIUM",
-   "summary": "Improper neutralization of special elements used in a command ('command injection') in Microsoft Office SharePoint allows an authorized attacker to disclose information over a network.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-130180"
-  },
-  {
-   "id": "CVE-2026-130181",
-   "published": "2026-12-08T18:21:25+00:00",
-   "score": 8.8,
-   "severity": "HIGH",
-   "summary": "Heap-based buffer overflow in Microsoft Office Excel allows an unauthorized attacker to execute code over a network.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-130181"
-  },
-  {
-   "id": "CVE-2026-130182",
-   "published": "2026-12-08T18:21:25+00:00",
+   "id": "CVE-2026-135343",
+   "published": "2026-12-08T18:22:34+00:00",
    "score": 6.5,
    "severity": "MEDIUM",
    "summary": "Out-of-bounds read in Microsoft Office Word allows an unauthorized attacker to disclose information over a network.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-130182"
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-135343"
   },
   {
-   "id": "CVE-2026-130183",
-   "published": "2026-12-08T18:21:25+00:00",
+   "id": "CVE-2026-135344",
+   "published": "2026-12-08T18:22:34+00:00",
    "score": 8.8,
    "severity": "HIGH",
-   "summary": "Null pointer dereference in Microsoft Office Excel allows an unauthorized attacker to execute code over a network.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-130183"
+   "summary": "Heap-based buffer overflow in Microsoft Office Excel allows an unauthorized attacker to execute code over a network.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-135344"
   },
   {
-   "id": "CVE-2026-130141",
-   "published": "2026-12-08T18:21:24+00:00",
-   "score": 7.3,
+   "id": "CVE-2026-135346",
+   "published": "2026-12-08T18:22:34+00:00",
+   "score": 6.6,
+   "severity": "MEDIUM",
+   "summary": "Heap-based buffer overflow in Windows Storport Miniport Driver allows an authorized attacker to elevate privileges with a physical attack.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-135346"
+  },
+  {
+   "id": "CVE-2026-135347",
+   "published": "2026-12-08T18:22:34+00:00",
+   "score": 7.8,
    "severity": "HIGH",
-   "summary": "Improper neutralization of input during web page generation ('cross-site scripting') in Microsoft Office SharePoint allows an authorized attacker to perform spoofing over a network.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-130141"
+   "summary": "Use after free in Windows PowerShell allows an unauthorized attacker to execute code locally.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-135347"
   },
   {
-   "id": "CVE-2026-130142",
-   "published": "2026-12-08T18:21:24+00:00",
+   "id": "CVE-2026-135349",
+   "published": "2026-12-08T18:22:34+00:00",
+   "score": 7.0,
+   "severity": "HIGH",
+   "summary": "Heap-based buffer overflow in Windows Server Service allows an authorized attacker to elevate privileges locally.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-135349"
+  },
+  {
+   "id": "CVE-2026-135336",
+   "published": "2026-12-08T18:22:33+00:00",
    "score": 8.8,
    "severity": "HIGH",
-   "summary": "Heap-based buffer overflow in Microsoft Office Word allows an unauthorized attacker to execute code over a network.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-130142"
+   "summary": "Heap-based buffer overflow in Microsoft Office Excel allows an unauthorized attacker to execute code over a network.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-135336"
   },
   {
-   "id": "CVE-2026-130143",
-   "published": "2026-12-08T18:21:24+00:00",
-   "score": 7.5,
+   "id": "CVE-2026-135337",
+   "published": "2026-12-08T18:22:33+00:00",
+   "score": 4.9,
+   "severity": "MEDIUM",
+   "summary": "Improper restriction of xml external entity reference in Microsoft Office SharePoint allows an authorized attacker to disclose information over a network.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-135337"
+  },
+  {
+   "id": "CVE-2026-135338",
+   "published": "2026-12-08T18:22:33+00:00",
+   "score": 8.8,
    "severity": "HIGH",
-   "summary": "Use after free in Microsoft Office PowerPoint allows an unauthorized attacker to execute code over a network.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-130143"
+   "summary": "Access of resource using incompatible type ('type confusion') in Microsoft Office PowerPoint allows an unauthorized attacker to execute code over a network.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-135338"
   },
   {
-   "id": "CVE-2026-130144",
-   "published": "2026-12-08T18:21:24+00:00",
+   "id": "CVE-2026-135339",
+   "published": "2026-12-08T18:22:33+00:00",
    "score": 6.5,
    "severity": "MEDIUM",
-   "summary": "Buffer over-read in Microsoft Office Excel allows an unauthorized attacker to disclose information over a network.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-130144"
+   "summary": "Out-of-bounds read in Microsoft Office Word allows an unauthorized attacker to disclose information over a network.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-135339"
   },
   {
-   "id": "CVE-2026-130145",
-   "published": "2026-12-08T18:21:24+00:00",
-   "score": 8.8,
+   "id": "CVE-2026-135340",
+   "published": "2026-12-08T18:22:33+00:00",
+   "score": 6.5,
+   "severity": "MEDIUM",
+   "summary": "Out-of-bounds read in Microsoft Office Word allows an unauthorized attacker to disclose information over a network.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-135340"
+  },
+  {
+   "id": "CVE-2026-135341",
+   "published": "2026-12-08T18:22:33+00:00",
+   "score": 6.5,
+   "severity": "MEDIUM",
+   "summary": "Out-of-bounds read in Microsoft Office Word allows an unauthorized attacker to disclose information over a network.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-135341"
+  },
+  {
+   "id": "CVE-2026-135327",
+   "published": "2026-12-08T18:22:32+00:00",
+   "score": 7.8,
    "severity": "HIGH",
-   "summary": "Double free in Microsoft Office Word allows an unauthorized attacker to execute code over a network.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-130145"
+   "summary": "Use after free in Windows Hyper-V allows an authorized attacker to elevate privileges locally.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-135327"
   },
   {
-   "id": "CVE-2026-130135",
-   "published": "2026-12-08T18:21:23+00:00",
-   "score": 8.8,
-   "severity": "HIGH",
-   "summary": "Heap-based buffer overflow in Microsoft Office allows an unauthorized attacker to execute code over a network.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-130135"
+   "id": "CVE-2026-135332",
+   "published": "2026-12-08T18:22:32+00:00",
+   "score": 9.8,
+   "severity": "CRITICAL",
+   "summary": "Heap-based buffer overflow in Microsoft Defender allows an unauthorized attacker to execute code over a network.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-135332"
   },
   {
-   "id": "CVE-2026-130136",
-   "published": "2026-12-08T18:21:23+00:00",
-   "score": 7.5,
-   "severity": "HIGH",
-   "summary": "Use after free in Microsoft Office Word allows an unauthorized attacker to execute code over a network.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-130136"
+   "id": "CVE-2026-135333",
+   "published": "2026-12-08T18:22:32+00:00",
+   "score": 6.3,
+   "severity": "MEDIUM",
+   "summary": "Improper neutralization of input during web page generation (cross-site scripting) in Microsoft Office SharePoint allows an authorized attacker to elevate privileges over a network.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-135333"
   },
   {
-   "id": "CVE-2026-130137",
-   "published": "2026-12-08T18:21:23+00:00",
-   "score": 8.8,
-   "severity": "HIGH",
-   "summary": "Untrusted pointer dereference in Microsoft Office Excel allows an unauthorized attacker to execute code over a network.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-130137"
+   "id": "CVE-2026-135334",
+   "published": "2026-12-08T18:22:32+00:00",
+   "score": 6.5,
+   "severity": "MEDIUM",
+   "summary": "Out-of-bounds read in Microsoft Office Excel allows an unauthorized attacker to disclose information over a network.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-135334"
   },
   {
-   "id": "CVE-2026-130138",
-   "published": "2026-12-08T18:21:23+00:00",
+   "id": "CVE-2026-135335",
+   "published": "2026-12-08T18:22:32+00:00",
+   "score": 6.5,
+   "severity": "MEDIUM",
+   "summary": "Out-of-bounds read in Microsoft Office Excel allows an unauthorized attacker to disclose information over a network.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-135335"
+  },
+  {
+   "id": "CVE-2026-135323",
+   "published": "2026-12-08T18:22:31+00:00",
+   "score": 4.7,
+   "severity": "MEDIUM",
+   "summary": "Out-of-bounds read in Windows SMB Client allows an authorized attacker to disclose information locally.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-135323"
+  },
+  {
+   "id": "CVE-2026-135324",
+   "published": "2026-12-08T18:22:31+00:00",
+   "score": 4.7,
+   "severity": "MEDIUM",
+   "summary": "Untrusted pointer dereference in Windows SMB Client allows an authorized attacker to disclose information locally.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-135324"
+  },
+  {
+   "id": "CVE-2026-135325",
+   "published": "2026-12-08T18:22:31+00:00",
    "score": 5.3,
    "severity": "MEDIUM",
-   "summary": "Buffer over-read in Microsoft Office Excel allows an unauthorized attacker to disclose information over a network.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-130138"
+   "summary": "Use of uninitialized resource in Windows SMB Client allows an unauthorized attacker to disclose information over a network.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-135325"
   },
   {
-   "id": "CVE-2026-130139",
-   "published": "2026-12-08T18:21:23+00:00",
+   "id": "CVE-2026-135326",
+   "published": "2026-12-08T18:22:31+00:00",
+   "score": 7.8,
+   "severity": "HIGH",
+   "summary": "Use after free in Windows Device Association Service allows an authorized attacker to elevate privileges locally.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-135326"
+  },
+  {
+   "id": "CVE-2026-135317",
+   "published": "2026-12-08T18:22:30+00:00",
+   "score": 5.3,
+   "severity": "MEDIUM",
+   "summary": "Use of uninitialized resource in Remote Desktop Client allows an unauthorized attacker to disclose information over a network.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-135317"
+  },
+  {
+   "id": "CVE-2026-135318",
+   "published": "2026-12-08T18:22:30+00:00",
+   "score": 5.3,
+   "severity": "MEDIUM",
+   "summary": "Deserialization of untrusted data in Windows SMB Client allows an unauthorized attacker to disclose information over a network.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-135318"
+  },
+  {
+   "id": "CVE-2026-135319",
+   "published": "2026-12-08T18:22:30+00:00",
+   "score": 5.3,
+   "severity": "MEDIUM",
+   "summary": "Use of uninitialized resource in Windows SMB Client allows an unauthorized attacker to disclose information over a network.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-135319"
+  },
+  {
+   "id": "CVE-2026-135321",
+   "published": "2026-12-08T18:22:30+00:00",
+   "score": 7.0,
+   "severity": "HIGH",
+   "summary": "Improper neutralization of special elements used in a command ('command injection') in Windows File Server Resource Management Service allows an authorized attacker to elevate privileges locally.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-135321"
+  },
+  {
+   "id": "CVE-2026-135322",
+   "published": "2026-12-08T18:22:30+00:00",
+   "score": 7.0,
+   "severity": "HIGH",
+   "summary": "Use after free in Windows Routing and Remote Access Service (RRAS) allows an authorized attacker to elevate privileges locally.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-135322"
+  },
+  {
+   "id": "CVE-2026-135309",
+   "published": "2026-12-08T18:22:29+00:00",
+   "score": 7.5,
+   "severity": "HIGH",
+   "summary": "Out-of-bounds read in Windows Fax and Scan Service allows an unauthorized attacker to deny service over a network.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-135309"
+  },
+  {
+   "id": "CVE-2026-135312",
+   "published": "2026-12-08T18:22:29+00:00",
+   "score": 6.8,
+   "severity": "MEDIUM",
+   "summary": "Authentication bypass using an alternate path or channel in Windows Narrator allows an unauthorized attacker to elevate privileges with a physical attack.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-135312"
+  },
+  {
+   "id": "CVE-2026-135313",
+   "published": "2026-12-08T18:22:29+00:00",
+   "score": 7.5,
+   "severity": "HIGH",
+   "summary": "Out-of-bounds read in Windows Message Queuing allows an unauthorized attacker to deny service over a network.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-135313"
+  },
+  {
+   "id": "CVE-2026-135314",
+   "published": "2026-12-08T18:22:29+00:00",
+   "score": 8.8,
+   "severity": "HIGH",
+   "summary": "Untrusted pointer dereference in Windows Storage Spaces Controller allows an unauthorized attacker to execute code over a network.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-135314"
+  },
+  {
+   "id": "CVE-2026-135315",
+   "published": "2026-12-08T18:22:29+00:00",
+   "score": 7.8,
+   "severity": "HIGH",
+   "summary": "Out-of-bounds read in Windows Storage Port Driver allows an authorized attacker to elevate privileges locally.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-135315"
+  },
+  {
+   "id": "CVE-2026-135304",
+   "published": "2026-12-08T18:22:28+00:00",
+   "score": 7.8,
+   "severity": "HIGH",
+   "summary": "Heap-based buffer overflow in Windows iSCSI allows an authorized attacker to elevate privileges locally.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-135304"
+  },
+  {
+   "id": "CVE-2026-135305",
+   "published": "2026-12-08T18:22:28+00:00",
+   "score": 7.8,
+   "severity": "HIGH",
+   "summary": "Use after free in Windows Fax and Scan Service allows an authorized attacker to elevate privileges locally.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-135305"
+  },
+  {
+   "id": "CVE-2026-135306",
+   "published": "2026-12-08T18:22:28+00:00",
+   "score": 7.8,
+   "severity": "HIGH",
+   "summary": "Access of resource using incompatible type ('type confusion') in Windows iSCSI allows an authorized attacker to elevate privileges locally.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-135306"
+  },
+  {
+   "id": "CVE-2026-135307",
+   "published": "2026-12-08T18:22:28+00:00",
+   "score": 5.5,
+   "severity": "MEDIUM",
+   "summary": "Out-of-bounds read in Windows Work Folders allows an authorized attacker to disclose information locally.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-135307"
+  },
+  {
+   "id": "CVE-2026-135308",
+   "published": "2026-12-08T18:22:28+00:00",
+   "score": 7.8,
+   "severity": "HIGH",
+   "summary": "Heap-based buffer overflow in Windows Kernel allows an authorized attacker to elevate privileges locally.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-135308"
+  },
+  {
+   "id": "CVE-2026-134160",
+   "published": "2026-12-08T18:22:27+00:00",
+   "score": 8.8,
+   "severity": "HIGH",
+   "summary": "Use after free in Windows Storage Spaces Controller allows an unauthorized attacker to elevate privileges over a network.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-134160"
+  },
+  {
+   "id": "CVE-2026-134161",
+   "published": "2026-12-08T18:22:27+00:00",
+   "score": 5.6,
+   "severity": "MEDIUM",
+   "summary": "Null pointer dereference in Windows Hyper-V allows an authorized attacker to deny service locally.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-134161"
+  },
+  {
+   "id": "CVE-2026-134162",
+   "published": "2026-12-08T18:22:27+00:00",
+   "score": 5.5,
+   "severity": "MEDIUM",
+   "summary": "Improper access control in Windows IP Routing Management Snapin allows an authorized attacker to disclose information locally.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-134162"
+  },
+  {
+   "id": "CVE-2026-135302",
+   "published": "2026-12-08T18:22:27+00:00",
+   "score": 4.7,
+   "severity": "MEDIUM",
+   "summary": "Access of resource using incompatible type ('type confusion') in Microsoft Windows Search Component allows an authorized attacker to disclose information locally.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-135302"
+  },
+  {
+   "id": "CVE-2026-135303",
+   "published": "2026-12-08T18:22:27+00:00",
+   "score": 7.0,
+   "severity": "HIGH",
+   "summary": "Use after free in Windows Universal Plug and Play (UPnP) Device Host allows an authorized attacker to elevate privileges locally.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-135303"
+  },
+  {
+   "id": "CVE-2026-134154",
+   "published": "2026-12-08T18:22:26+00:00",
+   "score": 4.7,
+   "severity": "MEDIUM",
+   "summary": "Exposure of sensitive system information to an unauthorized control sphere in Windows Remote Access API allows an authorized attacker to disclose information locally.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-134154"
+  },
+  {
+   "id": "CVE-2026-134155",
+   "published": "2026-12-08T18:22:26+00:00",
+   "score": 5.5,
+   "severity": "MEDIUM",
+   "summary": "Out-of-bounds read in Windows Remote Access Connection Manager allows an authorized attacker to disclose information locally.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-134155"
+  },
+  {
+   "id": "CVE-2026-134156",
+   "published": "2026-12-08T18:22:26+00:00",
+   "score": 5.3,
+   "severity": "MEDIUM",
+   "summary": "Concurrent execution using shared resource with improper synchronization ('race condition') in Windows Remote Desktop Services allows an authorized attacker to deny service over a network.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-134156"
+  },
+  {
+   "id": "CVE-2026-134157",
+   "published": "2026-12-08T18:22:26+00:00",
+   "score": 6.3,
+   "severity": "MEDIUM",
+   "summary": "Concurrent execution using shared resource with improper synchronization ('race condition') in Windows Image Acquisition allows an authorized attacker to elevate privileges with a physical attack.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-134157"
+  },
+  {
+   "id": "CVE-2026-134158",
+   "published": "2026-12-08T18:22:26+00:00",
+   "score": 7.8,
+   "severity": "HIGH",
+   "summary": "Use after free in Windows Routing and Remote Access Service (RRAS) allows an authorized attacker to elevate privileges locally.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-134158"
+  },
+  {
+   "id": "CVE-2026-134149",
+   "published": "2026-12-08T18:22:25+00:00",
+   "score": 7.0,
+   "severity": "HIGH",
+   "summary": "Use after free in Windows Server Gateway Health Monitoring Service allows an authorized attacker to elevate privileges locally.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-134149"
+  },
+  {
+   "id": "CVE-2026-134150",
+   "published": "2026-12-08T18:22:25+00:00",
+   "score": 6.6,
+   "severity": "MEDIUM",
+   "summary": "Improper access control in Microsoft Local Security Authority Server (lsasrv) allows an authorized attacker to elevate privileges over a network.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-134150"
+  },
+  {
+   "id": "CVE-2026-134151",
+   "published": "2026-12-08T18:22:25+00:00",
+   "score": 5.9,
+   "severity": "MEDIUM",
+   "summary": "Missing release of resource after effective lifetime in Windows Secure Socket Tunneling Protocol (SSTP) allows an unauthorized attacker to deny service over a network.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-134151"
+  },
+  {
+   "id": "CVE-2026-134152",
+   "published": "2026-12-08T18:22:25+00:00",
+   "score": 7.0,
+   "severity": "HIGH",
+   "summary": "Improper restriction of communication channel to intended endpoints in Windows Active Directory Lightweight Directory Services allows an authorized attacker to elevate privileges locally.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-134152"
+  },
+  {
+   "id": "CVE-2026-134153",
+   "published": "2026-12-08T18:22:25+00:00",
+   "score": 5.9,
+   "severity": "MEDIUM",
+   "summary": "Divide by zero in Windows Secure Socket Tunneling Protocol (SSTP) allows an unauthorized attacker to deny service over a network.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-134153"
+  },
+  {
+   "id": "CVE-2026-134143",
+   "published": "2026-12-08T18:22:24+00:00",
+   "score": 8.8,
+   "severity": "HIGH",
+   "summary": "Deserialization of untrusted data in Microsoft Dynamics 365 (on-premises) allows an authorized attacker to execute code over a network.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-134143"
+  },
+  {
+   "id": "CVE-2026-134144",
+   "published": "2026-12-08T18:22:24+00:00",
+   "score": 8.8,
+   "severity": "HIGH",
+   "summary": "Deserialization of untrusted data in Microsoft Dynamics 365 (on-premises) allows an authorized attacker to execute code over a network.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-134144"
+  },
+  {
+   "id": "CVE-2026-134145",
+   "published": "2026-12-08T18:22:24+00:00",
+   "score": 6.7,
+   "severity": "MEDIUM",
+   "summary": "Improper control of generation of code ('code injection') in PowerShellGet allows an authorized attacker to elevate privileges locally.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-134145"
+  },
+  {
+   "id": "CVE-2026-134146",
+   "published": "2026-12-08T18:22:24+00:00",
+   "score": 5.5,
+   "severity": "MEDIUM",
+   "summary": "Exposure of sensitive system information to an unauthorized control sphere in Windows Remote Access Connection Manager allows an authorized attacker to disclose information locally.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-134146"
+  },
+  {
+   "id": "CVE-2026-134147",
+   "published": "2026-12-08T18:22:24+00:00",
+   "score": 6.6,
+   "severity": "MEDIUM",
+   "summary": "Heap-based buffer overflow in Windows Smart Card allows an authorized attacker to elevate privileges with a physical attack.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-134147"
+  },
+  {
+   "id": "CVE-2026-134121",
+   "published": "2026-12-08T18:22:23+00:00",
+   "score": 8.8,
+   "severity": "HIGH",
+   "summary": "Heap-based buffer overflow in SQL Server allows an authorized attacker to execute code over a network.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-134121"
+  },
+  {
+   "id": "CVE-2026-134137",
+   "published": "2026-12-08T18:22:23+00:00",
+   "score": 7.5,
+   "severity": "HIGH",
+   "summary": "Access of resource using incompatible type ('type confusion') in SQL Server allows an unauthorized attacker to execute code over a network.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-134137"
+  },
+  {
+   "id": "CVE-2026-134139",
+   "published": "2026-12-08T18:22:23+00:00",
+   "score": 7.8,
+   "severity": "HIGH",
+   "summary": "Improper neutralization of special elements used in an sql command ('sql injection') in SQL Server allows an authorized attacker to elevate privileges locally.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-134139"
+  },
+  {
+   "id": "CVE-2026-134140",
+   "published": "2026-12-08T18:22:23+00:00",
+   "score": 7.2,
+   "severity": "HIGH",
+   "summary": "Improper neutralization of special elements used in an sql command ('sql injection') in SQL Server allows an authorized attacker to elevate privileges over a network.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-134140"
+  },
+  {
+   "id": "CVE-2026-134141",
+   "published": "2026-12-08T18:22:23+00:00",
    "score": 6.5,
    "severity": "MEDIUM",
-   "summary": "Missing authorization in Microsoft Office SharePoint allows an authorized attacker to disclose information over a network.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-130139"
+   "summary": "Use of uninitialized resource in SQL Server allows an authorized attacker to disclose information over a network.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-134141"
   },
   {
-   "id": "CVE-2026-130140",
-   "published": "2026-12-08T18:21:23+00:00",
+   "id": "CVE-2026-134117",
+   "published": "2026-12-08T18:22:22+00:00",
+   "score": 6.5,
+   "severity": "MEDIUM",
+   "summary": "Generation of error message containing sensitive information in SQL Server allows an authorized attacker to disclose information over a network.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-134117"
+  },
+  {
+   "id": "CVE-2026-134118",
+   "published": "2026-12-08T18:22:22+00:00",
+   "score": 5.9,
+   "severity": "MEDIUM",
+   "summary": "Improper limitation of a pathname to a restricted directory ('path traversal') in SQL Server allows an unauthorized attacker to perform tampering over a network.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-134118"
+  },
+  {
+   "id": "CVE-2026-134119",
+   "published": "2026-12-08T18:22:22+00:00",
+   "score": 6.5,
+   "severity": "MEDIUM",
+   "summary": "Use of uninitialized resource in Azure SQL Database allows an authorized attacker to disclose information over a network.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-134119"
+  },
+  {
+   "id": "CVE-2026-134120",
+   "published": "2026-12-08T18:22:22+00:00",
+   "score": 5.3,
+   "severity": "MEDIUM",
+   "summary": "Operation on a resource after expiration or release in Azure SQL Database allows an authorized attacker to deny service over a network.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-134120"
+  },
+  {
+   "id": "CVE-2026-134111",
+   "published": "2026-12-08T18:22:21+00:00",
+   "score": 6.5,
+   "severity": "MEDIUM",
+   "summary": "Exposure of sensitive information to an unauthorized actor in Azure SQL Database allows an authorized attacker to disclose information over a network.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-134111"
+  },
+  {
+   "id": "CVE-2026-134112",
+   "published": "2026-12-08T18:22:21+00:00",
+   "score": 5.7,
+   "severity": "MEDIUM",
+   "summary": "Insertion of sensitive information into log file in SQL Server allows an authorized attacker to disclose information over a network.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-134112"
+  },
+  {
+   "id": "CVE-2026-134113",
+   "published": "2026-12-08T18:22:21+00:00",
+   "score": 7.5,
+   "severity": "HIGH",
+   "summary": "Use after free in SQL Server allows an authorized attacker to execute code over a network.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-134113"
+  },
+  {
+   "id": "CVE-2026-134114",
+   "published": "2026-12-08T18:22:21+00:00",
+   "score": 7.5,
+   "severity": "HIGH",
+   "summary": "Improper neutralization of special elements used in an sql command ('sql injection') in SQL Server allows an authorized attacker to elevate privileges over a network.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-134114"
+  },
+  {
+   "id": "CVE-2026-134115",
+   "published": "2026-12-08T18:22:21+00:00",
+   "score": 8.8,
+   "severity": "HIGH",
+   "summary": "Use after free in SQL Server allows an authorized attacker to execute code over a network.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-134115"
+  },
+  {
+   "id": "CVE-2026-134116",
+   "published": "2026-12-08T18:22:21+00:00",
+   "score": 6.4,
+   "severity": "MEDIUM",
+   "summary": "Improper access control in SQL Server allows an authorized attacker to elevate privileges over a network.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-134116"
+  },
+  {
+   "id": "CVE-2026-134104",
+   "published": "2026-12-08T18:22:20+00:00",
+   "score": 6.5,
+   "severity": "MEDIUM",
+   "summary": "Use of uninitialized resource in SQL Server allows an authorized attacker to disclose information over a network.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-134104"
+  },
+  {
+   "id": "CVE-2026-134105",
+   "published": "2026-12-08T18:22:20+00:00",
+   "score": 7.0,
+   "severity": "HIGH",
+   "summary": "Deserialization of untrusted data in SQL Server allows an authorized attacker to elevate privileges locally.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-134105"
+  },
+  {
+   "id": "CVE-2026-134107",
+   "published": "2026-12-08T18:22:20+00:00",
+   "score": 7.5,
+   "severity": "HIGH",
+   "summary": "Use after free in SQL Server allows an authorized attacker to execute code over a network.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-134107"
+  },
+  {
+   "id": "CVE-2026-134108",
+   "published": "2026-12-08T18:22:20+00:00",
+   "score": 7.7,
+   "severity": "HIGH",
+   "summary": "Improper restriction of xml external entity reference ('xxe') in SQL Server allows an authorized attacker to disclose information over a network.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-134108"
+  },
+  {
+   "id": "CVE-2026-134109",
+   "published": "2026-12-08T18:22:20+00:00",
+   "score": 8.0,
+   "severity": "HIGH",
+   "summary": "Improper neutralization of special elements used in an sql command ('sql injection') in SQL Server allows an authorized attacker to elevate privileges over a network.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-134109"
+  },
+  {
+   "id": "CVE-2026-134110",
+   "published": "2026-12-08T18:22:20+00:00",
+   "score": 7.1,
+   "severity": "HIGH",
+   "summary": "Improper neutralization of special elements used in an sql command ('sql injection') in SQL Server allows an authorized attacker to elevate privileges over a network.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-134110"
+  },
+  {
+   "id": "CVE-2026-134099",
+   "published": "2026-12-08T18:22:19+00:00",
+   "score": 4.9,
+   "severity": "MEDIUM",
+   "summary": "Buffer over-read in SQL Server allows an authorized attacker to disclose information over a network.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-134099"
+  },
+  {
+   "id": "CVE-2026-134100",
+   "published": "2026-12-08T18:22:19+00:00",
+   "score": 8.8,
+   "severity": "HIGH",
+   "summary": "Heap-based buffer overflow in SQL Server allows an authorized attacker to execute code over a network.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-134100"
+  },
+  {
+   "id": "CVE-2026-134101",
+   "published": "2026-12-08T18:22:19+00:00",
+   "score": 6.5,
+   "severity": "MEDIUM",
+   "summary": "Improper authorization in SQL Server allows an authorized attacker to disclose information over a network.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-134101"
+  },
+  {
+   "id": "CVE-2026-134102",
+   "published": "2026-12-08T18:22:19+00:00",
+   "score": 8.8,
+   "severity": "HIGH",
+   "summary": "Heap-based buffer overflow in SQL Server allows an authorized attacker to elevate privileges over a network.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-134102"
+  },
+  {
+   "id": "CVE-2026-134103",
+   "published": "2026-12-08T18:22:19+00:00",
+   "score": 8.8,
+   "severity": "HIGH",
+   "summary": "Heap-based buffer overflow in SQL Server allows an authorized attacker to execute code over a network.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-134103"
+  },
+  {
+   "id": "CVE-2026-134092",
+   "published": "2026-12-08T18:22:18+00:00",
+   "score": 4.9,
+   "severity": "MEDIUM",
+   "summary": "Out-of-bounds read in SQL Server allows an authorized attacker to disclose information over a network.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-134092"
+  },
+  {
+   "id": "CVE-2026-134093",
+   "published": "2026-12-08T18:22:18+00:00",
+   "score": 7.5,
+   "severity": "HIGH",
+   "summary": "Improper neutralization of special elements used in an sql command ('sql injection') in SQL Server allows an authorized attacker to elevate privileges over a network.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-134093"
+  },
+  {
+   "id": "CVE-2026-134095",
+   "published": "2026-12-08T18:22:18+00:00",
+   "score": 7.2,
+   "severity": "HIGH",
+   "summary": "Improper neutralization of special elements used in an sql command ('sql injection') in SQL Server allows an authorized attacker to elevate privileges over a network.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-134095"
+  },
+  {
+   "id": "CVE-2026-134096",
+   "published": "2026-12-08T18:22:18+00:00",
+   "score": 8.8,
+   "severity": "HIGH",
+   "summary": "Heap-based buffer overflow in SQL Server allows an authorized attacker to elevate privileges over a network.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-134096"
+  },
+  {
+   "id": "CVE-2026-134097",
+   "published": "2026-12-08T18:22:18+00:00",
+   "score": 5.9,
+   "severity": "MEDIUM",
+   "summary": "Improper check for certificate revocation in SQL Server allows an unauthorized attacker to disclose information over a network.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-134097"
+  },
+  {
+   "id": "CVE-2026-134098",
+   "published": "2026-12-08T18:22:18+00:00",
+   "score": 7.8,
+   "severity": "HIGH",
+   "summary": "Use after free in Microsoft Office Click-To-Run allows an authorized attacker to elevate privileges locally.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-134098"
+  },
+  {
+   "id": "CVE-2026-134085",
+   "published": "2026-12-08T18:22:17+00:00",
+   "score": 5.3,
+   "severity": "MEDIUM",
+   "summary": "Improper authorization in SQL Server allows an authorized attacker to elevate privileges over a network.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-134085"
+  },
+  {
+   "id": "CVE-2026-134087",
+   "published": "2026-12-08T18:22:17+00:00",
+   "score": 5.3,
+   "severity": "MEDIUM",
+   "summary": "Incorrect authorization in SQL Server allows an authorized attacker to elevate privileges over a network.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-134087"
+  },
+  {
+   "id": "CVE-2026-134088",
+   "published": "2026-12-08T18:22:17+00:00",
+   "score": 5.3,
+   "severity": "MEDIUM",
+   "summary": "Incorrect authorization in SQL Server allows an authorized attacker to elevate privileges over a network.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-134088"
+  },
+  {
+   "id": "CVE-2026-134089",
+   "published": "2026-12-08T18:22:17+00:00",
+   "score": 5.3,
+   "severity": "MEDIUM",
+   "summary": "Insufficiently protected credentials in SQL Server allows an authorized attacker to disclose information over a network.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-134089"
+  },
+  {
+   "id": "CVE-2026-134090",
+   "published": "2026-12-08T18:22:17+00:00",
+   "score": 6.6,
+   "severity": "MEDIUM",
+   "summary": "Improper privilege management in SQL Server allows an authorized attacker to elevate privileges over a network.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-134090"
+  },
+  {
+   "id": "CVE-2026-134091",
+   "published": "2026-12-08T18:22:17+00:00",
+   "score": 7.0,
+   "severity": "HIGH",
+   "summary": "Creation of temporary file in directory with insecure permissions in SQL Server allows an authorized attacker to elevate privileges locally.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-134091"
+  },
+  {
+   "id": "CVE-2026-134080",
+   "published": "2026-12-08T18:22:16+00:00",
+   "score": 6.8,
+   "severity": "MEDIUM",
+   "summary": "Improper neutralization of special elements used in an sql command ('sql injection') in SQL Server allows an authorized attacker to elevate privileges over a network.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-134080"
+  },
+  {
+   "id": "CVE-2026-134081",
+   "published": "2026-12-08T18:22:16+00:00",
+   "score": 8.8,
+   "severity": "HIGH",
+   "summary": "Improper neutralization of special elements used in an sql command ('sql injection') in SQL Server allows an authorized attacker to elevate privileges over a network.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-134081"
+  },
+  {
+   "id": "CVE-2026-134082",
+   "published": "2026-12-08T18:22:16+00:00",
+   "score": 4.9,
+   "severity": "MEDIUM",
+   "summary": "Authentication bypass by spoofing in Azure SQL Managed Instance allows an authorized attacker to disclose information over a network.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-134082"
+  },
+  {
+   "id": "CVE-2026-134083",
+   "published": "2026-12-08T18:22:16+00:00",
+   "score": 7.5,
+   "severity": "HIGH",
+   "summary": "Concurrent execution using shared resource with improper synchronization ('race condition') in SQL Server allows an authorized attacker to execute code over a network.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-134083"
+  },
+  {
+   "id": "CVE-2026-134084",
+   "published": "2026-12-08T18:22:16+00:00",
+   "score": 6.8,
+   "severity": "MEDIUM",
+   "summary": "Reliance on untrusted inputs in a security decision in SQL Server allows an authorized attacker to elevate privileges over a network.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-134084"
+  },
+  {
+   "id": "CVE-2026-134074",
+   "published": "2026-12-08T18:22:15+00:00",
+   "score": 6.6,
+   "severity": "MEDIUM",
+   "summary": "Improper neutralization of special elements used in an sql command ('sql injection') in SQL Server allows an authorized attacker to elevate privileges over a network.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-134074"
+  },
+  {
+   "id": "CVE-2026-134075",
+   "published": "2026-12-08T18:22:15+00:00",
+   "score": 6.6,
+   "severity": "MEDIUM",
+   "summary": "Improper neutralization of special elements used in an sql command ('sql injection') in SQL Server allows an authorized attacker to elevate privileges over a network.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-134075"
+  },
+  {
+   "id": "CVE-2026-134076",
+   "published": "2026-12-08T18:22:15+00:00",
+   "score": 8.8,
+   "severity": "HIGH",
+   "summary": "Heap-based buffer overflow in SQL Server allows an authorized attacker to execute code over a network.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-134076"
+  },
+  {
+   "id": "CVE-2026-134077",
+   "published": "2026-12-08T18:22:15+00:00",
+   "score": 8.8,
+   "severity": "HIGH",
+   "summary": "Heap-based buffer overflow in SQL Server allows an authorized attacker to execute code over a network.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-134077"
+  },
+  {
+   "id": "CVE-2026-134078",
+   "published": "2026-12-08T18:22:15+00:00",
+   "score": 7.1,
+   "severity": "HIGH",
+   "summary": "Improper neutralization of special elements used in an sql command ('sql injection') in SQL Server allows an authorized attacker to elevate privileges over a network.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-134078"
+  },
+  {
+   "id": "CVE-2026-134079",
+   "published": "2026-12-08T18:22:15+00:00",
+   "score": 7.2,
+   "severity": "HIGH",
+   "summary": "Heap-based buffer overflow in SQL Server allows an authorized attacker to execute code over a network.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-134079"
+  },
+  {
+   "id": "CVE-2026-133394",
+   "published": "2026-12-08T18:22:14+00:00",
+   "score": 7.5,
+   "severity": "HIGH",
+   "summary": "Access of resource using incompatible type ('type confusion') in SQL Server allows an unauthorized attacker to deny service over a network.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-133394"
+  },
+  {
+   "id": "CVE-2026-133395",
+   "published": "2026-12-08T18:22:14+00:00",
+   "score": 6.5,
+   "severity": "MEDIUM",
+   "summary": "Unchecked input for loop condition in SQL Server allows an authorized attacker to deny service over a network.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-133395"
+  },
+  {
+   "id": "CVE-2026-134071",
+   "published": "2026-12-08T18:22:14+00:00",
+   "score": 8.8,
+   "severity": "HIGH",
+   "summary": "Improper neutralization of special elements used in an sql command ('sql injection') in SQL Server allows an authorized attacker to elevate privileges over a network.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-134071"
+  },
+  {
+   "id": "CVE-2026-134072",
+   "published": "2026-12-08T18:22:14+00:00",
+   "score": 6.5,
+   "severity": "MEDIUM",
+   "summary": "Improper access control in SQL Server allows an authorized attacker to disclose information over a network.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-134072"
+  },
+  {
+   "id": "CVE-2026-134073",
+   "published": "2026-12-08T18:22:14+00:00",
+   "score": 6.6,
+   "severity": "MEDIUM",
+   "summary": "Improper neutralization of special elements used in an sql command ('sql injection') in SQL Server allows an authorized attacker to elevate privileges over a network.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-134073"
+  },
+  {
+   "id": "CVE-2026-133388",
+   "published": "2026-12-08T18:22:13+00:00",
+   "score": 6.6,
+   "severity": "MEDIUM",
+   "summary": "Heap-based buffer overflow in SQL Server allows an authorized attacker to execute code over a network.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-133388"
+  },
+  {
+   "id": "CVE-2026-133389",
+   "published": "2026-12-08T18:22:13+00:00",
+   "score": 6.5,
+   "severity": "MEDIUM",
+   "summary": "Integer overflow or wraparound in SQL Server allows an authorized attacker to deny service over a network.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-133389"
+  },
+  {
+   "id": "CVE-2026-133390",
+   "published": "2026-12-08T18:22:13+00:00",
+   "score": 6.5,
+   "severity": "MEDIUM",
+   "summary": "Improper resolution of path equivalence in SQL Server allows an authorized attacker to disclose information over a network.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-133390"
+  },
+  {
+   "id": "CVE-2026-133391",
+   "published": "2026-12-08T18:22:13+00:00",
+   "score": 4.9,
+   "severity": "MEDIUM",
+   "summary": "Use of uninitialized resource in SQL Server allows an authorized attacker to disclose information over a network.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-133391"
+  },
+  {
+   "id": "CVE-2026-133392",
+   "published": "2026-12-08T18:22:13+00:00",
+   "score": 8.8,
+   "severity": "HIGH",
+   "summary": "Integer overflow or wraparound in SQL Server allows an authorized attacker to execute code over a network.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-133392"
+  },
+  {
+   "id": "CVE-2026-133393",
+   "published": "2026-12-08T18:22:13+00:00",
+   "score": 5.3,
+   "severity": "MEDIUM",
+   "summary": "Access of resource using incompatible type ('type confusion') in SQL Server allows an authorized attacker to deny service over a network.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-133393"
+  },
+  {
+   "id": "CVE-2026-133382",
+   "published": "2026-12-08T18:22:12+00:00",
+   "score": 8.0,
+   "severity": "HIGH",
+   "summary": "Heap-based buffer overflow in SQL Server allows an authorized attacker to execute code over a network.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-133382"
+  },
+  {
+   "id": "CVE-2026-133383",
+   "published": "2026-12-08T18:22:12+00:00",
+   "score": 8.0,
+   "severity": "HIGH",
+   "summary": "Heap-based buffer overflow in SQL Server allows an authorized attacker to execute code over a network.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-133383"
+  },
+  {
+   "id": "CVE-2026-133384",
+   "published": "2026-12-08T18:22:12+00:00",
+   "score": 8.8,
+   "severity": "HIGH",
+   "summary": "Heap-based buffer overflow in SQL Server allows an authorized attacker to elevate privileges over a network.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-133384"
+  },
+  {
+   "id": "CVE-2026-133385",
+   "published": "2026-12-08T18:22:12+00:00",
+   "score": 6.5,
+   "severity": "MEDIUM",
+   "summary": "Out-of-bounds read in SQL Server allows an authorized attacker to disclose information over a network.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-133385"
+  },
+  {
+   "id": "CVE-2026-133386",
+   "published": "2026-12-08T18:22:12+00:00",
+   "score": 7.5,
+   "severity": "HIGH",
+   "summary": "Heap-based buffer overflow in SQL Server allows an unauthorized attacker to execute code over a network.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-133386"
+  },
+  {
+   "id": "CVE-2026-133387",
+   "published": "2026-12-08T18:22:12+00:00",
+   "score": 7.5,
+   "severity": "HIGH",
+   "summary": "Integer overflow or wraparound in SQL Server allows an authorized attacker to execute code over a network.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-133387"
+  },
+  {
+   "id": "CVE-2026-133377",
+   "published": "2026-12-08T18:22:11+00:00",
+   "score": 7.5,
+   "severity": "HIGH",
+   "summary": "Incorrect authorization in SQL Server allows an authorized attacker to elevate privileges over a network.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-133377"
+  },
+  {
+   "id": "CVE-2026-133378",
+   "published": "2026-12-08T18:22:11+00:00",
+   "score": 2.7,
+   "severity": "LOW",
+   "summary": "Improper neutralization of special elements in output used by a downstream component ('injection') in SQL Server allows an authorized attacker to perform tampering over a network.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-133378"
+  },
+  {
+   "id": "CVE-2026-133379",
+   "published": "2026-12-08T18:22:11+00:00",
+   "score": 7.5,
+   "severity": "HIGH",
+   "summary": "Improper privilege management in SQL Server allows an authorized attacker to elevate privileges over a network.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-133379"
+  },
+  {
+   "id": "CVE-2026-133380",
+   "published": "2026-12-08T18:22:11+00:00",
+   "score": 8.8,
+   "severity": "HIGH",
+   "summary": "Improper privilege management in SQL Server allows an authorized attacker to elevate privileges over a network.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-133380"
+  },
+  {
+   "id": "CVE-2026-133381",
+   "published": "2026-12-08T18:22:11+00:00",
+   "score": 8.5,
+   "severity": "HIGH",
+   "summary": "Heap-based buffer overflow in SQL Server allows an authorized attacker to execute code over a network.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-133381"
+  },
+  {
+   "id": "CVE-2026-133301",
+   "published": "2026-12-08T18:22:10+00:00",
+   "score": 5.9,
+   "severity": "MEDIUM",
+   "summary": "Protection mechanism failure in .NET allows an unauthorized attacker to bypass a security feature over a network.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-133301"
+  },
+  {
+   "id": "CVE-2026-133302",
+   "published": "2026-12-08T18:22:10+00:00",
+   "score": 5.3,
+   "severity": "MEDIUM",
+   "summary": "Allocation of resources without limits or throttling in ASP.NET Core allows an unauthorized attacker to deny service over a network.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-133302"
+  },
+  {
+   "id": "CVE-2026-133372",
+   "published": "2026-12-08T18:22:10+00:00",
+   "score": 6.6,
+   "severity": "MEDIUM",
+   "summary": "Deserialization of untrusted data in Microsoft Office SharePoint allows an authorized attacker to execute code over a network.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-133372"
+  },
+  {
+   "id": "CVE-2026-133373",
+   "published": "2026-12-08T18:22:10+00:00",
    "score": 8.8,
    "severity": "HIGH",
    "summary": "Use after free in Microsoft Office allows an unauthorized attacker to execute code over a network.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-130140"
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-133373"
   },
   {
-   "id": "CVE-2026-130129",
-   "published": "2026-12-08T18:21:22+00:00",
+   "id": "CVE-2026-133374",
+   "published": "2026-12-08T18:22:10+00:00",
+   "score": 6.5,
+   "severity": "MEDIUM",
+   "summary": "Out-of-bounds read in Microsoft Office Excel allows an unauthorized attacker to disclose information over a network.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-133374"
+  },
+  {
+   "id": "CVE-2026-133375",
+   "published": "2026-12-08T18:22:10+00:00",
    "score": 8.8,
    "severity": "HIGH",
    "summary": "Heap-based buffer overflow in Microsoft Office Excel allows an unauthorized attacker to execute code over a network.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-130129"
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-133375"
   },
   {
-   "id": "CVE-2026-130130",
-   "published": "2026-12-08T18:21:22+00:00",
-   "score": 8.8,
-   "severity": "HIGH",
-   "summary": "Stack-based buffer overflow in Microsoft Office Access allows an unauthorized attacker to execute code over a network.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-130130"
-  },
-  {
-   "id": "CVE-2026-130131",
-   "published": "2026-12-08T18:21:22+00:00",
-   "score": 6.5,
+   "id": "CVE-2026-133295",
+   "published": "2026-12-08T18:22:09+00:00",
+   "score": 5.3,
    "severity": "MEDIUM",
-   "summary": "Out-of-bounds read in Microsoft Office Word allows an unauthorized attacker to disclose information over a network.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-130131"
+   "summary": "Inefficient algorithmic complexity in ASP.NET Core allows an unauthorized attacker to deny service over a network.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-133295"
   },
   {
-   "id": "CVE-2026-130132",
-   "published": "2026-12-08T18:21:22+00:00",
-   "score": 6.6,
+   "id": "CVE-2026-133296",
+   "published": "2026-12-08T18:22:09+00:00",
+   "score": 3.7,
+   "severity": "LOW",
+   "summary": "Uncontrolled resource consumption in ASP.NET Core allows an unauthorized attacker to deny service over a network.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-133296"
+  },
+  {
+   "id": "CVE-2026-133297",
+   "published": "2026-12-08T18:22:09+00:00",
+   "score": 5.9,
    "severity": "MEDIUM",
-   "summary": "Deserialization of untrusted data in Microsoft Office SharePoint allows an authorized attacker to execute code over a network.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-130132"
+   "summary": "Concurrent execution using shared resource with improper synchronization ('race condition') in ASP.NET Core allows an unauthorized attacker to disclose information over a network.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-133297"
   },
   {
-   "id": "CVE-2026-130133",
-   "published": "2026-12-08T18:21:22+00:00",
-   "score": 8.8,
-   "severity": "HIGH",
-   "summary": "Heap-based buffer overflow in Microsoft Office PowerPoint allows an unauthorized attacker to execute code over a network.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-130133"
-  },
-  {
-   "id": "CVE-2026-130134",
-   "published": "2026-12-08T18:21:22+00:00",
-   "score": 9.8,
-   "severity": "CRITICAL",
-   "summary": "Incorrect type conversion or cast in Microsoft Office Visio allows an unauthorized attacker to execute code over a network.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-130134"
-  },
-  {
-   "id": "CVE-2026-130125",
-   "published": "2026-12-08T18:21:21+00:00",
-   "score": 8.8,
-   "severity": "HIGH",
-   "summary": "Heap-based buffer overflow in Microsoft Office Excel allows an unauthorized attacker to execute code over a network.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-130125"
-  },
-  {
-   "id": "CVE-2026-130126",
-   "published": "2026-12-08T18:21:21+00:00",
-   "score": 6.5,
-   "severity": "MEDIUM",
-   "summary": "Use of uninitialized resource in Microsoft Office Excel allows an unauthorized attacker to disclose information over a network.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-130126"
-  },
-  {
-   "id": "CVE-2026-130127",
-   "published": "2026-12-08T18:21:21+00:00",
-   "score": 8.8,
-   "severity": "HIGH",
-   "summary": "Untrusted pointer dereference in Microsoft Office Word allows an unauthorized attacker to execute code over a network.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-130127"
-  },
-  {
-   "id": "CVE-2026-130128",
-   "published": "2026-12-08T18:21:21+00:00",
-   "score": 8.8,
-   "severity": "HIGH",
-   "summary": "Stack-based buffer overflow in Microsoft Office Access allows an unauthorized attacker to execute code over a network.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-130128"
-  },
-  {
-   "id": "CVE-2026-130118",
-   "published": "2026-12-08T18:21:20+00:00",
-   "score": 6.5,
-   "severity": "MEDIUM",
-   "summary": "Integer underflow (wrap or wraparound) in Microsoft Office Excel allows an unauthorized attacker to disclose information over a network.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-130118"
-  },
-  {
-   "id": "CVE-2026-130119",
-   "published": "2026-12-08T18:21:20+00:00",
-   "score": 8.8,
-   "severity": "HIGH",
-   "summary": "Release of invalid pointer or reference in Microsoft Office Excel allows an unauthorized attacker to execute code over a network.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-130119"
-  },
-  {
-   "id": "CVE-2026-130120",
-   "published": "2026-12-08T18:21:20+00:00",
-   "score": 8.8,
-   "severity": "HIGH",
-   "summary": "Heap-based buffer overflow in Microsoft Office Access allows an unauthorized attacker to execute code over a network.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-130120"
-  },
-  {
-   "id": "CVE-2026-130122",
-   "published": "2026-12-08T18:21:20+00:00",
-   "score": 8.8,
-   "severity": "HIGH",
-   "summary": "Heap-based buffer overflow in Microsoft Office Excel allows an unauthorized attacker to execute code over a network.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-130122"
-  },
-  {
-   "id": "CVE-2026-130123",
-   "published": "2026-12-08T18:21:20+00:00",
-   "score": 8.8,
-   "severity": "HIGH",
-   "summary": "Use after free in Microsoft Office Excel allows an unauthorized attacker to execute code over a network.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-130123"
-  },
-  {
-   "id": "CVE-2026-130124",
-   "published": "2026-12-08T18:21:20+00:00",
-   "score": 8.8,
-   "severity": "HIGH",
-   "summary": "Stack-based buffer overflow in Microsoft Office Excel allows an unauthorized attacker to execute code over a network.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-130124"
-  },
-  {
-   "id": "CVE-2026-130113",
-   "published": "2026-12-08T18:21:19+00:00",
-   "score": 8.8,
-   "severity": "HIGH",
-   "summary": "Heap-based buffer overflow in Microsoft Office Word allows an unauthorized attacker to execute code over a network.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-130113"
-  },
-  {
-   "id": "CVE-2026-130114",
-   "published": "2026-12-08T18:21:19+00:00",
-   "score": 6.5,
-   "severity": "MEDIUM",
-   "summary": "Out-of-bounds read in Microsoft Office Word allows an unauthorized attacker to disclose information over a network.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-130114"
-  },
-  {
-   "id": "CVE-2026-130115",
-   "published": "2026-12-08T18:21:19+00:00",
-   "score": 6.5,
-   "severity": "MEDIUM",
-   "summary": "Use of uninitialized resource in Microsoft Office Excel allows an unauthorized attacker to disclose information over a network.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-130115"
-  },
-  {
-   "id": "CVE-2026-130116",
-   "published": "2026-12-08T18:21:19+00:00",
-   "score": 8.8,
-   "severity": "HIGH",
-   "summary": "Stack-based buffer overflow in Microsoft Office Excel allows an unauthorized attacker to execute code over a network.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-130116"
-  },
-  {
-   "id": "CVE-2026-130117",
-   "published": "2026-12-08T18:21:19+00:00",
-   "score": 8.8,
-   "severity": "HIGH",
-   "summary": "Out-of-bounds read in Microsoft Office Word allows an unauthorized attacker to execute code over a network.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-130117"
-  },
-  {
-   "id": "CVE-2026-130107",
-   "published": "2026-12-08T18:21:18+00:00",
-   "score": 8.8,
-   "severity": "HIGH",
-   "summary": "Heap-based buffer overflow in Microsoft Office Word allows an unauthorized attacker to execute code over a network.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-130107"
-  },
-  {
-   "id": "CVE-2026-130108",
-   "published": "2026-12-08T18:21:18+00:00",
-   "score": 8.8,
-   "severity": "HIGH",
-   "summary": "Heap-based buffer overflow in Microsoft Office Word allows an unauthorized attacker to execute code over a network.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-130108"
-  },
-  {
-   "id": "CVE-2026-130109",
-   "published": "2026-12-08T18:21:18+00:00",
-   "score": 8.8,
-   "severity": "HIGH",
-   "summary": "Heap-based buffer overflow in Microsoft Office PowerPoint allows an unauthorized attacker to execute code over a network.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-130109"
-  },
-  {
-   "id": "CVE-2026-130110",
-   "published": "2026-12-08T18:21:18+00:00",
-   "score": 8.8,
-   "severity": "HIGH",
-   "summary": "Heap-based buffer overflow in Microsoft Office Word allows an unauthorized attacker to execute code over a network.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-130110"
-  },
-  {
-   "id": "CVE-2026-130111",
-   "published": "2026-12-08T18:21:18+00:00",
-   "score": 6.5,
-   "severity": "MEDIUM",
-   "summary": "Out-of-bounds read in Microsoft Office Word allows an unauthorized attacker to disclose information over a network.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-130111"
-  },
-  {
-   "id": "CVE-2026-130112",
-   "published": "2026-12-08T18:21:18+00:00",
+   "id": "CVE-2026-133298",
+   "published": "2026-12-08T18:22:09+00:00",
    "score": 7.5,
    "severity": "HIGH",
-   "summary": "Incorrect conversion between numeric types in Microsoft Office allows an unauthorized attacker to execute code over a network.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-130112"
-  },
-  {
-   "id": "CVE-2026-130102",
-   "published": "2026-12-08T18:21:17+00:00",
-   "score": 7.5,
-   "severity": "HIGH",
-   "summary": "Heap-based buffer overflow in Microsoft Office Excel allows an unauthorized attacker to execute code over a network.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-130102"
-  },
-  {
-   "id": "CVE-2026-130103",
-   "published": "2026-12-08T18:21:17+00:00",
-   "score": 8.8,
-   "severity": "HIGH",
-   "summary": "Heap-based buffer overflow in Microsoft Office Word allows an unauthorized attacker to execute code over a network.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-130103"
-  },
-  {
-   "id": "CVE-2026-130104",
-   "published": "2026-12-08T18:21:17+00:00",
-   "score": 7.5,
-   "severity": "HIGH",
-   "summary": "Use after free in Microsoft Office OneNote allows an unauthorized attacker to execute code over a network.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-130104"
-  },
-  {
-   "id": "CVE-2026-130105",
-   "published": "2026-12-08T18:21:17+00:00",
-   "score": 8.8,
-   "severity": "HIGH",
-   "summary": "Use after free in Microsoft Office Word allows an unauthorized attacker to execute code over a network.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-130105"
-  },
-  {
-   "id": "CVE-2026-130106",
-   "published": "2026-12-08T18:21:17+00:00",
-   "score": 8.8,
-   "severity": "HIGH",
-   "summary": "Heap-based buffer overflow in Microsoft Office Word allows an unauthorized attacker to execute code over a network.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-130106"
-  },
-  {
-   "id": "CVE-2026-130096",
-   "published": "2026-12-08T18:21:16+00:00",
-   "score": 7.5,
-   "severity": "HIGH",
-   "summary": "Stack-based buffer overflow in Microsoft Office Excel allows an unauthorized attacker to execute code over a network.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-130096"
-  },
-  {
-   "id": "CVE-2026-130097",
-   "published": "2026-12-08T18:21:16+00:00",
-   "score": 8.8,
-   "severity": "HIGH",
-   "summary": "Stack-based buffer overflow in Microsoft Office Word allows an unauthorized attacker to execute code over a network.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-130097"
-  },
-  {
-   "id": "CVE-2026-130098",
-   "published": "2026-12-08T18:21:16+00:00",
-   "score": 9.8,
-   "severity": "CRITICAL",
-   "summary": "Use after free in Microsoft Office Visio allows an unauthorized attacker to execute code over a network.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-130098"
-  },
-  {
-   "id": "CVE-2026-130099",
-   "published": "2026-12-08T18:21:16+00:00",
-   "score": 6.5,
-   "severity": "MEDIUM",
-   "summary": "Use of uninitialized resource in Microsoft Office Excel allows an unauthorized attacker to disclose information over a network.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-130099"
+   "summary": "Allocation of resources without limits or throttling in ASP.NET Core allows an unauthorized attacker to deny service over a network.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-133298"
   }
  ],
  "kev": [
@@ -2551,6 +2551,132 @@
  ],
  "ransomware": [
   {
+   "victim": "SUPERMERCATI TOSANO CEREA S.R.L.",
+   "group": "qilin",
+   "country": "IT",
+   "sector": "Retail & E-Commerce",
+   "date": "2026-12-09T12:45:59+00:00"
+  },
+  {
+   "victim": "Taylor Life Center",
+   "group": "pear",
+   "country": "US",
+   "sector": "Healthcare",
+   "date": "2026-12-09T12:45:06+00:00"
+  },
+  {
+   "victim": "David Allen & Associates",
+   "group": "pear",
+   "country": "US",
+   "sector": "Professional Services",
+   "date": "2026-12-09T12:44:30+00:00"
+  },
+  {
+   "victim": "City of Glendale",
+   "group": "Booba Project",
+   "country": "US",
+   "sector": "Government & Defense",
+   "date": "2026-12-09T12:22:07+00:00"
+  },
+  {
+   "victim": "RGO Regionale scholengemeenschap Goeree-Overflakkee",
+   "group": "Booba Project",
+   "country": "NL",
+   "sector": "Education",
+   "date": "2026-12-09T12:21:47+00:00"
+  },
+  {
+   "victim": "Village of Algonquin, Illinois",
+   "group": "Booba Project",
+   "country": "US",
+   "sector": "Government & Defense",
+   "date": "2026-12-09T12:21:26+00:00"
+  },
+  {
+   "victim": "Natchitoches Parish Sheriff's Office",
+   "group": "Booba Project",
+   "country": "US",
+   "sector": "Government & Defense",
+   "date": "2026-12-09T12:21:05+00:00"
+  },
+  {
+   "victim": "Tyler County Emergency Management",
+   "group": "Booba Project",
+   "country": "US",
+   "sector": "Government & Defense",
+   "date": "2026-12-09T12:20:44+00:00"
+  },
+  {
+   "victim": "Group",
+   "group": "Booba Project",
+   "country": "DE",
+   "sector": "Not Found",
+   "date": "2026-12-09T11:51:22+00:00"
+  },
+  {
+   "victim": "Ecclesiastical Province of Miami",
+   "group": "Booba Project",
+   "country": "US",
+   "sector": "Other",
+   "date": "2026-12-09T11:51:01+00:00"
+  },
+  {
+   "victim": "Eugen-Reintjes-Schule",
+   "group": "Booba Project",
+   "country": "DE",
+   "sector": "Education",
+   "date": "2026-12-09T11:50:40+00:00"
+  },
+  {
+   "victim": "Zonin",
+   "group": "qilin",
+   "country": "IT",
+   "sector": "Other",
+   "date": "2026-12-09T11:46:57+00:00"
+  },
+  {
+   "victim": "AVI-SPL, Inc.",
+   "group": "aurora",
+   "country": "US",
+   "sector": "Professional Services",
+   "date": "2026-12-09T11:31:12+00:00"
+  },
+  {
+   "victim": "ASTRIDE",
+   "group": "rhysida",
+   "country": "",
+   "sector": "Technology",
+   "date": "2026-12-09T10:41:28+00:00"
+  },
+  {
+   "victim": "Murray Construction",
+   "group": "aurora",
+   "country": "",
+   "sector": "Manufacturing",
+   "date": "2026-12-09T08:58:52+00:00"
+  },
+  {
+   "victim": "laralawfirm.com",
+   "group": "incransom",
+   "country": "US",
+   "sector": "Professional Services",
+   "date": "2026-12-09T08:39:44+00:00"
+  },
+  {
+   "victim": "Radiologie et Imagerie médicale de la Capitale",
+   "group": "incransom",
+   "country": "CA",
+   "sector": "Healthcare",
+   "date": "2026-12-09T02:42:05+00:00"
+  },
+  {
+   "victim": "Sfera Global",
+   "group": "qilin",
+   "country": "BR",
+   "sector": "Professional Services",
+   "date": "2026-12-08T22:41:54+00:00"
+  },
+  {
    "victim": "BLS Enterprises",
    "group": "play",
    "country": "US",
@@ -2735,7 +2861,7 @@
   {
    "victim": "1stmile.com",
    "group": "BrainCipher",
-   "country": "SG",
+   "country": "US",
    "sector": "Retail & E-Commerce",
    "date": "2026-12-08T14:52:25+00:00"
   },
@@ -2843,135 +2969,9 @@
    "country": "CH",
    "sector": "Agriculture and Food Production",
    "date": "2026-12-07T22:56:21+00:00"
-  },
-  {
-   "victim": "Certara, Inc.",
-   "group": "Vortex",
-   "country": "US",
-   "sector": "Healthcare",
-   "date": "2026-12-07T22:03:52+00:00"
-  },
-  {
-   "victim": "Cabrini Health Australia",
-   "group": "2027 Dataleaks",
-   "country": "AU",
-   "sector": "Healthcare",
-   "date": "2026-12-07T21:53:34+00:00"
-  },
-  {
-   "victim": "Mind Australia",
-   "group": "2027 Dataleaks",
-   "country": "AU",
-   "sector": "Healthcare",
-   "date": "2026-12-07T21:53:00+00:00"
-  },
-  {
-   "victim": "Regis Healthcare",
-   "group": "2027 Dataleaks",
-   "country": "AU",
-   "sector": "Healthcare",
-   "date": "2026-12-07T21:52:26+00:00"
-  },
-  {
-   "victim": "4Cyte Pathology",
-   "group": "2027 Dataleaks",
-   "country": "AU",
-   "sector": "Healthcare",
-   "date": "2026-12-07T21:51:52+00:00"
-  },
-  {
-   "victim": "Albury Wodonga Health",
-   "group": "2027 Dataleaks",
-   "country": "AU",
-   "sector": "Healthcare",
-   "date": "2026-12-07T21:51:29+00:00"
-  },
-  {
-   "victim": "Latrobe Community Health Service",
-   "group": "2027 Dataleaks",
-   "country": "AU",
-   "sector": "Healthcare",
-   "date": "2026-12-07T21:50:56+00:00"
-  },
-  {
-   "victim": "Everlight Radiology",
-   "group": "2027 Dataleaks",
-   "country": "",
-   "sector": "Healthcare",
-   "date": "2026-12-07T21:50:10+00:00"
-  },
-  {
-   "victim": "CompuGroup Medical",
-   "group": "Vortex",
-   "country": "DE",
-   "sector": "Healthcare",
-   "date": "2026-12-07T20:57:00+00:00"
-  },
-  {
-   "victim": "Halozyme",
-   "group": "Vortex",
-   "country": "US",
-   "sector": "Healthcare",
-   "date": "2026-12-07T20:56:23+00:00"
-  },
-  {
-   "victim": "Climate Pros",
-   "group": "Vortex",
-   "country": "US",
-   "sector": "Energy & Utilities",
-   "date": "2026-12-07T20:55:48+00:00"
-  },
-  {
-   "victim": "Venus Beauty Pte Ltd",
-   "group": "lamashtu",
-   "country": "SG",
-   "sector": "Retail & E-Commerce",
-   "date": "2026-12-07T20:13:30+00:00"
-  },
-  {
-   "victim": "Collischan GmbH & Co. KG",
-   "group": "lamashtu",
-   "country": "DE",
-   "sector": "Manufacturing",
-   "date": "2026-12-07T20:12:52+00:00"
-  },
-  {
-   "victim": "Maerki Baumann & Co. AG",
-   "group": "incransom",
-   "country": "CH",
-   "sector": "Financial Services",
-   "date": "2026-12-07T20:11:46+00:00"
-  },
-  {
-   "victim": "H...n",
-   "group": "SilentRansomGroup",
-   "country": "",
-   "sector": "Not Found",
-   "date": "2026-12-07T20:00:10+00:00"
-  },
-  {
-   "victim": "C... G...",
-   "group": "SilentRansomGroup",
-   "country": "",
-   "sector": "Not Found",
-   "date": "2026-12-07T19:59:46+00:00"
-  },
-  {
-   "victim": "ForHealth Group Australia",
-   "group": "2027 Dataleaks",
-   "country": "AU",
-   "sector": "Healthcare",
-   "date": "2026-12-07T19:20:09+00:00"
-  },
-  {
-   "victim": "kkh-hagen.de",
-   "group": "BrainCipher",
-   "country": "DE",
-   "sector": "Healthcare",
-   "date": "2026-12-07T18:21:44+00:00"
   }
  ],
- "cve_total_48h": 2848,
+ "cve_total_48h": 2630,
  "errors": {},
- "updated": "2026-12-09T02:41:53+00:00"
+ "updated": "2026-12-09T16:53:49+00:00"
 }
