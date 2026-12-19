@@ -1,6 +1,22 @@
 {
  "news": [
   {
+   "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
+   "link": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
+   "summary": "Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware. The comments have appeared on issues in OpenAI's Codex and Anthropic's Claude Code repositories, among dozens o...",
+   "date": "2026-12-19T15:26:32+00:00",
+   "source": "BleepingComputer",
+   "lang": "en"
+  },
+  {
+   "title": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
+   "link": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
+   "summary": "Japanese gaming giant Konami disclosed that hackers accessed systems storing account data dating back to 200onat its online store, Konami Style. [...]",
+   "date": "2026-12-19T15:17:34+00:00",
+   "source": "BleepingComputer",
+   "lang": "en"
+  },
+  {
    "title": "Duży wyciek danych finansowych / księgowych z faktura.pl Dane z kilkunastu lat (!)",
    "link": "https://sekurak.pl/duzy-wyciek-danych-finansowych-ksiegowych-z-faktura-pl-dane-z-kilkunastu-lat/",
    "summary": "Serwis faktura.pl poinformował poważnym incydencie bezpieczeństwa: 17 grudnia wykryliśmy i usunęliśmy błąd, który umożliwił nieuprawnionej osobie pobranie części dokumentów z serwisu. 94% pobranych plików pochodziło z lat 2008–2022. Incydent nie objął faktur...",
@@ -231,22 +247,6 @@
    "date": "2026-12-17T19:32:07+00:00",
    "source": "Sekurak",
    "lang": "pl"
-  },
-  {
-   "title": "Redis suffers security breach exposing customer database backups",
-   "link": "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/",
-   "summary": "Redis has disclosed a security incident in which attackers gained unauthorized access to its development and software release infrastructure. [...]",
-   "date": "2026-12-17T19:24:00+00:00",
-   "source": "BleepingComputer",
-   "lang": "en"
-  },
-  {
-   "title": "Germany sends Android device alerts to Keenadu malware victims",
-   "link": "https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/",
-   "summary": "Germany's Federal Office for Information Security (BSI) has sinkholed the Keenadu Android backdoor communications and is using the malware itself to display pop-up warnings to users with infected devices. [...]",
-   "date": "2026-12-17T17:32:37+00:00",
-   "source": "BleepingComputer",
-   "lang": "en"
   },
   {
    "title": "Comarch informuje o incydencie / potencjalnym wycieku w swojej platformie Business Intelligence (BI Point). Incydentem dotknięte są dane finansowe / biznesowe / osobowe.",
@@ -2551,6 +2551,41 @@
  ],
  "ransomware": [
   {
+   "victim": "Industrial Louvers, Inc.",
+   "group": "Barracuda",
+   "country": "US",
+   "sector": "Manufacturing",
+   "date": "2026-12-19T13:20:46+00:00"
+  },
+  {
+   "victim": "ExteNet Systems",
+   "group": "qilin",
+   "country": "US",
+   "sector": "Technology",
+   "date": "2026-12-19T13:14:48+00:00"
+  },
+  {
+   "victim": "Savills PLC",
+   "group": "metaencryptor",
+   "country": "GB",
+   "sector": "Professional Services",
+   "date": "2026-12-19T12:10:56+00:00"
+  },
+  {
+   "victim": "MSU Billings Foundation",
+   "group": "metaencryptor",
+   "country": "US",
+   "sector": "Education",
+   "date": "2026-12-19T12:10:25+00:00"
+  },
+  {
+   "victim": "Beetmann",
+   "group": "metaencryptor",
+   "country": "MX",
+   "sector": "Not Found",
+   "date": "2026-12-19T12:09:53+00:00"
+  },
+  {
    "victim": "Hilcorp Energy Company",
    "group": "Falcon",
    "country": "US",
@@ -2584,13 +2619,6 @@
    "country": "PH",
    "sector": "Financial Services",
    "date": "2026-12-19T02:51:58+00:00"
-  },
-  {
-   "victim": "Redacted",
-   "group": "Handsome Boy Hacking Club",
-   "country": "",
-   "sector": "Not Found",
-   "date": "2026-12-19T00:24:18+00:00"
   },
   {
    "victim": "MERCURY DRUG CORPORATION",
@@ -2941,37 +2969,9 @@
    "country": "IT",
    "sector": "Financial Services",
    "date": "2026-12-17T15:56:11+00:00"
-  },
-  {
-   "victim": "Signal Craft Technologies",
-   "group": "qilin",
-   "country": "US",
-   "sector": "Technology",
-   "date": "2026-12-17T15:15:50+00:00"
-  },
-  {
-   "victim": "Digitec Galaxus",
-   "group": "Syntax",
-   "country": "CH",
-   "sector": "Retail & E-Commerce",
-   "date": "2026-12-17T14:28:03+00:00"
-  },
-  {
-   "victim": "Vision Products",
-   "group": "AiLock",
-   "country": "",
-   "sector": "Technology",
-   "date": "2026-12-17T13:20:35+00:00"
-  },
-  {
-   "victim": "LanzaTech",
-   "group": "AiLock",
-   "country": "NZ",
-   "sector": "Energy & Utilities",
-   "date": "2026-12-17T13:20:15+00:00"
   }
  ],
- "cve_total_48h": 1418,
+ "cve_total_48h": 802,
  "errors": {},
- "updated": "2026-12-19T14:15:58+00:00"
+ "updated": "2026-12-19T18:35:23+00:00"
 }
