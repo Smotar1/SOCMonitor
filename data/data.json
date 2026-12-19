@@ -11,7 +11,7 @@
   {
    "title": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
    "link": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
-   "summary": "Japanese gaming giant Konami disclosed that hackers accessed systems storing account data dating back to 200onat its online store, Konami Style. [...]",
+   "summary": "Japanese gaming giant Konami disclosed that hackers accessed systems storing account data dating back to 2003 on its online store, Konami Style. [...]",
    "date": "2026-12-19T15:17:34+00:00",
    "source": "BleepingComputer",
    "lang": "en"
@@ -2551,6 +2551,13 @@
  ],
  "ransomware": [
   {
+   "victim": "Cens",
+   "group": "ven0m",
+   "country": "CH",
+   "sector": "Not Found",
+   "date": "2026-12-19T15:13:53+00:00"
+  },
+  {
    "victim": "Industrial Louvers, Inc.",
    "group": "Barracuda",
    "country": "US",
@@ -2962,16 +2969,9 @@
    "country": "US",
    "sector": "Other",
    "date": "2026-12-17T16:18:09+00:00"
-  },
-  {
-   "victim": "Prima Assicurazioni",
-   "group": "N0n",
-   "country": "IT",
-   "sector": "Financial Services",
-   "date": "2026-12-17T15:56:11+00:00"
   }
  ],
- "cve_total_48h": 802,
+ "cve_total_48h": 647,
  "errors": {},
- "updated": "2026-12-19T18:35:23+00:00"
+ "updated": "2026-12-19T22:14:01+00:00"
 }
