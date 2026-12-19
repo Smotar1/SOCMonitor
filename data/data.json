@@ -1,6 +1,14 @@
 {
  "news": [
   {
+   "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
+   "link": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
+   "summary": "Clinical laboratory giant Quest Diagnostics has confirmed that a data breach disclosed in October has exposed the personal and medical information of approximately 2.45 million individuals. [...]",
+   "date": "2026-12-18T22:41:27+00:00",
+   "source": "BleepingComputer",
+   "lang": "en"
+  },
+  {
    "title": "Włamanie do pepper.pl – wyciekły hasła w formie hashy",
    "link": "https://sekurak.pl/wlamanie-do-pepper-pl-wyciekly-hasla-w-formie-hashy/",
    "summary": "Pepper poinformował właśnie swoich użytkowników: 16 grudnia 2026 r., podczas rutynowego audytu bezpieczeństwa, stwierdziliśmy, że nieuprawniona osoba trzecia uzyskała dostęp do części naszych systemów. Dostęp ten rozpoczął się w nocy z 3 na 4 grudnia 2026 r....",
@@ -239,14 +247,6 @@
    "date": "2026-12-17T17:23:56+00:00",
    "source": "Sekurak",
    "lang": "pl"
-  },
-  {
-   "title": "PHP fixes two critical RCE flaws in Apache mod_php",
-   "link": "https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/",
-   "summary": "The PHP development team has released security updates for multiple vulnerabilities, including two critical flaws that could allow unauthenticated attackers to remotely execute code on Apache web servers. [...]",
-   "date": "2026-12-17T16:38:25+00:00",
-   "source": "BleepingComputer",
-   "lang": "en"
   },
   {
    "title": "Incydent bezpieczeństwa / wyciek w Tauron (TAURON Sprzedaż / TAURON Sprzedaż GZE)",
@@ -2551,6 +2551,34 @@
  ],
  "ransomware": [
   {
+   "victim": "AidKit",
+   "group": "rhysida",
+   "country": "",
+   "sector": "Healthcare",
+   "date": "2026-12-18T21:17:30+00:00"
+  },
+  {
+   "victim": "Levitt-Safety",
+   "group": "rhysida",
+   "country": "CA",
+   "sector": "Manufacturing",
+   "date": "2026-12-18T21:16:57+00:00"
+  },
+  {
+   "victim": "Carlsberg Polska",
+   "group": "Alduin",
+   "country": "PL",
+   "sector": "Hospitality",
+   "date": "2026-12-18T20:50:45+00:00"
+  },
+  {
+   "victim": "Chiomenti",
+   "group": "2027 Dataleaks",
+   "country": "IT",
+   "sector": "Professional Services",
+   "date": "2026-12-18T20:50:22+00:00"
+  },
+  {
    "victim": "City And County Of Honolulu",
    "group": "Shiba",
    "country": "US",
@@ -2941,37 +2969,9 @@
    "country": "",
    "sector": "Professional Services",
    "date": "2026-12-17T06:21:54+00:00"
-  },
-  {
-   "victim": "***law.com",
-   "group": "EndZone",
-   "country": "",
-   "sector": "Professional Services",
-   "date": "2026-12-17T06:21:34+00:00"
-  },
-  {
-   "victim": "Chesterfield Township",
-   "group": "rhysida",
-   "country": "",
-   "sector": "Government & Defense",
-   "date": "2026-12-17T06:09:09+00:00"
-  },
-  {
-   "victim": "Catalyst MedTech",
-   "group": "Vortex",
-   "country": "",
-   "sector": "Healthcare",
-   "date": "2026-12-17T02:28:36+00:00"
-  },
-  {
-   "victim": "Grifols",
-   "group": "Vortex",
-   "country": "ES",
-   "sector": "Healthcare",
-   "date": "2026-12-17T02:28:03+00:00"
   }
  ],
- "cve_total_48h": 1467,
+ "cve_total_48h": 1410,
  "errors": {},
- "updated": "2026-12-18T22:05:31+00:00"
+ "updated": "2026-12-19T01:22:49+00:00"
 }
