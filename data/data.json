@@ -1,6 +1,22 @@
 {
  "news": [
   {
+   "title": "Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA",
+   "link": "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html",
+   "summary": "Meta is introducing a new optional feature called Interests to its Muse artificial intelligence (AI) agent that lets it share users' interests and shopping preferences with Facebook and Instagram. \"This will help personalise your experience and show you bette...",
+   "date": "2026-12-19T06:57:04+00:00",
+   "source": "The Hacker News",
+   "lang": "en"
+  },
+  {
+   "title": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers",
+   "link": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html",
+   "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA), on Friday, added two high-severity security vulnerabilities impacting impacting Acronis Backup plugin for cPanel and WebHost Manager (WHM) to its Known Exploited Vulnerabilities (KEV) catalog,...",
+   "date": "2026-12-19T06:49:06+00:00",
+   "source": "The Hacker News",
+   "lang": "en"
+  },
+  {
    "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
    "link": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
    "summary": "Clinical laboratory giant Quest Diagnostics has confirmed that a data breach disclosed in October has exposed the personal and medical information of approximately 2.45 million individuals. [...]",
@@ -189,22 +205,6 @@
    "link": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
    "summary": "ServiceNow has shipped updates to fix three security flaws in the ServiceNow AI Platform, including one critical-rated flaw that could allow arbitrary code execution on an affected instance. Tracked as CVE-2026-138442 (CVSS score: 9.3), the vulnerability is a...",
    "date": "2026-12-18T05:21:43+00:00",
-   "source": "The Hacker News",
-   "lang": "en"
-  },
-  {
-   "title": "SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability",
-   "link": "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html",
-   "summary": "SonicWall has released security fixes to address a critical vulnerability impacting SMA 1000 Series appliances that's believed to have witnessed exploitation attempts in the wild. The vulnerability, tracked as CVE-2026-152654 (CVSS score: 9.8), has been descr...",
-   "date": "2026-12-18T05:21:26+00:00",
-   "source": "The Hacker News",
-   "lang": "en"
-  },
-  {
-   "title": "Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
-   "link": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html",
-   "summary": "Broadcom on Thursday released updates to address 13 security vulnerabilities impacting VMware ESX, vCenter, Workstation, Fusion, and Remote Console, including three critical-severity issues that could be exploited to execute arbitrary code on the system. The...",
-   "date": "2026-12-18T05:18:19+00:00",
    "source": "The Hacker News",
    "lang": "en"
   },
@@ -546,6 +546,70 @@
   }
  ],
  "cves": [
+  {
+   "id": "CVE-2026-155940",
+   "published": "2026-12-19T06:41:38+00:00",
+   "score": 4.8,
+   "severity": "MEDIUM",
+   "summary": "### Summary Starlette's router accepted request paths with a trailing newline (`%0A`), allowing a request such as `/admin%0A` to match the `/admin` route. ### Impact Applications relying on an upstream reverse proxy, API gateway, ingress controller, or middleware to enforce exact path-based access...",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-155940"
+  },
+  {
+   "id": "CVE-2026-155714",
+   "published": "2026-12-19T06:41:31+00:00",
+   "score": 8.5,
+   "severity": "HIGH",
+   "summary": "A security vulnerability in HPE Integrated Lights-Out 7 (iLO 7) SSH configuration access controls may allow to potentially execute code with elevated permissions.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-155714"
+  },
+  {
+   "id": "CVE-2026-155715",
+   "published": "2026-12-19T06:41:31+00:00",
+   "score": 8.5,
+   "severity": "HIGH",
+   "summary": "A security vulnerability in HPE Integrated Lights-Out 7 (iLO 7) in webserver privilege management may allow to potentially execute code with elevated permissions.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-155715"
+  },
+  {
+   "id": "CVE-2026-155716",
+   "published": "2026-12-19T06:41:31+00:00",
+   "score": 8.6,
+   "severity": "HIGH",
+   "summary": "A vulnerability in HPE Integrated Lights-Out 7 (iLO 7) Firmware Update Manager (FUM) may allow an authenticated privileged user to cause memory corruption, potentially leading to arbitrary code execution or denial of service through a specially crafted firmware package.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-155716"
+  },
+  {
+   "id": "CVE-2026-155713",
+   "published": "2026-12-19T06:41:30+00:00",
+   "score": 6.9,
+   "severity": "MEDIUM",
+   "summary": "A security vulnerability in HPE Integrated Lights-Out 7 (iLO 7) may allow an unauthorized access to protected firmware contents.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-155713"
+  },
+  {
+   "id": "CVE-2026-152009",
+   "published": "2026-12-19T06:38:47+00:00",
+   "score": 9.4,
+   "severity": "CRITICAL",
+   "summary": "Budibase is an open-source low-code platform. In affected versions before 4.0.0, the datasource plugin loader in packages/server/src/utilities/fileSystem/plugin.ts uses Node.js require() to load a plugin in the main server process after upload. An authenticated builder able to install a datasource...",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-152009"
+  },
+  {
+   "id": "CVE-2026-150281",
+   "published": "2026-12-19T06:36:42+00:00",
+   "score": 5.4,
+   "severity": "MEDIUM",
+   "summary": "a-template.js is a JavaScript template engine. In versions up to and including 0.8.1, the updateDataByString, remove, and removeDataByString helpers walk attacker-controlled paths from template data attributes without blocking prototype names such as __proto__, constructor, or prototype. When an ap...",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-150281"
+  },
+  {
+   "id": "CVE-2026-128977",
+   "published": "2026-12-19T06:07:42+00:00",
+   "score": 7.8,
+   "severity": "HIGH",
+   "summary": "Use-after-free in the NXP Vivante/Galcore GPU kernel driver's DRM/Galcore bridge may allow a local low-privileged attacker to release video memory prematurely through the DRM interface, potentially resulting in arbitrary kernel memory modification and privilege escalation. The affected code is buil...",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-128977"
+  },
   {
    "id": "CVE-2026-155920",
    "published": "2026-12-18T21:18:30+00:00",
@@ -2081,70 +2145,6 @@
    "severity": "MEDIUM",
    "summary": "Uncontrolled resource consumption in finit_module syscall interception in LXD allows a privileged container user to degrade host daemon availability via passing a FIFO file descriptor without a writer when on-demand kernel module loading is enabled.",
    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-153030"
-  },
-  {
-   "id": "CVE-2026-153035",
-   "published": "2026-12-18T15:18:29+00:00",
-   "score": 5.7,
-   "severity": "MEDIUM",
-   "summary": "Missing release of memory after effective lifetime in idmapped-mount probing in LXD allows an authenticated user with container creation permissions—or an unprivileged container when mount syscall interception is enabled—to cause a denial of service (daemon virtual address space exhaustion) via rep...",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-153035"
-  },
-  {
-   "id": "CVE-2026-153036",
-   "published": "2026-12-18T15:18:29+00:00",
-   "score": 6.8,
-   "severity": "MEDIUM",
-   "summary": "Missing release of resource after effective lifetime in setxattr syscall interception in LXD allows an unprivileged container process to exhaust host PIDs and memory via repeatedly calling setxattr on a FIFO without a writer when setxattr interception is enabled.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-153036"
-  },
-  {
-   "id": "CVE-2026-153037",
-   "published": "2026-12-18T15:18:29+00:00",
-   "score": 6.4,
-   "severity": "MEDIUM",
-   "summary": "Exposure of resource to wrong sphere in sched_setscheduler syscall interception in LXD allows a container process with CAP_SYS_NICE to modify the scheduling policy and priority of host processes via passing a host PID when sched_setscheduler interception is enabled.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-153037"
-  },
-  {
-   "id": "CVE-2026-153041",
-   "published": "2026-12-18T15:18:29+00:00",
-   "score": 5.4,
-   "severity": "MEDIUM",
-   "summary": "Incorrect authorization in OVN network ACL enforcement in LXD allows an instance on an OVN network to bypass ACL drop rules, or a restricted project user to prevent administrators from editing or assigning ACLs, via NIC default actions, spoofed source addresses, newly added peer networks, CIDR rule...",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-153041"
-  },
-  {
-   "id": "CVE-2026-148623",
-   "published": "2026-12-18T15:18:22+00:00",
-   "score": 4.9,
-   "severity": "MEDIUM",
-   "summary": "Velociraptor’s secrets feature is meant to let people use credentials without seeing them. However, the http_client() plugin makes a shallow copy of its arguments and then merges the secret’s extra_headers, extra_params and cookies into the headers, params and cookies dict objects the caller passed...",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-148623"
-  },
-  {
-   "id": "CVE-2026-146868",
-   "published": "2026-12-18T15:18:20+00:00",
-   "score": 9.9,
-   "severity": "CRITICAL",
-   "summary": "An arbitrary file upload vulnerability in the MiCollab Client Service component of Mitel MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI) could allow an authenticated attacker to upload a crafted file due to insufficient validation of uploaded content. A successful exploit could a...",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-146868"
-  },
-  {
-   "id": "CVE-2026-132058",
-   "published": "2026-12-18T15:18:18+00:00",
-   "score": 10.0,
-   "severity": "CRITICAL",
-   "summary": "Perfex CRM is vulnerable to insecure deserialization of untrusted data at the /admin/authentication/ endpoint. The autologin (\"remember me\") cookie is passed to PHP's unserialize() before authentication, which allows an unauthenticated remote attacker to submit a crafted cookie and execute arbitrar...",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-132058"
-  },
-  {
-   "id": "CVE-2026-135357",
-   "published": "2026-12-18T15:18:18+00:00",
-   "score": 5.3,
-   "severity": "MEDIUM",
-   "summary": "Server-side request forgery in the instance and custom volume migration handling in LXD allows an authenticated client with ordinary instance or custom volume access in a restricted project to make the LXD daemon open a TLS connection to a host, port and path of the client's choosing and probe whic...",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-135357"
   }
  ],
  "kev": [
@@ -2551,6 +2551,34 @@
  ],
  "ransomware": [
   {
+   "victim": "Banlaw.com",
+   "group": "EndZone",
+   "country": "AU",
+   "sector": "Professional Services",
+   "date": "2026-12-19T02:52:18+00:00"
+  },
+  {
+   "victim": "UCA General Insurance Services, Inc.",
+   "group": "EndZone",
+   "country": "PH",
+   "sector": "Financial Services",
+   "date": "2026-12-19T02:51:58+00:00"
+  },
+  {
+   "victim": "Redacted",
+   "group": "Handsome Boy Hacking Club",
+   "country": "",
+   "sector": "Not Found",
+   "date": "2026-12-19T00:24:18+00:00"
+  },
+  {
+   "victim": "MERCURY DRUG CORPORATION",
+   "group": "Tempest",
+   "country": "PH",
+   "sector": "Retail & E-Commerce",
+   "date": "2026-12-18T22:04:28+00:00"
+  },
+  {
    "victim": "AidKit",
    "group": "rhysida",
    "country": "",
@@ -2941,37 +2969,9 @@
    "country": "US",
    "sector": "Manufacturing",
    "date": "2026-12-17T11:56:47+00:00"
-  },
-  {
-   "victim": "Americana (KFC)",
-   "group": "TakeOver",
-   "country": "AE",
-   "sector": "Retail & E-Commerce",
-   "date": "2026-12-17T11:21:05+00:00"
-  },
-  {
-   "victim": "Weinberg Wheeler Hudgins Gunn & Dial",
-   "group": "SilentRansomGroup",
-   "country": "US",
-   "sector": "Professional Services",
-   "date": "2026-12-17T09:40:21+00:00"
-  },
-  {
-   "victim": "rt-pitanie.ru",
-   "group": "Gorgona",
-   "country": "RU",
-   "sector": "Agriculture and Food Production",
-   "date": "2026-12-17T06:22:56+00:00"
-  },
-  {
-   "victim": "Measurement Inc",
-   "group": "EndZone",
-   "country": "",
-   "sector": "Professional Services",
-   "date": "2026-12-17T06:21:54+00:00"
   }
  ],
- "cve_total_48h": 1410,
+ "cve_total_48h": 1418,
  "errors": {},
- "updated": "2026-12-19T01:22:49+00:00"
+ "updated": "2026-12-19T07:59:06+00:00"
 }
