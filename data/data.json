@@ -1,6 +1,22 @@
 {
  "news": [
   {
+   "title": "Duży wyciek danych finansowych / księgowych z faktura.pl Dane z kilkunastu lat (!)",
+   "link": "https://sekurak.pl/duzy-wyciek-danych-finansowych-ksiegowych-z-faktura-pl-dane-z-kilkunastu-lat/",
+   "summary": "Serwis faktura.pl poinformował poważnym incydencie bezpieczeństwa: 17 grudnia wykryliśmy i usunęliśmy błąd, który umożliwił nieuprawnionej osobie pobranie części dokumentów z serwisu. 94% pobranych plików pochodziło z lat 2008–2022. Incydent nie objął faktur...",
+   "date": "2026-12-19T11:40:02+00:00",
+   "source": "Sekurak",
+   "lang": "pl"
+  },
+  {
+   "title": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",
+   "link": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html",
+   "summary": "A critical flaw in the Linux kernel's TCP code has been triggered over a single ordinary TCP connection, in a lab test that Google Project Zero researcher Jann Horn published yesterday. The result shows that a server is not out of the flaw's reach just becaus...",
+   "date": "2026-12-19T07:23:54+00:00",
+   "source": "The Hacker News",
+   "lang": "en"
+  },
+  {
    "title": "Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA",
    "link": "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html",
    "summary": "Meta is introducing a new optional feature called Interests to its Muse artificial intelligence (AI) agent that lets it share users' interests and shopping preferences with Facebook and Instagram. \"This will help personalise your experience and show you bette...",
@@ -201,14 +217,6 @@
    "lang": "en"
   },
   {
-   "title": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
-   "link": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
-   "summary": "ServiceNow has shipped updates to fix three security flaws in the ServiceNow AI Platform, including one critical-rated flaw that could allow arbitrary code execution on an affected instance. Tracked as CVE-2026-138442 (CVSS score: 9.3), the vulnerability is a...",
-   "date": "2026-12-18T05:21:43+00:00",
-   "source": "The Hacker News",
-   "lang": "en"
-  },
-  {
    "title": "Booking.com warns of third-party breach exposing ID verification data",
    "link": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
    "summary": "Booking.com is warning about a data breach at a third-party identity verification service provider that exposed potentially sensitive personal information, including identification document data. [...]",
@@ -325,14 +333,6 @@
    "link": "https://sekurak.pl/artex-hakerzy-na-autopilocie-jak-agenty-ai-pisza-exploity-wynosza-sekrety-i-czy-jestesmy-w-stanie-je-zatrzymac-wywiad/",
    "summary": "Kilka godzin zamiast tygodni i kilkaset dolarów na subskrypcję zamiast lat nauki – tak wygląda dziś krajobraz cyberataków wspieranych przez autonomiczne agenty AI. Choć sztuczna inteligencja nie wymyśliła nowych technik włamań, radykalnie skróciła czas ataku...",
    "date": "2026-12-15T10:08:13+00:00",
-   "source": "Sekurak",
-   "lang": "pl"
-  },
-  {
-   "title": "Anthropic wprowadza ograniczenia w zakresie kryptoanalizy dla modeli Opus, Fable i Mythos",
-   "link": "https://sekurak.pl/anthropic-wprowadza-ograniczenia-w-zakresie-kryptoanalizy-dla-modeli-opus-fable-i-mythos/",
-   "summary": "Anthropic zaostrzył zasady korzystania z modeli językowych Claude (Opus 5.5, Fable 5.2 oraz Mythos 5.2), aby ograniczyć ich pomoc w opracowywania nowych lub optymalizacji dotychczasowych sposobów ataku na standardy kryptograficzne. Ponadto firma poinformowała...",
-   "date": "2026-12-15T05:10:32+00:00",
    "source": "Sekurak",
    "lang": "pl"
   },
@@ -2551,6 +2551,27 @@
  ],
  "ransomware": [
   {
+   "victim": "Hilcorp Energy Company",
+   "group": "Falcon",
+   "country": "US",
+   "sector": "Energy & Utilities",
+   "date": "2026-12-19T09:24:47+00:00"
+  },
+  {
+   "victim": "Transocean Ltd",
+   "group": "Falcon",
+   "country": "CH",
+   "sector": "Energy & Utilities",
+   "date": "2026-12-19T09:23:55+00:00"
+  },
+  {
+   "victim": "USPS — Sample Pack (10 datasets)",
+   "group": "TheCabal",
+   "country": "US",
+   "sector": "Government & Defense",
+   "date": "2026-12-19T04:02:11+00:00"
+  },
+  {
    "victim": "Banlaw.com",
    "group": "EndZone",
    "country": "AU",
@@ -2948,30 +2969,9 @@
    "country": "NZ",
    "sector": "Energy & Utilities",
    "date": "2026-12-17T13:20:15+00:00"
-  },
-  {
-   "victim": "Marshall Municipal Utilities",
-   "group": "qilin",
-   "country": "US",
-   "sector": "Energy & Utilities",
-   "date": "2026-12-17T12:53:04+00:00"
-  },
-  {
-   "victim": "parishmgt.com",
-   "group": "m3rx",
-   "country": "US",
-   "sector": "Professional Services",
-   "date": "2026-12-17T12:09:06+00:00"
-  },
-  {
-   "victim": "Stanley Black & Decker",
-   "group": "Redwire",
-   "country": "US",
-   "sector": "Manufacturing",
-   "date": "2026-12-17T11:56:47+00:00"
   }
  ],
  "cve_total_48h": 1418,
  "errors": {},
- "updated": "2026-12-19T07:59:06+00:00"
+ "updated": "2026-12-19T14:15:58+00:00"
 }
