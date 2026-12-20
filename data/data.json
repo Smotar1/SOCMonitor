@@ -1,6 +1,14 @@
 {
  "news": [
   {
+   "title": "Hacker sentenced for Russian-backed attacks on U.S. energy sector",
+   "link": "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/",
+   "summary": "A hacker has been sentenced to 100 months in prison for working with a Russian state-sponsored attack group to breach and disrupt systems at oil and gas infrastructure facilities in the United States. [...]",
+   "date": "2026-12-20T15:26:44+00:00",
+   "source": "BleepingComputer",
+   "lang": "en"
+  },
+  {
    "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
    "link": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
    "summary": "Threat actors are replying to GitHub bug reports with tailored fake fixes that trick users into running a PowerShell command that installs malware. The comments have appeared on issues in OpenAI's Codex and Anthropic's Claude Code repositories, among dozens o...",
@@ -230,14 +238,6 @@
    "summary": "Attackers have used two more flaws in the Acronis Backup plugin for cPanel & WHM in \"limited, targeted attacks,\" Acronis, the backup and data protection company, said this week. Both are high-severity privilege escalation flaws, meaning an attacker who alread...",
    "date": "2026-12-18T06:00:54+00:00",
    "source": "The Hacker News",
-   "lang": "en"
-  },
-  {
-   "title": "Booking.com warns of third-party breach exposing ID verification data",
-   "link": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
-   "summary": "Booking.com is warning about a data breach at a third-party identity verification service provider that exposed potentially sensitive personal information, including identification document data. [...]",
-   "date": "2026-12-17T20:19:23+00:00",
-   "source": "BleepingComputer",
    "lang": "en"
   },
   {
@@ -1337,814 +1337,6 @@
    "severity": "HIGH",
    "summary": "Justniffer is a network TCP packet sniffer and logging tool. Versions prior to 0.6.14 contain a buffer over-read vulnerability in its TCP/IP packet reassembly logic when handling undersized or malformed IP fragments. When processing specially crafted IP packets with invalid fragment sizes, the reas...",
    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-102528"
-  },
-  {
-   "id": "CVE-2026-155735",
-   "published": "2026-12-18T18:19:19+00:00",
-   "score": 4.6,
-   "severity": "MEDIUM",
-   "summary": "A flaw was found in Dogtag PKI. An authenticated user with permissions to create user accounts can embed malicious script into a user identifier field. When a Certificate Authority (CA) administrator views the user-removal confirmation dialog in the administration console, the unescaped script exec...",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-155735"
-  },
-  {
-   "id": "CVE-2026-155736",
-   "published": "2026-12-18T18:19:19+00:00",
-   "score": 5.3,
-   "severity": "MEDIUM",
-   "summary": "A flaw was found in Dogtag PKI within its Automated Certificate Management Environment (ACME) responder. Specific endpoints fail to validate JSON Web Signature (JWS) authentication tokens on incoming requests. An unauthenticated remote attacker who knows or derives an account or certificate identif...",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-155736"
-  },
-  {
-   "id": "CVE-2026-155762",
-   "published": "2026-12-18T18:19:19+00:00",
-   "score": 5.1,
-   "severity": "MEDIUM",
-   "summary": "Lexar F35 Pro exposes a user password in plaintext over USB. An attacker with physical possession of a drive can obtain the password and unlock the drive. Fixed in 6.8.3.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-155762"
-  },
-  {
-   "id": "CVE-2026-155765",
-   "published": "2026-12-18T18:19:19+00:00",
-   "score": 5.5,
-   "severity": "MEDIUM",
-   "summary": "A flaw was found in Edinburgh Speech Tools (speech-tools). Waveform loaders in EST_wave_io.cc use unchecked header sample counts to size heap buffers, allowing a crafted audio file to trigger a heap out-of-bounds write when processed by ch_wave or linked applications.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-155765"
-  },
-  {
-   "id": "CVE-2026-155336",
-   "published": "2026-12-18T18:19:18+00:00",
-   "score": 6.8,
-   "severity": "MEDIUM",
-   "summary": "Vim is an open source, command line text editor. Prior to 9.2.1543, a crafted spell file with a shared node reference whose byte value is zero makes Vim use the node index as a prefix condition number, reading a pointer beyond the end of an array and dereferencing it during ordinary spell checking.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-155336"
-  },
-  {
-   "id": "CVE-2026-155352",
-   "published": "2026-12-18T18:19:18+00:00",
-   "score": 1.9,
-   "severity": "LOW",
-   "summary": "A flaw was found in shim. When boot image loading fails, improper error handling leaves system protocol handlers registered while releasing their underlying memory allocations. A local attacker with administrative privileges could exploit this vulnerability to trigger a use-after-free condition, re...",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-155352"
-  },
-  {
-   "id": "CVE-2026-155266",
-   "published": "2026-12-18T18:19:17+00:00",
-   "score": 8.5,
-   "severity": "HIGH",
-   "summary": "hiyouga/llamafactory deserializes pickle objects insecurely, which can invoke any arbitrary Python callables named in the serialized object's reduce method. Loading a crafted pickle payload could result in arbitrary code execution with the privileges of the LlamaFactory process.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-155266"
-  },
-  {
-   "id": "CVE-2026-153640",
-   "published": "2026-12-18T18:19:14+00:00",
-   "score": null,
-   "severity": null,
-   "summary": "tecnick tcpdf <6.9.3 is vulnerable to Deserialization of Untrusted Data.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-153640"
-  },
-  {
-   "id": "CVE-2026-153641",
-   "published": "2026-12-18T18:19:14+00:00",
-   "score": null,
-   "severity": null,
-   "summary": "tecnick tcpdf <6.9.1 is vulnerable to Directory Traversal.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-153641"
-  },
-  {
-   "id": "CVE-2026-152331",
-   "published": "2026-12-18T18:19:07+00:00",
-   "score": 7.1,
-   "severity": "HIGH",
-   "summary": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Pepro Dev. Group PeproDev Ultimate Invoice pepro-ultimate-invoice allows Stored XSS.This issue affects PeproDev Ultimate Invoice: from n/a before 3.2.53.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-152331"
-  },
-  {
-   "id": "CVE-2026-152332",
-   "published": "2026-12-18T18:19:07+00:00",
-   "score": 6.5,
-   "severity": "MEDIUM",
-   "summary": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Pepro Dev. Group PeproDev Ultimate Invoice pepro-ultimate-invoice allows Stored XSS.This issue affects PeproDev Ultimate Invoice: from n/a before 3.2.53.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-152332"
-  },
-  {
-   "id": "CVE-2026-152337",
-   "published": "2026-12-18T18:19:07+00:00",
-   "score": 7.1,
-   "severity": "HIGH",
-   "summary": "Improper Neutralization of Input During Web Page Generation ('Cross-site Scripting') vulnerability in Booknetic Booknetic booknetic allows Reflected XSS.This issue affects Booknetic: from n/a before 6.4.0.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-152337"
-  },
-  {
-   "id": "CVE-2026-137003",
-   "published": "2026-12-18T18:18:51+00:00",
-   "score": 8.7,
-   "severity": "HIGH",
-   "summary": "Temporal Server does not apply its internode TLS settings to the HTTP API port of the internal frontend service, which allows a caller with network access to that port to bypass a configured client-certificate requirement and act as a system administrator. The internal frontend authorizes every req...",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-137003"
-  },
-  {
-   "id": "CVE-2026-130084",
-   "published": "2026-12-18T18:18:48+00:00",
-   "score": null,
-   "severity": null,
-   "summary": "Rejected reason: ** REJECT ** DO NOT USE THIS CANDIDATE NUMBER. Reason: This candidate was issued in error. Notes: All references and descriptions in this candidate have been removed to prevent accidental usage.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-130084"
-  },
-  {
-   "id": "CVE-2026-132558",
-   "published": "2026-12-18T18:18:48+00:00",
-   "score": 2.1,
-   "severity": "LOW",
-   "summary": "Temporal Server authorizes the OperatorService operations AddSearchAttributes and RemoveSearchAttributes as namespace-scoped operations that require the administrator role in the request namespace, but with Elasticsearch visibility these operations change the custom search attribute definitions tha...",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-132558"
-  },
-  {
-   "id": "CVE-2026-102526",
-   "published": "2026-12-18T18:18:45+00:00",
-   "score": 8.1,
-   "severity": "HIGH",
-   "summary": "Application ActivityPub is an implementation of the ActivityPub protocol for XWiki. Starting in version 1.5 and prior to version 1.7.5, it is possible to create a user with a crafter username, leading to a script injection in the Activity Pub dashboard. Version 1.7.5 contains a patch. As a workarou...",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-102526"
-  },
-  {
-   "id": "CVE-2026-94555",
-   "published": "2026-12-18T17:18:25+00:00",
-   "score": 7.5,
-   "severity": "HIGH",
-   "summary": "nfdump is a suite of tools for collecting, processing, and analyzing NetFlow, IPFIX, and sFlow data from network devices. nfdump's nfcapd collector accepts an IPFIX template with a zero-length fixed field that can leave the data record parser unable to advance. An unauthenticated exporter whose tra...",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-94555"
-  },
-  {
-   "id": "CVE-2026-155749",
-   "published": "2026-12-18T17:18:23+00:00",
-   "score": 8.7,
-   "severity": "HIGH",
-   "summary": "XWiki Platform is a generic wiki platform. The LESS CSS module is bundled with XWiki Standard, so every XWiki Standard instance is affected. Users with edit rights are able to execute scripts by creating XWiki.StyleSheetExtension. A patch has been provided in XWiki 16.10.18, 17.10.9 and 18.4.0-rc-1...",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-155749"
-  },
-  {
-   "id": "CVE-2026-155760",
-   "published": "2026-12-18T17:18:23+00:00",
-   "score": 8.6,
-   "severity": "HIGH",
-   "summary": "XWiki Platform is a generic wiki platform. The BlockNote integration is not bundled with XWiki Standard by default and must be installed manually; only instances where it is installed are affected. An attacker who has edit right on an XWiki instance with the BlockNote integration (currently still e...",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-155760"
-  },
-  {
-   "id": "CVE-2026-155269",
-   "published": "2026-12-18T17:18:20+00:00",
-   "score": 1.9,
-   "severity": "LOW",
-   "summary": "A flaw was found in shim. A local attacker with elevated privileges can exploit this issue during system boot by repeatedly loading and unloading a secondary bootloader image without executing it. This action creates a use-after-free condition, where firmware protocol references remain pointing to...",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-155269"
-  },
-  {
-   "id": "CVE-2026-155261",
-   "published": "2026-12-18T17:18:19+00:00",
-   "score": 6.9,
-   "severity": "MEDIUM",
-   "summary": "Rocket Terminal Emulator Web Edition (RTE Web) versions 10.1.4 and 10.2.0 allow a remote, unauthenticated attacker to make WebSocket TCP connections to any addresses accessible by a vulnerable RTE Web application. An attacker could enumerate and make TCP connections to otherwise unreachable network...",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-155261"
-  },
-  {
-   "id": "CVE-2026-154229",
-   "published": "2026-12-18T17:18:18+00:00",
-   "score": 6.1,
-   "severity": "MEDIUM",
-   "summary": "In JetBrains DataGrip before 2026.3.2 stored database credentials could be sent to another host via the MCP connection editing tool",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-154229"
-  },
-  {
-   "id": "CVE-2026-152704",
-   "published": "2026-12-18T17:18:12+00:00",
-   "score": 5.5,
-   "severity": "MEDIUM",
-   "summary": "In JetBrains PyCharm before 2026.3.2 local file disclosure was possible via the reStructuredText preview",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-152704"
-  },
-  {
-   "id": "CVE-2026-152705",
-   "published": "2026-12-18T17:18:12+00:00",
-   "score": 8.6,
-   "severity": "HIGH",
-   "summary": "In JetBrains PyCharm before 2026.3.2 code execution was possible in Safe Mode via a project virtual environment",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-152705"
-  },
-  {
-   "id": "CVE-2026-152748",
-   "published": "2026-12-18T17:18:12+00:00",
-   "score": 8.8,
-   "severity": "HIGH",
-   "summary": "In JetBrains IntelliJ Platform before 2026.2.7, 2026.3.2 unauthorized plugin repository configuration was possible from a Remote Development backend",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-152748"
-  },
-  {
-   "id": "CVE-2026-152690",
-   "published": "2026-12-18T17:18:11+00:00",
-   "score": 7.8,
-   "severity": "HIGH",
-   "summary": "In JetBrains Rider before 2026.3.2 code execution was possible in untrusted projects via Claude Code hook migration",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-152690"
-  },
-  {
-   "id": "CVE-2026-152692",
-   "published": "2026-12-18T17:18:11+00:00",
-   "score": 7.8,
-   "severity": "HIGH",
-   "summary": "In JetBrains IntelliJ Platform before 2026.1.5.3, 2026.2.7, 2026.3.2 code execution was possible in untrusted projects via MCP server debugger tools",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-152692"
-  },
-  {
-   "id": "CVE-2026-152693",
-   "published": "2026-12-18T17:18:11+00:00",
-   "score": 7.0,
-   "severity": "HIGH",
-   "summary": "In JetBrains IntelliJ Platform before 2026.3.2 arbitrary file write was possible via backend IDE archive installation",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-152693"
-  },
-  {
-   "id": "CVE-2026-152702",
-   "published": "2026-12-18T17:18:11+00:00",
-   "score": 7.8,
-   "severity": "HIGH",
-   "summary": "In JetBrains DataGrip before 2026.3.2 code execution was possible in Safe Mode via data source history",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-152702"
-  },
-  {
-   "id": "CVE-2026-152703",
-   "published": "2026-12-18T17:18:11+00:00",
-   "score": 7.1,
-   "severity": "HIGH",
-   "summary": "In JetBrains PyCharm before 2026.3.2, 2026.2.7, 2026.1.5.3, 2025.3.6.4, 2025.2.6.5 arbitrary file read was possible via untrusted Jupyter notebooks",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-152703"
-  },
-  {
-   "id": "CVE-2026-152680",
-   "published": "2026-12-18T17:18:10+00:00",
-   "score": 8.3,
-   "severity": "HIGH",
-   "summary": "In JetBrains IntelliJ IDEA before 2025.2.6.6, 2025.3.6.4, 2026.1.5.3, 2026.2.7, 2026.3.2 code execution was possible in Safe Mode via Gradle JVM configuration",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-152680"
-  },
-  {
-   "id": "CVE-2026-152683",
-   "published": "2026-12-18T17:18:10+00:00",
-   "score": 8.3,
-   "severity": "HIGH",
-   "summary": "In JetBrains IntelliJ IDEA before 2026.2.7, 2026.3.2 code execution was possible in Safe Mode via Maven toolchains configuration",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-152683"
-  },
-  {
-   "id": "CVE-2026-152686",
-   "published": "2026-12-18T17:18:10+00:00",
-   "score": 7.8,
-   "severity": "HIGH",
-   "summary": "In JetBrains PyCharm before 2026.3.2 code execution was possible via a crafted settings archive during settings import",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-152686"
-  },
-  {
-   "id": "CVE-2026-152687",
-   "published": "2026-12-18T17:18:10+00:00",
-   "score": 7.8,
-   "severity": "HIGH",
-   "summary": "In JetBrains DataGrip before 2026.1.4.3, 2026.2.9, 2026.3.2 code execution was possible in untrusted projects via SQL data source settings",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-152687"
-  },
-  {
-   "id": "CVE-2026-152688",
-   "published": "2026-12-18T17:18:10+00:00",
-   "score": 7.8,
-   "severity": "HIGH",
-   "summary": "In JetBrains PyCharm before 2026.3.2 code execution was possible in Safe Mode via the project interpreter during PEP 8 checks and Quick Documentation",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-152688"
-  },
-  {
-   "id": "CVE-2026-141348",
-   "published": "2026-12-18T17:17:58+00:00",
-   "score": 3.1,
-   "severity": "LOW",
-   "summary": "In Progress® Kendo® UI for jQuery, versions prior to 2026.4.1214, an Improper Neutralization of Special Elements in Data Query Logic vulnerability exists, where the OData data source transports do not properly neutralize filter and sort settings, which can allow a remote attacker to alter the query...",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-141348"
-  },
-  {
-   "id": "CVE-2026-127271",
-   "published": "2026-12-18T17:17:55+00:00",
-   "score": 5.4,
-   "severity": "MEDIUM",
-   "summary": "When an application uses attacker-controlled values with the Slider component in Kendo UI for jQuery, a cross-site scripting vulnerability can allow an attacker to execute JavaScript in a victim's browser.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-127271"
-  },
-  {
-   "id": "CVE-2026-124706",
-   "published": "2026-12-18T17:17:54+00:00",
-   "score": 4.4,
-   "severity": "MEDIUM",
-   "summary": "In Progress Telerik UI for ASP.NET Core and Telerik UI for ASP.NET MVC, the server-side JavaScript initializer writes string values for url options into initialization scripts without JavaScript string encoding. In an application that supplies attacker-controlled URL values to an affected component...",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-124706"
-  },
-  {
-   "id": "CVE-2026-124707",
-   "published": "2026-12-18T17:17:54+00:00",
-   "score": 5.4,
-   "severity": "MEDIUM",
-   "summary": "In Progress Telerik UI for ASP.NET Core and Telerik UI for ASP.NET MVC, client template processing can HTML-decode previously encoded content. Affected paths include ToClientTemplate() and Grid client template settings. In an application that incorporates attacker-controlled values into affected te...",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-124707"
-  },
-  {
-   "id": "CVE-2026-94554",
-   "published": "2026-12-18T16:18:42+00:00",
-   "score": 7.5,
-   "severity": "HIGH",
-   "summary": "nfdump is a suite of tools for collecting, processing, and analyzing NetFlow, IPFIX, and sFlow data from network devices. In versions on the 1.7.x branch prior to 1.7.9, nfdump's nfcapd collector accepts a zero-size entry in an IPFIX subTemplateMultiList without checking that the parsing loop advan...",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-94554"
-  },
-  {
-   "id": "CVE-2026-96621",
-   "published": "2026-12-18T16:18:42+00:00",
-   "score": 7.5,
-   "severity": "HIGH",
-   "summary": "Haraka is a Node.js mail server. Prior to version 1.4.2, Haraka's inbound email header parser uses an unanchored regular expression whose worst-case processing time grows quadratically with header length. An unauthenticated sender can cause a worker's event loop to stall while it parses an email, i...",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-96621"
-  },
-  {
-   "id": "CVE-2026-74028",
-   "published": "2026-12-18T16:18:26+00:00",
-   "score": 6.5,
-   "severity": "MEDIUM",
-   "summary": "A flaw was found in the image-customization-controller. A remote attacker, by sending concurrent requests to the image streaming endpoint, can trigger a data race. This can lead to a denial of service due to application crashes and data corruption, where incomplete or mixed image data is served to...",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-74028"
-  },
-  {
-   "id": "CVE-2026-63629",
-   "published": "2026-12-18T16:18:25+00:00",
-   "score": 7.1,
-   "severity": "HIGH",
-   "summary": "Glutamate is the source code that powers the imageboard e621.net. Versions prior to 26.07.01-fix.1 accept API credentials in cross-site form submissions that bypass CSRF checks and renders attacker-controlled artist creation errors without HTML escaping. An attacker using their own API credentials...",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-63629"
-  },
-  {
-   "id": "CVE-2026-155732",
-   "published": "2026-12-18T16:18:24+00:00",
-   "score": 8.7,
-   "severity": "HIGH",
-   "summary": "XWiki Platform is a generic wiki platform. The User Mentions Application is bundled with XWiki Standard, so every XWiki Standard instance is affected. A cross-site scripting (XSS) vulnerability in the notifications received from a mention allows executing arbitrary JavaScript code in the user's bro...",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-155732"
-  },
-  {
-   "id": "CVE-2026-155722",
-   "published": "2026-12-18T16:18:23+00:00",
-   "score": 7.1,
-   "severity": "HIGH",
-   "summary": "WarehousePG (WHPG) 7.2.1 through 7.6.2 are affected by an incorrect authorization vulnerability (CWE-863) in gp_exttable_fdw, the foreign-data wrapper that implements external tables. The option validator runs its external table privilege checks only in dispatch mode, so they are skipped in a utili...",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-155722"
-  },
-  {
-   "id": "CVE-2026-155725",
-   "published": "2026-12-18T16:18:23+00:00",
-   "score": 7.5,
-   "severity": "HIGH",
-   "summary": "### Summary `MultiPartParser` read the `charset` parameter from a `multipart/form-data` request's `Content-Type` header and passed it to Python's `codecs` registry to decode field names, filenames, and text field values. Because any registered Python codec was accepted - including `punycode`, whose...",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-155725"
-  },
-  {
-   "id": "CVE-2026-155726",
-   "published": "2026-12-18T16:18:23+00:00",
-   "score": 8.6,
-   "severity": "HIGH",
-   "summary": "XWiki Platform is a generic wiki platform. The Icon Theme Application is bundled with XWiki Standard and installed by default. Any user with edit rights can add a page with a malicious IconThemesCode.IconPicker XObject to introduce a stored XSS. The vulnerability has been patched in XWiki 16.10.18,...",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-155726"
-  },
-  {
-   "id": "CVE-2026-155335",
-   "published": "2026-12-18T16:18:19+00:00",
-   "score": 6.7,
-   "severity": "MEDIUM",
-   "summary": "Vim is an open source, command line text editor. Prior to 9.2.1542, a crafted spell file with a shared tree node reference pointing into the middle of a node makes Vim use a character byte as a sibling count, which reads beyond the end of the tree and crashes Vim. The spell file can be loaded throu...",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-155335"
-  },
-  {
-   "id": "CVE-2026-155115",
-   "published": "2026-12-18T16:18:16+00:00",
-   "score": 5.3,
-   "severity": "MEDIUM",
-   "summary": "An arbitrary file upload vulnerability in the NuPoint Unified Messaging (NPM) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an unauthenticated attacker to upload a crafted file due to insufficient validation of uploaded content. A successful exploit could allow the attacker to pl...",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-155115"
-  },
-  {
-   "id": "CVE-2026-155116",
-   "published": "2026-12-18T16:18:16+00:00",
-   "score": 7.7,
-   "severity": "HIGH",
-   "summary": "An improper authentication vulnerability in the NuPoint Unified Messaging (NPM) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an unauthenticated attacker with prior knowledge of specific system information to gain unauthorized access to subscriber voicemail mailboxes due to impro...",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-155116"
-  },
-  {
-   "id": "CVE-2026-155104",
-   "published": "2026-12-18T16:18:15+00:00",
-   "score": 6.7,
-   "severity": "MEDIUM",
-   "summary": "A command injection vulnerability in the Audio, Web and Video Conferencing (AWV) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an authenticated attacker with administrative privileges and local access to execute arbitrary commands within the context of the web server due to impro...",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-155104"
-  },
-  {
-   "id": "CVE-2026-155111",
-   "published": "2026-12-18T16:18:15+00:00",
-   "score": 8.1,
-   "severity": "HIGH",
-   "summary": "A vulnerability in the Audio, Web and Video Conferencing (AWV) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an unauthenticated attacker to execute pre-staged malicious content due to an insecure web server configuration. A successful exploit could allow the attacker to execute a...",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-155111"
-  },
-  {
-   "id": "CVE-2026-155112",
-   "published": "2026-12-18T16:18:15+00:00",
-   "score": 8.8,
-   "severity": "HIGH",
-   "summary": "A command injection vulnerability in the Audio, Web and Video Conferencing (AWV) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an authenticated attacker to execute arbitrary commands within the context of the system due to insufficient parameter sanitization. A successful exploit...",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-155112"
-  },
-  {
-   "id": "CVE-2026-155114",
-   "published": "2026-12-18T16:18:15+00:00",
-   "score": 9.1,
-   "severity": "CRITICAL",
-   "summary": "A command injection vulnerability in the Audio, Web and Video Conferencing (AWV) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an authenticated attacker with administrative privileges to execute arbitrary commands within the context of the system due to improper parameter sanitiz...",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-155114"
-  },
-  {
-   "id": "CVE-2026-154256",
-   "published": "2026-12-18T16:18:14+00:00",
-   "score": 2.1,
-   "severity": "LOW",
-   "summary": "When a ticket holder opens the ticket page of a ticket that allows the ticket holder to make changes to the composition of add-ons, they can usually only make changes that do not change the resulting price of the order. However, there are rare edge cases when e.g. the change in cart composition lea...",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-154256"
-  },
-  {
-   "id": "CVE-2026-154257",
-   "published": "2026-12-18T16:18:14+00:00",
-   "score": 4.6,
-   "severity": "MEDIUM",
-   "summary": "Bank imports can be performed for one specific event or across all events of an organizer. In the backend, a user with order data access to any event can see bank import transactions created on the organizer-level, which is intentional. Through the API, however, they could also see bank import tran...",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-154257"
-  },
-  {
-   "id": "CVE-2026-154258",
-   "published": "2026-12-18T16:18:14+00:00",
-   "score": 5.0,
-   "severity": "MEDIUM",
-   "summary": "When events use a different domain than the organizer page, customer account login is performed in a pop-up window on the organizer page's domain. After login, a token is passed to the originating window that can then be used by the browser to authenticate on the event domain. To make sure this tok...",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-154258"
-  },
-  {
-   "id": "CVE-2026-154259",
-   "published": "2026-12-18T16:18:14+00:00",
-   "score": 2.7,
-   "severity": "LOW",
-   "summary": "Our payment integration with Adyen did not properly validate webhook notifications. When only production mode is set up and no test mode credentials are set, pretix-adyen verified the signature of the webhook notification against a key derived from the empty string, thereby allowing an attacker to...",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-154259"
-  },
-  {
-   "id": "CVE-2026-154404",
-   "published": "2026-12-18T16:18:14+00:00",
-   "score": 7.1,
-   "severity": "HIGH",
-   "summary": "WarehousePG (WHPG) 7.2.1 through 7.6.2 are affected by an incorrect authorization vulnerability (CWE-863) in gp_exttable_fdw, the foreign-data wrapper that implements external tables. When a non-superuser creates or alters an external table, the option validator checks only the first URI in the loc...",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-154404"
-  },
-  {
-   "id": "CVE-2026-154405",
-   "published": "2026-12-18T16:18:14+00:00",
-   "score": 7.1,
-   "severity": "HIGH",
-   "summary": "WarehousePG (WHPG) 7.2.1 through 7.6.2 are affected by a NULL pointer dereference (CWE-476) in gp_exttable_fdw, the foreign-data wrapper that implements external tables. When a non-superuser creates or alters an external table, foreign server or user mapping, the option validator reads the first en...",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-154405"
-  },
-  {
-   "id": "CVE-2026-153053",
-   "published": "2026-12-18T16:18:13+00:00",
-   "score": 9.9,
-   "severity": "CRITICAL",
-   "summary": "Improper authentication, authorization, and certificate validation in LXD allow a restricted client to bypass project isolation, obtain unrestricted access or cluster secrets, and access cross-project volumes via crafted requests or certificates.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-153053"
-  },
-  {
-   "id": "CVE-2026-153054",
-   "published": "2026-12-18T16:18:13+00:00",
-   "score": 9.9,
-   "severity": "CRITICAL",
-   "summary": "Path traversal, symlink following, and race conditions in instance and volume imports, migrations, and refreshes in LXD allow an authenticated user in a restricted project to read, overwrite, or delete arbitrary host files and other projects' volumes via untrusted resource names, crafted symlinks,...",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-153054"
-  },
-  {
-   "id": "CVE-2026-153055",
-   "published": "2026-12-18T16:18:13+00:00",
-   "score": 7.7,
-   "severity": "HIGH",
-   "summary": "Uncaught exception in request and instance configuration handling in LXD allows a user with access to a restricted project to cause a denial of service by crashing the daemon, in some cases persistently on startup until the configuration is removed from the database, via crafted requests or instanc...",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-153055"
-  },
-  {
-   "id": "CVE-2026-153056",
-   "published": "2026-12-18T16:18:13+00:00",
-   "score": 9.9,
-   "severity": "CRITICAL",
-   "summary": "Improper authorization and race conditions in restricted project validation in LXD allow an authenticated user in a restricted project to set disallowed configuration options (such as raw.lxc), attach unauthorized host devices, and access or overwrite cross-project storage resources via concurrent...",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-153056"
-  },
-  {
-   "id": "CVE-2026-153057",
-   "published": "2026-12-18T16:18:13+00:00",
-   "score": 7.7,
-   "severity": "HIGH",
-   "summary": "Uncontrolled resource consumption in request, image, and guest data handling in LXD allows a restricted-project user, local user, or malicious image server to exhaust host resources or disrupt other projects via unbounded inputs or long-held locks.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-153057"
-  },
-  {
-   "id": "CVE-2026-153040",
-   "published": "2026-12-18T16:18:12+00:00",
-   "score": 8.3,
-   "severity": "HIGH",
-   "summary": "Cross-site request forgery (CSRF) in API Sec-Fetch-Site header validation in LXD allows an unauthenticated remote attacker to execute arbitrary commands as host root or add an attacker-controlled certificate to the trust store via a malicious web page opened in an administrator's browser holding a...",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-153040"
-  },
-  {
-   "id": "CVE-2026-153047",
-   "published": "2026-12-18T16:18:12+00:00",
-   "score": 9.9,
-   "severity": "CRITICAL",
-   "summary": "Improper authorization in OVN network configuration in LXD allows an authenticated user in a restricted project to hijack external or cross-project IP addresses, intercept traffic, announce arbitrary BGP prefixes, and modify or view other projects' network resources via unauthorized addresses, rout...",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-153047"
-  },
-  {
-   "id": "CVE-2026-153048",
-   "published": "2026-12-18T16:18:12+00:00",
-   "score": 8.8,
-   "severity": "HIGH",
-   "summary": "Improper privilege management and time-of-check time-of-use (TOCTOU) race conditions in root-privileged helper processes and system call interception in LXD allow a local user or container root to gain host root access, read host files or memory, bypass file permissions, or signal host processes vi...",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-153048"
-  },
-  {
-   "id": "CVE-2026-153049",
-   "published": "2026-12-18T16:18:12+00:00",
-   "score": 7.7,
-   "severity": "HIGH",
-   "summary": "Allocation of resources without limits or throttling in project limit enforcement in LXD allows an authenticated user in a restricted project to exceed configured quotas and exhaust host or storage pool resources via failed updates, hotplugging, volume operations, or host-side processing.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-153049"
-  },
-  {
-   "id": "CVE-2026-153050",
-   "published": "2026-12-18T16:18:12+00:00",
-   "score": 9.9,
-   "severity": "CRITICAL",
-   "summary": "Improper authorization in network device (NIC) handling in LXD allows an authenticated user in a restricted project to attach instances to disallowed host interfaces or networks, hijack IP addresses or network forwards, signal host processes, and disrupt host interfaces via crafted NIC configuratio...",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-153050"
-  },
-  {
-   "id": "CVE-2026-153051",
-   "published": "2026-12-18T16:18:12+00:00",
-   "score": 9.9,
-   "severity": "CRITICAL",
-   "summary": "Improper privilege management and link following in disk devices and user namespace ID mapping in LXD allow an authenticated user in a restricted project (or a local host user) to read or write host files and block devices or map containers to host UID 0 via crafted disk or ID map configurations, r...",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-153051"
-  },
-  {
-   "id": "CVE-2026-153031",
-   "published": "2026-12-18T16:18:11+00:00",
-   "score": 7.2,
-   "severity": "HIGH",
-   "summary": "Authorization bypass through user-controlled key in instance snapshot deletion in LXD allows an authenticated user with instance edit and snapshot management permissions to delete arbitrary custom volume snapshots in the same project via spoofing volatile.attached_volumes in the instance configurat...",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-153031"
-  },
-  {
-   "id": "CVE-2026-153033",
-   "published": "2026-12-18T16:18:11+00:00",
-   "score": 9.9,
-   "severity": "CRITICAL",
-   "summary": "Incorrect permission assignment for critical resource in the migration rsync receiver in LXD allows an authenticated user with container creation permissions to access host block devices via transferring device nodes during instance migration.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-153033"
-  },
-  {
-   "id": "CVE-2026-153034",
-   "published": "2026-12-18T16:18:11+00:00",
-   "score": 9.9,
-   "severity": "CRITICAL",
-   "summary": "OS command injection in xtables firewall rule teardown in LXD allows an authenticated user with container creation permissions to execute arbitrary commands as root on the host via shell metacharacters in an instance interface host name.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-153034"
-  },
-  {
-   "id": "CVE-2026-153038",
-   "published": "2026-12-18T16:18:11+00:00",
-   "score": 8.8,
-   "severity": "HIGH",
-   "summary": "Improper certificate validation in PKI client certificate verification in LXD allows a remote client with a revoked certificate to authenticate as an administrator via presenting the revoked certificate while an expired Certificate Revocation List is configured.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-153038"
-  },
-  {
-   "id": "CVE-2026-153039",
-   "published": "2026-12-18T16:18:11+00:00",
-   "score": 8.1,
-   "severity": "HIGH",
-   "summary": "Authentication bypass by spoofing in bridge MAC filtering in LXD allows an instance on a shared bridge with `security.mac_filtering` enabled to intercept and disrupt a neighbor's inbound traffic via sending spoofed link-local LLDP or STP frames.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-153039"
-  },
-  {
-   "id": "CVE-2026-146888",
-   "published": "2026-12-18T16:18:01+00:00",
-   "score": 9.0,
-   "severity": "CRITICAL",
-   "summary": "A command injection vulnerability in the Audio, Web, and Video (AWV) conferencing component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an unauthenticated remote attacker with prior knowledge of an active conference call identifier to execute arbitrary commands within the context of the...",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-146888"
-  },
-  {
-   "id": "CVE-2026-150243",
-   "published": "2026-12-18T16:18:01+00:00",
-   "score": 6.9,
-   "severity": "MEDIUM",
-   "summary": "Melhor Envio (Cotação de Fretes) plugin for WordPress versions 3.2.0 and prior contains a missing authorization vulnerability in the get_payload AJAX action, which is registered through wp_ajax_nopriv_get_payload in legacy/Services/RouterService.php and performs neither a capability check nor a non...",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-150243"
-  },
-  {
-   "id": "CVE-2026-146857",
-   "published": "2026-12-18T16:18:00+00:00",
-   "score": 7.2,
-   "severity": "HIGH",
-   "summary": "A vulnerability in the Audio, Web and Video Conferencing (AWV) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an authenticated attacker with administrative privileges to conduct a SQL injection attack due to insufficient input validation. A successful exploit could let the attacke...",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-146857"
-  },
-  {
-   "id": "CVE-2026-146859",
-   "published": "2026-12-18T16:18:00+00:00",
-   "score": 7.2,
-   "severity": "HIGH",
-   "summary": "A command injection vulnerability in the Audio, Web, and Video Conferencing (AWV) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an authenticated attacker with administrative privileges to execute arbitrary commands within the context of the system due to improper handling of user...",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-146859"
-  },
-  {
-   "id": "CVE-2026-146879",
-   "published": "2026-12-18T16:18:00+00:00",
-   "score": 6.5,
-   "severity": "MEDIUM",
-   "summary": "A use of hard-coded credentials vulnerability in the Audio, Web and Video Conferencing (AWV) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an unauthenticated remote attacker to gain unauthorized access to conferencing functionality due to the embedded service account credentials....",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-146879"
-  },
-  {
-   "id": "CVE-2026-135362",
-   "published": "2026-12-18T16:17:58+00:00",
-   "score": 7.5,
-   "severity": "HIGH",
-   "summary": "OS command injection in the Fish shell completion of the LXC command-line client in LXD allows an attacker operating a public image server that the user has configured as a remote to execute arbitrary commands with the privileges of the user's account via a crafted image alias suggested during comm...",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-135362"
-  },
-  {
-   "id": "CVE-2026-135364",
-   "published": "2026-12-18T16:17:58+00:00",
-   "score": 8.3,
-   "severity": "HIGH",
-   "summary": "Improper certificate validation in the LXC client in LXD allows a remote attacker to capture an active certificate-add token and register an attacker-controlled client certificate as trusted on the victim's LXD daemon via an attacker-controlled endpoint that presents a different certificate already...",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-135364"
-  },
-  {
-   "id": "CVE-2026-135366",
-   "published": "2026-12-18T16:17:58+00:00",
-   "score": 7.5,
-   "severity": "HIGH",
-   "summary": "OS command injection in the PowerShell completion of the LXC command-line client in LXD allows an attacker operating a public image server that the user has configured as a remote to execute arbitrary commands with the privileges of the user's account via crafted image aliases suggested during comm...",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-135366"
-  },
-  {
-   "id": "CVE-2026-135371",
-   "published": "2026-12-18T16:17:58+00:00",
-   "score": 8.3,
-   "severity": "HIGH",
-   "summary": "Improper certificate validation in the lxd-convert import tool in LXD allows an unauthenticated on-path attacker to capture an active certificate-add trust token and register an attacker-controlled client certificate as a trusted and by default unrestricted identity on the target LXD server via an...",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-135371"
-  },
-  {
-   "id": "CVE-2026-127165",
-   "published": "2026-12-18T16:17:56+00:00",
-   "score": 8.7,
-   "severity": "HIGH",
-   "summary": "In LXD, an argument injection vulnerability allows an authenticated attacker with backup or image creation permission to execute commands as root on the host on deployments where AppArmor confinement is unavailable, and to cause denial of service on any deployment. The compression algorithm validat...",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-127165"
-  },
-  {
-   "id": "CVE-2026-127164",
-   "published": "2026-12-18T16:17:55+00:00",
-   "score": 9.9,
-   "severity": "CRITICAL",
-   "summary": "In LXD, a missing authorization vulnerability allows an authenticated attacker with edit permission on a profile in an unrestricted project to execute commands as root on the host of a multi-tenant LXD server. Profile updates propagate the merged configuration to every instance that uses the profil...",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-127164"
-  },
-  {
-   "id": "CVE-2026-100410",
-   "published": "2026-12-18T16:17:53+00:00",
-   "score": 6.1,
-   "severity": "MEDIUM",
-   "summary": "Chimera Scan is a cross-platform file forensic triage tool. Versions prior to 1.0.1 insert filenames and other scan-derived text into HTML reports without output encoding. An attacker who can influence a filename in material submitted for forensic analysis can cause script to execute in the analyst...",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-100410"
-  },
-  {
-   "id": "CVE-2026-103143",
-   "published": "2026-12-18T16:17:53+00:00",
-   "score": 5.9,
-   "severity": "MEDIUM",
-   "summary": "HCL AppScan MCP VSCode Extension is affected by a Vulnerable and Outdated Components vulnerability due to its use of third-party or open-source software components with known vulnerabilities, which could allow an attacker to leverage publicly documented exploits, enabling the compromise of the appl...",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-103143"
-  },
-  {
-   "id": "CVE-2026-66960",
-   "published": "2026-12-18T15:18:34+00:00",
-   "score": 3.3,
-   "severity": "LOW",
-   "summary": "An improper code signing issue in the HCL AppScan Source installation executable causes Windows to flag the installer as potentially malicious. This flaw could allow an attacker to tamper with or spoof the binary, potentially leading to unauthorized code execution or prompting users to bypass secur...",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-66960"
-  },
-  {
-   "id": "CVE-2026-66962",
-   "published": "2026-12-18T15:18:34+00:00",
-   "score": 2.5,
-   "severity": "LOW",
-   "summary": "Use of Components with Known Vulnerabilities in bundled third-party Java Archive (.jar) and Dynamic Link Library (.dll) dependencies in HCL AppScan Source allows a low-privileged local attacker to compromise data integrity or cause a partial denial of service via crafted project/configuration input...",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-66962"
-  },
-  {
-   "id": "CVE-2026-155683",
-   "published": "2026-12-18T15:18:33+00:00",
-   "score": 7.3,
-   "severity": "HIGH",
-   "summary": "A flaw was found in accountsservice. An authenticated local user can exploit this vulnerability by submitting password data containing line break characters to the D-Bus (Desktop Bus) system service. Because the application fails to validate input before passing it to the underlying account managem...",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-155683"
-  },
-  {
-   "id": "CVE-2026-155719",
-   "published": "2026-12-18T15:18:33+00:00",
-   "score": 8.6,
-   "severity": "HIGH",
-   "summary": "The XWiki ShowHide Macro is an extension that shows and hides content with simple animations. It is not bundled with XWiki Standard by default and must be installed manually: only instances where it is installed are affected. Any user with edit rights on a page can perform a stored cross-site scrip...",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-155719"
-  },
-  {
-   "id": "CVE-2026-155117",
-   "published": "2026-12-18T15:18:32+00:00",
-   "score": 7.8,
-   "severity": "HIGH",
-   "summary": "A vulnerability in the NuPoint Unified Messaging (NPM) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an authenticated attacker with local access to execute arbitrary commands with elevated privileges due to improper validation of externally supplied configuration files. A success...",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-155117"
-  },
-  {
-   "id": "CVE-2026-155119",
-   "published": "2026-12-18T15:18:32+00:00",
-   "score": 9.8,
-   "severity": "CRITICAL",
-   "summary": "A command injection vulnerability in the NuPoint Unified Messaging (NPM) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an unauthenticated attacker to execute arbitrary commands within the context of the system due to insufficient parameter sanitization in a user-directory search...",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-155119"
-  },
-  {
-   "id": "CVE-2026-155120",
-   "published": "2026-12-18T15:18:32+00:00",
-   "score": 10.0,
-   "severity": "CRITICAL",
-   "summary": "A command injection vulnerability in the NuPoint Unified Messaging (NPM) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an unauthenticated attacker to execute arbitrary commands within the context of the system due to insufficient parameter sanitization. A successful exploit could...",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-155120"
-  },
-  {
-   "id": "CVE-2026-155121",
-   "published": "2026-12-18T15:18:32+00:00",
-   "score": 10.0,
-   "severity": "CRITICAL",
-   "summary": "A command injection vulnerability in the NuPoint Unified Messaging (NPM) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an unauthenticated attacker to execute arbitrary commands within the context of the system due to insufficient parameter sanitization in user and mailbox managem...",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-155121"
-  },
-  {
-   "id": "CVE-2026-153042",
-   "published": "2026-12-18T15:18:30+00:00",
-   "score": 4.2,
-   "severity": "MEDIUM",
-   "summary": "Insufficient session expiration in client access revocation in LXD allows a client whose access has been removed or narrowed to keep an existing console or exec session open, or allow an in-progress backup or migration to run to completion, via ongoing sessions and operations that are not terminate...",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-153042"
-  },
-  {
-   "id": "CVE-2026-153043",
-   "published": "2026-12-18T15:18:30+00:00",
-   "score": 6.5,
-   "severity": "MEDIUM",
-   "summary": "Incorrect authorization in bridged NIC network ACL and security filtering in LXD allows an instance on a managed bridge to bypass ACL drop rules, spoof IPv6 neighbor discovery, router solicitation, and DHCPv6 packets, or strip ACLs from NICs in projects containing a dot in their name via double-tag...",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-153043"
-  },
-  {
-   "id": "CVE-2026-153052",
-   "published": "2026-12-18T15:18:30+00:00",
-   "score": 7.5,
-   "severity": "HIGH",
-   "summary": "Allocation of resources without limits or throttling in pre-authentication API handling in LXD allows an unauthenticated remote client to cause a denial of service through excessive CPU, memory, or disk consumption via unbounded processing of client certificates, tokens, or OIDC callbacks.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-153052"
-  },
-  {
-   "id": "CVE-2026-153030",
-   "published": "2026-12-18T15:18:29+00:00",
-   "score": 6.0,
-   "severity": "MEDIUM",
-   "summary": "Uncontrolled resource consumption in finit_module syscall interception in LXD allows a privileged container user to degrade host daemon availability via passing a FIFO file descriptor without a writer when on-demand kernel module loading is enabled.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-153030"
   }
  ],
  "kev": [
@@ -2551,6 +1743,62 @@
  ],
  "ransomware": [
   {
+   "victim": "First Community Credit Union",
+   "group": "rhysida",
+   "country": "US",
+   "sector": "Financial Services",
+   "date": "2026-12-20T14:19:16+00:00"
+  },
+  {
+   "victim": "Rocky View County",
+   "group": "Barracuda",
+   "country": "CA",
+   "sector": "Government & Defense",
+   "date": "2026-12-20T13:51:57+00:00"
+  },
+  {
+   "victim": "Standish-Sterling Community Schools",
+   "group": "Barracuda",
+   "country": "US",
+   "sector": "Education",
+   "date": "2026-12-20T13:51:25+00:00"
+  },
+  {
+   "victim": "Barton Kramer Inc.",
+   "group": "Barracuda",
+   "country": "US",
+   "sector": "Not Found",
+   "date": "2026-12-20T13:50:54+00:00"
+  },
+  {
+   "victim": "HOY-VOY: Driving Education Platform",
+   "group": "kazu",
+   "country": "ES",
+   "sector": "Education",
+   "date": "2026-12-20T13:39:05+00:00"
+  },
+  {
+   "victim": "catalyst.com",
+   "group": "lockbit5",
+   "country": "",
+   "sector": "Technology",
+   "date": "2026-12-20T11:46:59+00:00"
+  },
+  {
+   "victim": "Zalutsky & Pinski, Ltd",
+   "group": "pear",
+   "country": "US",
+   "sector": "Not Found",
+   "date": "2026-12-20T11:14:37+00:00"
+  },
+  {
+   "victim": "Hotel Central GmbH",
+   "group": "rhysida",
+   "country": "AT",
+   "sector": "Hospitality",
+   "date": "2026-12-20T10:09:50+00:00"
+  },
+  {
    "victim": "scigage",
    "group": "incransom",
    "country": "US",
@@ -2647,13 +1895,6 @@
    "country": "CH",
    "sector": "Government & Defense",
    "date": "2026-12-19T21:17:58+00:00"
-  },
-  {
-   "victim": "JMCO Full Festivals",
-   "group": "ven0m",
-   "country": "CH",
-   "sector": "Hospitality",
-   "date": "2026-12-19T20:36:27+00:00"
   },
   {
    "victim": "W_______ Law Firm",
@@ -2920,58 +2161,9 @@
    "country": "BR",
    "sector": "Manufacturing",
    "date": "2026-12-18T01:10:47+00:00"
-  },
-  {
-   "victim": "Iti",
-   "group": "medusalocker",
-   "country": "",
-   "sector": "Government & Defense",
-   "date": "2026-12-18T01:10:16+00:00"
-  },
-  {
-   "victim": "bacamak",
-   "group": "medusalocker",
-   "country": "",
-   "sector": "Not Found",
-   "date": "2026-12-17T22:44:17+00:00"
-  },
-  {
-   "victim": "Blackstone",
-   "group": "emperador",
-   "country": "US",
-   "sector": "Financial Services",
-   "date": "2026-12-17T22:24:00+00:00"
-  },
-  {
-   "victim": "eToro",
-   "group": "emperador",
-   "country": "CY",
-   "sector": "Financial Services",
-   "date": "2026-12-17T22:23:24+00:00"
-  },
-  {
-   "victim": "Chainstack",
-   "group": "emperador",
-   "country": "SG",
-   "sector": "Technology",
-   "date": "2026-12-17T22:22:47+00:00"
-  },
-  {
-   "victim": "Bain Capital",
-   "group": "emperador",
-   "country": "US",
-   "sector": "Financial Services",
-   "date": "2026-12-17T22:22:09+00:00"
-  },
-  {
-   "victim": "bakazac",
-   "group": "medusalocker",
-   "country": "",
-   "sector": "Not Found",
-   "date": "2026-12-17T22:14:08+00:00"
   }
  ],
- "cve_total_48h": 249,
+ "cve_total_48h": 99,
  "errors": {},
- "updated": "2026-12-20T13:27:34+00:00"
+ "updated": "2026-12-20T18:30:13+00:00"
 }
