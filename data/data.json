@@ -2551,10 +2551,31 @@
  ],
  "ransomware": [
   {
+   "victim": "scigage",
+   "group": "incransom",
+   "country": "US",
+   "sector": "Technology",
+   "date": "2026-12-20T07:15:12+00:00"
+  },
+  {
+   "victim": "Bolttech",
+   "group": "Syntax",
+   "country": "SG",
+   "sector": "Financial Services",
+   "date": "2026-12-20T06:30:15+00:00"
+  },
+  {
+   "victim": "MC Real Estate Investments",
+   "group": "Panzer",
+   "country": "",
+   "sector": "Other",
+   "date": "2026-12-20T05:55:23+00:00"
+  },
+  {
    "victim": "GoJitsu",
    "group": "emperador",
    "country": "",
-   "sector": "Technology",
+   "sector": "Transportation",
    "date": "2026-12-20T02:22:51+00:00"
   },
   {
@@ -2567,7 +2588,7 @@
   {
    "victim": "NAZIH GROUP",
    "group": "Sanguis",
-   "country": "",
+   "country": "AE",
    "sector": "Other",
    "date": "2026-12-19T23:31:10+00:00"
   },
@@ -2948,30 +2969,9 @@
    "country": "",
    "sector": "Not Found",
    "date": "2026-12-17T22:14:08+00:00"
-  },
-  {
-   "victim": "Brasbol Alto Da Gloria",
-   "group": "medusalocker",
-   "country": "BR",
-   "sector": "Agriculture and Food Production",
-   "date": "2026-12-17T22:13:37+00:00"
-  },
-  {
-   "victim": "Paycheck Advance",
-   "group": "qilin",
-   "country": "US",
-   "sector": "Financial Services",
-   "date": "2026-12-17T20:50:41+00:00"
-  },
-  {
-   "victim": "Hallcon",
-   "group": "qilin",
-   "country": "US",
-   "sector": "Transportation",
-   "date": "2026-12-17T20:50:04+00:00"
   }
  ],
- "cve_total_48h": 497,
+ "cve_total_48h": 249,
  "errors": {},
- "updated": "2026-12-20T06:28:22+00:00"
+ "updated": "2026-12-20T13:27:34+00:00"
 }
