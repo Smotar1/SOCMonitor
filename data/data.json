@@ -2551,6 +2551,20 @@
  ],
  "ransomware": [
   {
+   "victim": "JMCO Full Festivals",
+   "group": "ven0m",
+   "country": "CH",
+   "sector": "Hospitality",
+   "date": "2026-12-19T20:36:27+00:00"
+  },
+  {
+   "victim": "W_______ Law Firm",
+   "group": "Sub-Rosa",
+   "country": "",
+   "sector": "Professional Services",
+   "date": "2026-12-19T20:16:16+00:00"
+  },
+  {
    "victim": "Cens",
    "group": "ven0m",
    "country": "CH",
@@ -2955,23 +2969,9 @@
    "country": "US",
    "sector": "Education",
    "date": "2026-12-17T17:20:39+00:00"
-  },
-  {
-   "victim": "Gateway Medical Associates",
-   "group": "Booba Project",
-   "country": "US",
-   "sector": "Healthcare",
-   "date": "2026-12-17T16:50:46+00:00"
-  },
-  {
-   "victim": "PWX Solutions",
-   "group": "morpheus",
-   "country": "US",
-   "sector": "Other",
-   "date": "2026-12-17T16:18:09+00:00"
   }
  ],
- "cve_total_48h": 647,
+ "cve_total_48h": 589,
  "errors": {},
- "updated": "2026-12-19T22:14:01+00:00"
+ "updated": "2026-12-20T01:05:23+00:00"
 }
