@@ -2551,6 +2551,83 @@
  ],
  "ransomware": [
   {
+   "victim": "GoJitsu",
+   "group": "emperador",
+   "country": "",
+   "sector": "Technology",
+   "date": "2026-12-20T02:22:51+00:00"
+  },
+  {
+   "victim": "ISCKSA",
+   "group": "Sanguis",
+   "country": "",
+   "sector": "Not Found",
+   "date": "2026-12-19T23:31:46+00:00"
+  },
+  {
+   "victim": "NAZIH GROUP",
+   "group": "Sanguis",
+   "country": "",
+   "sector": "Other",
+   "date": "2026-12-19T23:31:10+00:00"
+  },
+  {
+   "victim": "CIRSA",
+   "group": "Sanguis",
+   "country": "ES",
+   "sector": "Hospitality",
+   "date": "2026-12-19T23:30:23+00:00"
+  },
+  {
+   "victim": "Office Public de l'Habitat d'Aubervilliers",
+   "group": "qilin",
+   "country": "FR",
+   "sector": "Other",
+   "date": "2026-12-19T23:16:24+00:00"
+  },
+  {
+   "victim": "Brady",
+   "group": "Shiba",
+   "country": "US",
+   "sector": "Manufacturing",
+   "date": "2026-12-19T22:27:06+00:00"
+  },
+  {
+   "victim": "Kimai Valais",
+   "group": "ven0m",
+   "country": "CH",
+   "sector": "Other",
+   "date": "2026-12-19T22:15:26+00:00"
+  },
+  {
+   "victim": "BTEE Airport Leak",
+   "group": "ven0m",
+   "country": "CH",
+   "sector": "Transportation",
+   "date": "2026-12-19T21:18:59+00:00"
+  },
+  {
+   "victim": "Letunnel.com",
+   "group": "ven0m",
+   "country": "CH",
+   "sector": "Technology",
+   "date": "2026-12-19T21:18:38+00:00"
+  },
+  {
+   "victim": "City of Liddes",
+   "group": "ven0m",
+   "country": "CH",
+   "sector": "Government & Defense",
+   "date": "2026-12-19T21:18:18+00:00"
+  },
+  {
+   "victim": "Valais State Employee Union",
+   "group": "ven0m",
+   "country": "CH",
+   "sector": "Government & Defense",
+   "date": "2026-12-19T21:17:58+00:00"
+  },
+  {
    "victim": "JMCO Full Festivals",
    "group": "ven0m",
    "country": "CH",
@@ -2892,86 +2969,9 @@
    "country": "US",
    "sector": "Transportation",
    "date": "2026-12-17T20:50:04+00:00"
-  },
-  {
-   "victim": "MTW Solutions",
-   "group": "play",
-   "country": "DE",
-   "sector": "Not Found",
-   "date": "2026-12-17T20:49:25+00:00"
-  },
-  {
-   "victim": "Tridus",
-   "group": "play",
-   "country": "",
-   "sector": "Technology",
-   "date": "2026-12-17T20:48:52+00:00"
-  },
-  {
-   "victim": "eGain",
-   "group": "play",
-   "country": "US",
-   "sector": "Technology",
-   "date": "2026-12-17T20:48:18+00:00"
-  },
-  {
-   "victim": "SLM Facilities",
-   "group": "play",
-   "country": "GB",
-   "sector": "Professional Services",
-   "date": "2026-12-17T20:47:44+00:00"
-  },
-  {
-   "victim": "U*** F***",
-   "group": "netrunner",
-   "country": "IN",
-   "sector": "Not Found",
-   "date": "2026-12-17T20:46:52+00:00"
-  },
-  {
-   "victim": "baiayag",
-   "group": "medusalocker",
-   "country": "",
-   "sector": "Not Found",
-   "date": "2026-12-17T20:46:13+00:00"
-  },
-  {
-   "victim": "Goods And Services Network Gstn",
-   "group": "medusalocker",
-   "country": "IN",
-   "sector": "Other",
-   "date": "2026-12-17T18:48:45+00:00"
-  },
-  {
-   "victim": "lonsmith.com",
-   "group": "lockbit5",
-   "country": "GB",
-   "sector": "Not Found",
-   "date": "2026-12-17T17:43:19+00:00"
-  },
-  {
-   "victim": "mommyhappy.com",
-   "group": "lockbit5",
-   "country": "",
-   "sector": "Retail & E-Commerce",
-   "date": "2026-12-17T17:42:39+00:00"
-  },
-  {
-   "victim": "aumund.com",
-   "group": "lockbit5",
-   "country": "DE",
-   "sector": "Manufacturing",
-   "date": "2026-12-17T17:41:16+00:00"
-  },
-  {
-   "victim": "Union Gap School District",
-   "group": "Aoqin",
-   "country": "US",
-   "sector": "Education",
-   "date": "2026-12-17T17:20:39+00:00"
   }
  ],
- "cve_total_48h": 589,
+ "cve_total_48h": 497,
  "errors": {},
- "updated": "2026-12-20T01:05:23+00:00"
+ "updated": "2026-12-20T06:28:22+00:00"
 }
