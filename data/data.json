@@ -1,6 +1,14 @@
 {
  "news": [
   {
+   "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
+   "link": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
+   "summary": "A global law enforcement operation has led to the identification of 5,760 suspects and the seizure of about $142 million in assets as part of ongoing efforts to tackle cyber-enabled financial crime. The five-month-long effort, dubbed Operation HAECHI-VII, too...",
+   "date": "2026-12-25T22:10:54+00:00",
+   "source": "The Hacker News",
+   "lang": "en"
+  },
+  {
    "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites",
    "link": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
    "summary": "Cybersecurity researchers have disclosed details of a large-scale campaign in which a threat actor used a firewall belonging to an Indonesian university's network as attack infrastructure to target WordPress websites. \"The addresses 103.69.197[.]43 and 103.69...",
@@ -158,14 +166,6 @@
    "summary": "MongoDB warned of a critical Ops Manager vulnerability that could let attackers reset the Global Owner account password and gain full admin privileges. [...]",
    "date": "2026-12-24T09:49:51+00:00",
    "source": "BleepingComputer",
-   "lang": "en"
-  },
-  {
-   "title": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
-   "link": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
-   "summary": "Cybersecurity researchers have disclosed details of a coordinated campaign that's abusing Hugging Face repositories to devise various ways to target artificial intelligence (AI) model infrastructure. According to JFrog, the campaign involves more than 40 syst...",
-   "date": "2026-12-24T09:24:19+00:00",
-   "source": "The Hacker News",
    "lang": "en"
   },
   {
@@ -546,6 +546,126 @@
   }
  ],
  "cves": [
+  {
+   "id": "CVE-2026-111426",
+   "published": "2026-12-25T23:18:13+00:00",
+   "score": 3.1,
+   "severity": "LOW",
+   "summary": "In KDE Connect before 26.0.3, malformed packets can flood the D-Bus and freeze the desktop. KDE Connect would emit a D-Bus signal every time a malformed packet was received, e.g., by an attacker on the local network sending bad packets repeatedly, causing a flood of D-Bus events and making KDE Conn...",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-111426"
+  },
+  {
+   "id": "CVE-2026-111431",
+   "published": "2026-12-25T23:18:13+00:00",
+   "score": 6.5,
+   "severity": "MEDIUM",
+   "summary": "In KDE Connect before 1.37.0 on Android, malformed packets can crash the app, causing a denial of service. It is possible to crash KDE Connect Android by sending a packet that contains a deeply nested JSON document via the local network. After Android restarts KDE Connect, the attack can be repeate...",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-111431"
+  },
+  {
+   "id": "CVE-2026-131961",
+   "published": "2026-12-25T23:18:13+00:00",
+   "score": 2.5,
+   "severity": "LOW",
+   "summary": "In KDE Ark before 26.08.3, a crafted archive can write files outside the extraction directory. Ark passes archive entry names as arguments to command-line archive utilities. With several plugins, a crafted entry name can be interpreted as an output-directory option by the utility, overriding the de...",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-131961"
+  },
+  {
+   "id": "CVE-2026-144715",
+   "published": "2026-12-25T23:18:13+00:00",
+   "score": 8.0,
+   "severity": "HIGH",
+   "summary": "In KDB in MIT krb5 (aka Kerberos 5) before 1.22.4, an attacker can possibly cause KDC or kadmind memory corruption when a database entry contains an oversized long-term key (which might exist if the set-key privilege were used to created it).",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-144715"
+  },
+  {
+   "id": "CVE-2026-108172",
+   "published": "2026-12-25T23:18:12+00:00",
+   "score": 9.6,
+   "severity": "CRITICAL",
+   "summary": "Docusnap Server 15 before 15.0.528.26302 used an insecure JSON deserialization setting for processing snapshots supplied by discovery clients, and derives the passwords of the discovery clients using a static salt. Consequently, unauthenticated attackers with network access to the Docusnap HTTPS AP...",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-108172"
+  },
+  {
+   "id": "CVE-2026-132816",
+   "published": "2026-12-25T20:18:18+00:00",
+   "score": 5.3,
+   "severity": "MEDIUM",
+   "summary": "In strongSwan before 6.2.0, a vulnerability in libcharon related to the handling of IKEv1 fragments of the initial message can result in resource exhaustion due to the unlimited creation of IKE SA objects.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-132816"
+  },
+  {
+   "id": "CVE-2026-132817",
+   "published": "2026-12-25T20:18:18+00:00",
+   "score": 7.5,
+   "severity": "HIGH",
+   "summary": "In strongSwan before 6.2.0, a vulnerability in libcharon related to the handling of an INFORMATIONAL request containing an AUTH_LIFETIME notify on an unestablished IKE SA can result in a crash.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-132817"
+  },
+  {
+   "id": "CVE-2026-132818",
+   "published": "2026-12-25T20:18:18+00:00",
+   "score": 5.3,
+   "severity": "MEDIUM",
+   "summary": "In strongSwan before 6.2.0, a vulnerability in the gmp and botan plugins related to the handling of very large RSA public keys can result in a denial of service.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-132818"
+  },
+  {
+   "id": "CVE-2026-132819",
+   "published": "2026-12-25T20:18:18+00:00",
+   "score": 5.3,
+   "severity": "MEDIUM",
+   "summary": "In strongSwan before 6.2.0, a vulnerability in the ha plugin related to the handling of long IKE and EAP identities can result in a deadlock or potential state manipulation.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-132819"
+  },
+  {
+   "id": "CVE-2026-132820",
+   "published": "2026-12-25T20:18:18+00:00",
+   "score": 8.2,
+   "severity": "HIGH",
+   "summary": "In strongSwan before 6.2.0, a vulnerability in libstrongswan related to the parsing of OIDs for X.509 extensions can result in a potential authentication bypass.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-132820"
+  },
+  {
+   "id": "CVE-2026-132821",
+   "published": "2026-12-25T20:18:18+00:00",
+   "score": 6.5,
+   "severity": "MEDIUM",
+   "summary": "In strongSwan before 6.2.0, a vulnerability in libcharon related to the handling of unprotected IKEv1 INFORMATIONAL messages can result in a crash on a responder or redirection of a client.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-132821"
+  },
+  {
+   "id": "CVE-2026-132811",
+   "published": "2026-12-25T20:18:17+00:00",
+   "score": 6.8,
+   "severity": "MEDIUM",
+   "summary": "In strongSwan before 6.2.0, a vulnerability in libcharon related to the handling of IKE_AUTH responses without an AUTH payload in EAP scenarios can result in leaking the client's password.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-132811"
+  },
+  {
+   "id": "CVE-2026-132812",
+   "published": "2026-12-25T20:18:17+00:00",
+   "score": 3.1,
+   "severity": "LOW",
+   "summary": "In strongSwan before 6.2.0, a vulnerability in libcharon, libstrongswan, and the revocation plugin related to the handling of received CRLs can prevent a revoked peer's certificate from being rejected.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-132812"
+  },
+  {
+   "id": "CVE-2026-132813",
+   "published": "2026-12-25T20:18:17+00:00",
+   "score": 7.5,
+   "severity": "HIGH",
+   "summary": "In strongSwan before 6.2.0, a vulnerability in libpttls related to the handling of PT-TLS messages can result in a denial of service due to resource exhaustion or a crash.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-132813"
+  },
+  {
+   "id": "CVE-2026-132815",
+   "published": "2026-12-25T20:18:17+00:00",
+   "score": 6.5,
+   "severity": "MEDIUM",
+   "summary": "In strongSwan before 6.2.0, a vulnerability in libstrongswan related to the handling of certificate payloads in hash-and-URL encoding can result in server-side request forgery (SSRF) or a denial of service.",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-132815"
+  },
   {
    "id": "CVE-2026-160039",
    "published": "2026-12-25T18:18:59+00:00",
@@ -2025,126 +2145,6 @@
    "severity": "LOW",
    "summary": "A flaw was found in GCC's implementation of Cortex-M Security Extensions (CMSE) for Armv8.0-M and Armv8.1-M architectures. When code compiled with -mcmse makes a non-secure function call (BLXNS) across the TrustZone-M Secure/Non-secure boundary, GCC generates code that fails to properly save, scrub...",
    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-159686"
-  },
-  {
-   "id": "CVE-2026-159341",
-   "published": "2026-12-25T02:19:17+00:00",
-   "score": 5.5,
-   "severity": "MEDIUM",
-   "summary": "A security flaw has been discovered in PENTAMIS MIS-Final-Project up to 700fdefad283a7778efce8ee5d40ada43cf7543a. Affected by this vulnerability is an unknown functionality of the file project_file.php. The manipulation of the argument ID results in sql injection. It is possible to launch the attac...",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-159341"
-  },
-  {
-   "id": "CVE-2026-159342",
-   "published": "2026-12-25T02:19:17+00:00",
-   "score": 5.5,
-   "severity": "MEDIUM",
-   "summary": "A weakness has been identified in PENTAMIS MIS-Final-Project up to 700fdefad283a7778efce8ee5d40ada43cf7543a. Affected by this issue is some unknown functionality of the file project_file_upload.php. This manipulation causes unrestricted upload. The attack can be initiated remotely. The exploit has...",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-159342"
-  },
-  {
-   "id": "CVE-2026-159343",
-   "published": "2026-12-25T02:19:17+00:00",
-   "score": 5.5,
-   "severity": "MEDIUM",
-   "summary": "A security vulnerability has been detected in PENTAMIS MIS-Final-Project up to 700fdefad283a7778efce8ee5d40ada43cf7543a. This affects an unknown part of the file project_delete.php. Such manipulation of the argument ID leads to missing authorization. The attack can be launched remotely. The exploit...",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-159343"
-  },
-  {
-   "id": "CVE-2026-159339",
-   "published": "2026-12-25T02:19:15+00:00",
-   "score": 2.1,
-   "severity": "LOW",
-   "summary": "A vulnerability was determined in DataTables Stock Management System 1.0. This impacts an unknown function of the file getOrderReport.php. Executing a manipulation of the argument client_name can lead to cross site scripting. The attack may be performed from remote. The exploit has been publicly di...",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-159339"
-  },
-  {
-   "id": "CVE-2026-159336",
-   "published": "2026-12-25T01:18:34+00:00",
-   "score": 5.5,
-   "severity": "MEDIUM",
-   "summary": "A flaw has been found in itsourcecode Stock Management System 1.0. The affected element is an unknown function of the file php_action/core.php. This manipulation causes missing authentication. Remote exploitation of the attack is possible. The exploit has been published and may be used.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-159336"
-  },
-  {
-   "id": "CVE-2026-159337",
-   "published": "2026-12-25T01:18:34+00:00",
-   "score": 2.1,
-   "severity": "LOW",
-   "summary": "A vulnerability has been found in itsourcecode Stock Management System 1.0. The impacted element is an unknown function of the file /stock/index.php of the component Login Page. Such manipulation leads to cross site scripting. The attack can be executed remotely. The exploit has been disclosed to t...",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-159337"
-  },
-  {
-   "id": "CVE-2026-159338",
-   "published": "2026-12-25T01:18:34+00:00",
-   "score": 2.1,
-   "severity": "LOW",
-   "summary": "A vulnerability was found in itsourcecode Stock Management System 1.0. This affects an unknown function of the file orders.php. Performing a manipulation of the argument i results in cross site scripting. The attack is possible to be carried out remotely. The exploit has been made public and could...",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-159338"
-  },
-  {
-   "id": "CVE-2026-159334",
-   "published": "2026-12-25T01:18:33+00:00",
-   "score": 5.5,
-   "severity": "MEDIUM",
-   "summary": "A security vulnerability has been detected in HarnessRouter up to 0.44.4. This issue affects some unknown processing of the file ui/src/lib/selfhost-auth.ts of the component Console. The manipulation leads to use of default credentials. The attack may be initiated remotely. The exploit has been dis...",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-159334"
-  },
-  {
-   "id": "CVE-2026-159335",
-   "published": "2026-12-25T01:18:33+00:00",
-   "score": 5.5,
-   "severity": "MEDIUM",
-   "summary": "A vulnerability was detected in Anil-matcha Open-Generative-AI 2.1.0. Impacted is the function validateUploadProxyTarget of the file src/lib/uploadProxyTarget.js of the component Upload Proxy. The manipulation of the argument x-proxy-target-url results in server-side request forgery. The attack may...",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-159335"
-  },
-  {
-   "id": "CVE-2026-156479",
-   "published": "2026-12-25T01:18:32+00:00",
-   "score": 6.7,
-   "severity": "MEDIUM",
-   "summary": "KEYENCE Safety Device Configurator Ver.3.5.2.1 and earlier improperly restricts XML external entity references. If a user opens a specially crafted setting file, the sensitive information stored in the system where the affected product is installed may be disclosed.",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-156479"
-  },
-  {
-   "id": "CVE-2026-159332",
-   "published": "2026-12-25T00:21:07+00:00",
-   "score": 2.1,
-   "severity": "LOW",
-   "summary": "A security flaw has been discovered in gastownhall beads up to 1.3.4. This affects the function ValidateSettingWrite of the file internal/workapi/workspaceconfig.go of the component BD Serve HTTP Settings Surface. Performing a manipulation results in cleartext storage of sensitive information. The...",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-159332"
-  },
-  {
-   "id": "CVE-2026-159333",
-   "published": "2026-12-25T00:21:07+00:00",
-   "score": 2.1,
-   "severity": "LOW",
-   "summary": "A weakness has been identified in BlueWave Labs Checkmate up to 4.3.0. This vulnerability affects the function createStatusPage/updateStatusPage of the file server/src/domain/status-pages/status-page.service.ts of the component StatusPageService. Executing a manipulation of the argument monitors ca...",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-159333"
-  },
-  {
-   "id": "CVE-2026-159612",
-   "published": "2026-12-25T00:21:07+00:00",
-   "score": 7.6,
-   "severity": "HIGH",
-   "summary": "An information exposure weakness in the Ops Manager public administrative backup API may cause backing-store connection credentials to be returned in API responses. This affects users who hold a global read-only role. In those responses, stored database usernames and passwords may be returned in cl...",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-159612"
-  },
-  {
-   "id": "CVE-2026-159651",
-   "published": "2026-12-25T00:21:07+00:00",
-   "score": 7.0,
-   "severity": "HIGH",
-   "summary": "anacron 2.3-46 through 2.3-53, including 2.3-50ubuntu1 in Ubuntu 26.10 (Stonking), has a local code-execution backdoor, exploitable by a user able to create /tmp content that matches a specific SHA-256 hash. This backdoored software executes by default, as root, in a current production non-LTS Linu...",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-159651"
-  },
-  {
-   "id": "CVE-2026-159296",
-   "published": "2026-12-25T00:21:06+00:00",
-   "score": 7.7,
-   "severity": "HIGH",
-   "summary": "A vulnerability was detected in Linksys MR7350 1.1.7.216943. This affects an unknown part of the file /etc/init.d/service_httpd/lighttpd-rainier-conf.lua of the component Web Server. The manipulation results in resource consumption. The attack may be performed from remote. The exploit is now public...",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-159296"
   }
  ],
  "kev": [
@@ -2551,6 +2551,34 @@
  ],
  "ransomware": [
   {
+   "victim": "Krypton Chemists",
+   "group": "rhysida",
+   "country": "",
+   "sector": "Manufacturing",
+   "date": "2026-12-25T18:32:39+00:00"
+  },
+  {
+   "victim": "V&A Inc.",
+   "group": "incransom",
+   "country": "US",
+   "sector": "Professional Services",
+   "date": "2026-12-25T18:28:32+00:00"
+  },
+  {
+   "victim": "Ventec Life Systems",
+   "group": "rhysida",
+   "country": "US",
+   "sector": "Healthcare",
+   "date": "2026-12-25T15:51:06+00:00"
+  },
+  {
+   "victim": "PSALM Corporation",
+   "group": "qilin",
+   "country": "PH",
+   "sector": "Government & Defense",
+   "date": "2026-12-25T15:49:51+00:00"
+  },
+  {
    "victim": "Greenfield Industries, Inc.",
    "group": "incransom",
    "country": "US",
@@ -2591,27 +2619,6 @@
    "country": "TW",
    "sector": "Healthcare",
    "date": "2026-12-25T14:09:19+00:00"
-  },
-  {
-   "victim": "Hardin County Schools",
-   "group": "thegentlemen",
-   "country": "US",
-   "sector": "Education",
-   "date": "2026-12-25T14:05:15+00:00"
-  },
-  {
-   "victim": "SG Stores",
-   "group": "thegentlemen",
-   "country": "US",
-   "sector": "Retail & E-Commerce",
-   "date": "2026-12-25T14:04:54+00:00"
-  },
-  {
-   "victim": "MAG Mannheimer",
-   "group": "thegentlemen",
-   "country": "DE",
-   "sector": "Hospitality",
-   "date": "2026-12-25T14:04:34+00:00"
   },
   {
    "victim": "Sunay Yildirim",
@@ -2962,16 +2969,9 @@
    "country": "",
    "sector": "Professional Services",
    "date": "2026-12-24T01:45:52+00:00"
-  },
-  {
-   "victim": "Reddy Neumann Brown PC",
-   "group": "everest",
-   "country": "",
-   "sector": "Professional Services",
-   "date": "2026-12-24T01:45:16+00:00"
   }
  ],
- "cve_total_48h": 681,
+ "cve_total_48h": 571,
  "errors": {},
- "updated": "2026-12-25T19:54:24+00:00"
+ "updated": "2026-12-26T00:08:08+00:00"
 }
